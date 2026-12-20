@@ -1,0 +1,32 @@
+name: Weekly atlas research
+on:
+  schedule:
+    - cron: '23 13 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: atlas-research
+  cancel-in-progress: false
+jobs:
+  monitor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Refresh monitored sources from atlas data
+        env:
+          ATLAS_SUPABASE_URL: ${{ vars.ATLAS_SUPABASE_URL }}
+          ATLAS_PUBLISHABLE_KEY: ${{ vars.ATLAS_PUBLISHABLE_KEY }}
+        run: python3 scripts/build_research_sources.py
+      - name: Monitor a rotating batch of public sources
+        run: python3 scripts/research_watch.py --limit 80
+      - name: Publish report without modifying curated data
+        run: |
+          git config user.name 'atlas-research[bot]'
+          git config user.email 'atlas-research[bot]@users.noreply.github.com'
+          git add research-sources.json research-report.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Update weekly source research report'
+            git push
+          fi

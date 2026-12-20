@@ -1,0 +1,632 @@
+﻿id,airports,city,kind,name,author,note,quote,url,linkType
+lhr-01,LHR,London,author,Charles Dickens,Charles Dickens,Lived and wrote in London,,https://www.google.com/search?q=Charles+Dickens+London,research search
+lhr-02,LHR,London,author,Virginia Woolf,Virginia Woolf,Bloomsbury writer,,https://www.google.com/search?q=Virginia+Woolf+London,research search
+lhr-03,LHR,London,author,Zadie Smith,Zadie Smith,Born in north-west London,,https://www.google.com/search?q=Zadie+Smith+London,research search
+lhr-04,LHR,London,book,Mrs Dalloway,Virginia Woolf,A day walking through Westminster,,https://search.worldcat.org/search?q=Mrs+Dalloway+Virginia+Woolf,library catalog search
+lhr-05,LHR,London,book,White Teeth,Zadie Smith,Multigenerational north-west London,,https://search.worldcat.org/search?q=White+Teeth+Zadie+Smith,library catalog search
+lhr-06,LHR,London,book,Great Expectations,Charles Dickens,Victorian London and Kent,,https://search.worldcat.org/search?q=Great+Expectations+Charles+Dickens,library catalog search
+lhr-07,LHR,London,library,British Library,,Library or reading room; check visitor access and hours.,,https://www.bl.uk/,website lead
+lhr-08,LHR,London,bookshop,Daunt Books Marylebone,,Bookselling lead; confirm current location and hours.,,https://dauntbooks.co.uk/,website lead
+lhr-09,LHR,London,bookshop,Gay's the Word,,Bookselling lead; confirm current location and hours.,,https://www.gaystheword.co.uk/,website lead
+lhr-10,LHR,London,heritage,Charles Dickens Museum,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://dickensmuseum.com/,website lead
+lhr-11,LHR,London,heritage,Keats House,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://www.google.com/search?q=Keats+House+London,research search
+lhr-12,LHR,London,quote,"Composed upon Westminster Bridge, September 3, 1802",William Wordsworth,London from Westminster Bridge.,Earth has not any thing to show more fair:,https://www.poetryfoundation.org/poems/45514/composed-upon-westminster-bridge-september-3-1802,text source checked
+dub-01,DUB,Dublin,author,James Joyce,James Joyce,Born and educated in Dublin,,https://www.google.com/search?q=James+Joyce+Dublin,research search
+dub-02,DUB,Dublin,author,Oscar Wilde,Oscar Wilde,Born in Dublin,,https://www.google.com/search?q=Oscar+Wilde+Dublin,research search
+dub-03,DUB,Dublin,author,Sally Rooney,Sally Rooney,Studied at Trinity College Dublin,,https://www.google.com/search?q=Sally+Rooney+Dublin,research search
+dub-04,DUB,Dublin,book,Dubliners,James Joyce,Fifteen stories of Dublin life,,https://search.worldcat.org/search?q=Dubliners+James+Joyce,library catalog search
+dub-05,DUB,Dublin,book,Ulysses,James Joyce,One June day in Dublin,,https://search.worldcat.org/search?q=Ulysses+James+Joyce,library catalog search
+dub-06,DUB,Dublin,book,Normal People,Sally Rooney,Includes the characters' university years at Trinity,,https://search.worldcat.org/search?q=Normal+People+Sally+Rooney,library catalog search
+dub-07,DUB,Dublin,library,Trinity College Old Library,,Library or reading room; check visitor access and hours.,,https://www.visittrinity.ie/,website lead
+dub-08,DUB,Dublin,library,Marsh's Library,,Library or reading room; check visitor access and hours.,,https://marshlibrary.ie/,website lead
+dub-09,DUB,Dublin,bookshop,Hodges Figgis,,Bookselling lead; confirm current location and hours.,,https://www.google.com/search?q=Hodges+Figgis+Dublin,research search
+dub-10,DUB,Dublin,bookshop,Books Upstairs,,Bookselling lead; confirm current location and hours.,,https://booksupstairs.ie/,website lead
+dub-11,DUB,Dublin,heritage,Museum of Literature Ireland,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://moli.ie/,website lead
+dub-12,DUB,Dublin,heritage,James Joyce Centre,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://jamesjoyce.ie/,website lead
+dub-13,DUB,Dublin,quote,"The Dead, Dubliners (1914)",James Joyce,The closing story of Dubliners widens from a Dublin gathering to all Ireland.,"Yes, the newspapers were right: snow was general all over Ireland.",https://www.gutenberg.org/cache/epub/2814/pg2814-images.html,text source checked
+edi-01,EDI,Edinburgh,author,Robert Louis Stevenson,Robert Louis Stevenson,Born in Edinburgh,,https://www.google.com/search?q=Robert+Louis+Stevenson+Edinburgh,research search
+edi-02,EDI,Edinburgh,author,Muriel Spark,Muriel Spark,Born in Edinburgh,,https://www.google.com/search?q=Muriel+Spark+Edinburgh,research search
+edi-03,EDI,Edinburgh,author,Ian Rankin,Ian Rankin,Long associated with the city's crime writing,,https://www.google.com/search?q=Ian+Rankin+Edinburgh,research search
+edi-04,EDI,Edinburgh,book,The Prime of Miss Jean Brodie,Muriel Spark,A teacher and her pupils in 1930s Edinburgh,,https://search.worldcat.org/search?q=The+Prime+of+Miss+Jean+Brodie+Muriel+Spark,library catalog search
+edi-05,EDI,Edinburgh,book,Knots and Crosses,Ian Rankin,The first Rebus novel,,https://search.worldcat.org/search?q=Knots+and+Crosses+Ian+Rankin,library catalog search
+edi-06,EDI,Edinburgh,library,National Library of Scotland,,Library or reading room; check visitor access and hours.,,https://www.nls.uk/,website lead
+edi-07,EDI,Edinburgh,bookshop,Topping & Company Edinburgh,,Bookselling lead; confirm current location and hours.,,https://www.google.com/search?q=Topping+%26+Company+Edinburgh+Edinburgh,research search
+edi-08,EDI,Edinburgh,bookshop,Lighthouse Books,,Bookselling lead; confirm current location and hours.,,https://lighthousebookshop.com/,website lead
+edi-09,EDI,Edinburgh,heritage,Writers' Museum,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://www.google.com/search?q=Writers%27+Museum+Edinburgh,research search
+edi-10,EDI,Edinburgh,heritage,Scott Monument,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://www.google.com/search?q=Scott+Monument+Edinburgh,research search
+edi-11,EDI,Edinburgh,quote,Edinburgh: Picturesque Notes (1878),Robert Louis Stevenson,Stevenson on the distinctive character of Edinburgh.,"Beautiful as she is, she is not so much beautiful as interesting.",https://www.gutenberg.org/cache/epub/382/pg382-images.html,text source checked
+ams-01,AMS,Amsterdam,author,Anne Frank,Anne Frank,Lived and wrote her diary in Amsterdam,,https://www.google.com/search?q=Anne+Frank+Amsterdam,research search
+ams-02,AMS,Amsterdam,author,Harry Mulisch,Harry Mulisch,Lived in Amsterdam,,https://www.google.com/search?q=Harry+Mulisch+Amsterdam,research search
+ams-03,AMS,Amsterdam,author,Cees Nooteboom,Cees Nooteboom,"Born in The Hague, long associated with Amsterdam",,https://www.google.com/search?q=Cees+Nooteboom+Amsterdam,research search
+ams-04,AMS,Amsterdam,book,The Diary of a Young Girl,Anne Frank,The Secret Annex in occupied Amsterdam,,https://search.worldcat.org/search?q=The+Diary+of+a+Young+Girl+Anne+Frank,library catalog search
+ams-05,AMS,Amsterdam,book,The Dinner,Herman Koch,A tense dinner in Amsterdam,,https://search.worldcat.org/search?q=The+Dinner+Herman+Koch,library catalog search
+ams-06,AMS,Amsterdam,book,The Miniaturist,Jessie Burton,Seventeenth-century Amsterdam,,https://search.worldcat.org/search?q=The+Miniaturist+Jessie+Burton,library catalog search
+ams-07,AMS,Amsterdam,library,OBA Oosterdok,,Library or reading room; check visitor access and hours.,,https://www.oba.nl/,website lead
+ams-08,AMS,Amsterdam,library,Rijksmuseum Research Library,,Library or reading room; check visitor access and hours.,,https://www.rijksmuseum.nl/,website lead
+ams-09,AMS,Amsterdam,bookshop,American Book Center,,Bookselling lead; confirm current location and hours.,,https://abc.nl/,website lead
+ams-10,AMS,Amsterdam,bookshop,Athenaeum Boekhandel,,Bookselling lead; confirm current location and hours.,,https://www.athenaeum.nl/,website lead
+ams-11,AMS,Amsterdam,heritage,Anne Frank House,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://www.annefrank.org/,website lead
+ams-12,AMS,Amsterdam,heritage,Embassy of the Free Mind,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://embassyofthefreemind.com/,website lead
+ber-01,BER,Berlin,author,Alfred Döblin,Alfred Döblin,Practiced medicine and wrote in Berlin,,https://www.google.com/search?q=Alfred+D%C3%B6blin+Berlin,research search
+ber-02,BER,Berlin,author,Christopher Isherwood,Christopher Isherwood,Lived in Weimar-era Berlin,,https://www.google.com/search?q=Christopher+Isherwood+Berlin,research search
+ber-03,BER,Berlin,author,Jenny Erpenbeck,Jenny Erpenbeck,Born in East Berlin,,https://www.google.com/search?q=Jenny+Erpenbeck+Berlin,research search
+ber-04,BER,Berlin,book,Berlin Alexanderplatz,Alfred Döblin,Weimar working-class Berlin,,https://search.worldcat.org/search?q=Berlin+Alexanderplatz+Alfred+D%C3%B6blin,library catalog search
+ber-05,BER,Berlin,book,Goodbye to Berlin,Christopher Isherwood,Queer and bohemian life before Nazi rule,,https://search.worldcat.org/search?q=Goodbye+to+Berlin+Christopher+Isherwood,library catalog search
+ber-06,BER,Berlin,book,Kairos,Jenny Erpenbeck,East Berlin in the final years of the GDR,,https://search.worldcat.org/search?q=Kairos+Jenny+Erpenbeck,library catalog search
+ber-07,BER,Berlin,library,Staatsbibliothek zu Berlin,,Library or reading room; check visitor access and hours.,,https://staatsbibliothek-berlin.de/,website lead
+ber-08,BER,Berlin,bookshop,Dussmann das KulturKaufhaus,,Bookselling lead; confirm current location and hours.,,https://www.kulturkaufhaus.de/,website lead
+ber-09,BER,Berlin,bookshop,Otherland,,Bookselling lead; confirm current location and hours.,,https://www.otherland-berlin.de/,website lead
+ber-10,BER,Berlin,heritage,Brecht-Weigel Museum,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://www.adk.de/,website lead
+ber-11,BER,Berlin,heritage,Literaturhaus Berlin,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://www.literaturhaus-berlin.de/,website lead
+cdg-01,CDG,Paris,author,Victor Hugo,Victor Hugo,Lived and wrote in Paris,,https://www.google.com/search?q=Victor+Hugo+Paris,research search
+cdg-02,CDG,Paris,author,Colette,Colette,Lived and worked in Paris,,https://www.google.com/search?q=Colette+Paris,research search
+cdg-03,CDG,Paris,author,James Baldwin,James Baldwin,Lived in Paris as an expatriate writer,,https://www.google.com/search?q=James+Baldwin+Paris,research search
+cdg-04,CDG,Paris,book,Giovanni's Room,James Baldwin,Queer love and alienation in Paris,,https://search.worldcat.org/search?q=Giovanni%27s+Room+James+Baldwin,library catalog search
+cdg-05,CDG,Paris,book,Notre-Dame de Paris,Victor Hugo,Medieval Paris,,https://search.worldcat.org/search?q=Notre-Dame+de+Paris+Victor+Hugo,library catalog search
+cdg-06,CDG,Paris,book,The Elegance of the Hedgehog,Muriel Barbery,An apartment building in Paris,,https://search.worldcat.org/search?q=The+Elegance+of+the+Hedgehog+Muriel+Barbery,library catalog search
+cdg-07,CDG,Paris,library,Bibliothèque nationale de France Richelieu,,Library or reading room; check visitor access and hours.,,https://www.bnf.fr/,website lead
+cdg-08,CDG,Paris,bookshop,Shakespeare and Company,,Bookselling lead; confirm current location and hours.,,https://www.shakespeareandcompany.com/,website lead
+cdg-09,CDG,Paris,bookshop,The Red Wheelbarrow,,Bookselling lead; confirm current location and hours.,,https://www.google.com/search?q=The+Red+Wheelbarrow+Paris,research search
+cdg-10,CDG,Paris,heritage,Maison de Victor Hugo,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://www.maisonsvictorhugo.paris.fr/,website lead
+cdg-11,CDG,Paris,heritage,Maison de Balzac,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://www.maisondebalzac.paris.fr/,website lead
+cdg-12,CDG,Paris,quote,"Les Misérables, volume 3 (1862), historical English translation",Victor Hugo,Hugo compares Paris to the ancient world.,"Paris has a Capitol, the Town Hall; a Parthenon, Notre Dame;",https://www.gutenberg.org/files/48733/old/48733-h/48733-h.htm,text source checked
+fco-01,FCO,Rome,author,Alberto Moravia,Alberto Moravia,Born in Rome,,https://www.google.com/search?q=Alberto+Moravia+Rome,research search
+fco-02,FCO,Rome,author,Elsa Morante,Elsa Morante,Born in Rome,,https://www.google.com/search?q=Elsa+Morante+Rome,research search
+fco-03,FCO,Rome,author,Pier Paolo Pasolini,Pier Paolo Pasolini,Lived and wrote in Rome,,https://www.google.com/search?q=Pier+Paolo+Pasolini+Rome,research search
+fco-04,FCO,Rome,book,History,Elsa Morante,Wartime Rome,,https://search.worldcat.org/search?q=History+Elsa+Morante,library catalog search
+fco-05,FCO,Rome,book,The Roman Spring of Mrs Stone,Tennessee Williams,An American widow in Rome,,https://search.worldcat.org/search?q=The+Roman+Spring+of+Mrs+Stone+Tennessee+Williams,library catalog search
+fco-06,FCO,Rome,book,The Woman of Rome,Alberto Moravia,Life in Fascist-era Rome,,https://search.worldcat.org/search?q=The+Woman+of+Rome+Alberto+Moravia,library catalog search
+fco-07,FCO,Rome,library,Biblioteca Angelica,,Library or reading room; check visitor access and hours.,,https://www.google.com/search?q=Biblioteca+Angelica+Rome,research search
+fco-08,FCO,Rome,library,Biblioteca Vallicelliana,,Library or reading room; check visitor access and hours.,,https://www.google.com/search?q=Biblioteca+Vallicelliana+Rome,research search
+fco-09,FCO,Rome,bookshop,Almost Corner Bookshop,,Bookselling lead; confirm current location and hours.,,https://www.google.com/search?q=Almost+Corner+Bookshop+Rome,research search
+fco-10,FCO,Rome,bookshop,Libreria Fahrenheit 451,,Bookselling lead; confirm current location and hours.,,https://www.google.com/search?q=Libreria+Fahrenheit+451+Rome,research search
+fco-11,FCO,Rome,heritage,Keats-Shelley House,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://ksh.roma.it/,website lead
+fco-12,FCO,Rome,heritage,Casa di Goethe,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://www.casadigoethe.it/,website lead
+fco-13,FCO,Rome,quote,The Marble Faun (1860),Nathaniel Hawthorne,"Rome’s layers of history, in an excerpt from the novel.","All over the surface of what once was Rome, it seems to be the effort of Time to bury up the ancient city",https://www.gutenberg.org/cache/epub/2181/pg2181-images.html,text source checked
+vce-01,VCE,Venice,author,Carlo Goldoni,Carlo Goldoni,Born in Venice,,https://www.google.com/search?q=Carlo+Goldoni+Venice,research search
+vce-02,VCE,Venice,author,Giacomo Casanova,Giacomo Casanova,Born in Venice,,https://www.google.com/search?q=Giacomo+Casanova+Venice,research search
+vce-03,VCE,Venice,book,Death in Venice,Thomas Mann,A writer on the Lido,,https://search.worldcat.org/search?q=Death+in+Venice+Thomas+Mann,library catalog search
+vce-04,VCE,Venice,book,The Merchant of Venice,William Shakespeare,A fictionalized mercantile Venice,,https://search.worldcat.org/search?q=The+Merchant+of+Venice+William+Shakespeare,library catalog search
+vce-05,VCE,Venice,book,Death at La Fenice,Donna Leon,A Venetian detective story,,https://search.worldcat.org/search?q=Death+at+La+Fenice+Donna+Leon,library catalog search
+vce-06,VCE,Venice,library,Biblioteca Nazionale Marciana,,Library or reading room; check visitor access and hours.,,https://bibliotecanazionalemarciana.cultura.gov.it/,website lead
+vce-07,VCE,Venice,bookshop,Libreria Acqua Alta,,Bookselling lead; confirm current location and hours.,,https://www.google.com/search?q=Libreria+Acqua+Alta+Venice,research search
+vce-08,VCE,Venice,heritage,Casa di Carlo Goldoni,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://carlogoldoni.visitmuve.it/,website lead
+vce-09,VCE,Venice,quote,"Italy, Venice",Samuel Rogers,Venice seen as a city rising from the water.,There is a glorious City in the sea.,https://dev.gutenberg.org/cache/epub/39496/pg39496-images.html,text source checked
+mxp-01,MXP,Milan,author,Alessandro Manzoni,Alessandro Manzoni,Born in Milan,,https://www.google.com/search?q=Alessandro+Manzoni+Milan,research search
+mxp-02,MXP,Milan,author,Carlo Emilio Gadda,Carlo Emilio Gadda,Born in Milan,,https://www.google.com/search?q=Carlo+Emilio+Gadda+Milan,research search
+mxp-03,MXP,Milan,book,The Betrothed,Alessandro Manzoni,Seventeenth-century Lombardy including Milan,,https://search.worldcat.org/search?q=The+Betrothed+Alessandro+Manzoni,library catalog search
+mxp-04,MXP,Milan,library,Biblioteca Ambrosiana,,Library or reading room; check visitor access and hours.,,https://www.ambrosiana.it/,website lead
+mxp-05,MXP,Milan,library,Biblioteca Braidense,,Library or reading room; check visitor access and hours.,,https://www.google.com/search?q=Biblioteca+Braidense+Milan,research search
+mxp-06,MXP,Milan,bookshop,Libreria Verso,,Bookselling lead; confirm current location and hours.,,https://www.google.com/search?q=Libreria+Verso+Milan,research search
+mxp-07,MXP,Milan,bookshop,Libreria Hoepli,,Bookselling lead; confirm current location and hours.,,https://www.hoepli.it/,website lead
+mxp-08,MXP,Milan,heritage,Casa Manzoni,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://www.casadelmanzoni.it/,website lead
+bcn-01,BCN,Barcelona,author,Carlos Ruiz Zafón,Carlos Ruiz Zafón,Born in Barcelona,,https://www.google.com/search?q=Carlos+Ruiz+Zaf%C3%B3n+Barcelona,research search
+bcn-02,BCN,Barcelona,author,Mercè Rodoreda,Mercè Rodoreda,Born in Barcelona,,https://www.google.com/search?q=Merc%C3%A8+Rodoreda+Barcelona,research search
+bcn-03,BCN,Barcelona,book,The Shadow of the Wind,Carlos Ruiz Zafón,A literary mystery in postwar Barcelona,,https://search.worldcat.org/search?q=The+Shadow+of+the+Wind+Carlos+Ruiz+Zaf%C3%B3n,library catalog search
+bcn-04,BCN,Barcelona,book,The Time of the Doves,Mercè Rodoreda,Life in Gràcia through the Spanish Civil War,,https://search.worldcat.org/search?q=The+Time+of+the+Doves+Merc%C3%A8+Rodoreda,library catalog search
+bcn-05,BCN,Barcelona,library,Biblioteca Gabriel García Márquez,,Library or reading room; check visitor access and hours.,,https://www.google.com/search?q=Biblioteca+Gabriel+Garc%C3%ADa+M%C3%A1rquez+Barcelona,research search
+bcn-06,BCN,Barcelona,library,Biblioteca de Catalunya,,Library or reading room; check visitor access and hours.,,https://www.bnc.cat/,website lead
+bcn-07,BCN,Barcelona,bookshop,La Central,,Bookselling lead; confirm current location and hours.,,https://www.lacentral.com/,website lead
+bcn-08,BCN,Barcelona,bookshop,Altaïr,,Bookselling lead; confirm current location and hours.,,https://www.altair.es/,website lead
+bcn-09,BCN,Barcelona,heritage,Espai Mercè Rodoreda at Institut d'Estudis Catalans,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://www.google.com/search?q=Espai+Merc%C3%A8+Rodoreda+at+Institut+d%27Estudis+Catalans+Barcelona,research search
+mad-01,MAD,Madrid,author,Miguel de Cervantes,Miguel de Cervantes,Lived and died in Madrid,,https://www.google.com/search?q=Miguel+de+Cervantes+Madrid,research search
+mad-02,MAD,Madrid,author,Benito Pérez Galdós,Benito Pérez Galdós,Lived and wrote in Madrid,,https://www.google.com/search?q=Benito+P%C3%A9rez+Gald%C3%B3s+Madrid,research search
+mad-03,MAD,Madrid,author,Almudena Grandes,Almudena Grandes,Born in Madrid,,https://www.google.com/search?q=Almudena+Grandes+Madrid,research search
+mad-04,MAD,Madrid,book,Fortunata and Jacinta,Benito Pérez Galdós,Nineteenth-century Madrid,,https://search.worldcat.org/search?q=Fortunata+and+Jacinta+Benito+P%C3%A9rez+Gald%C3%B3s,library catalog search
+mad-05,MAD,Madrid,book,The Time in Between,María Dueñas,Opens in Madrid and extends to Morocco and Portugal,,https://search.worldcat.org/search?q=The+Time+in+Between+Mar%C3%ADa+Due%C3%B1as,library catalog search
+mad-06,MAD,Madrid,library,Biblioteca Nacional de España,,Library or reading room; check visitor access and hours.,,https://www.bne.es/,website lead
+mad-07,MAD,Madrid,bookshop,Librería Desnivel,,Bookselling lead; confirm current location and hours.,,https://www.libreriadesnivel.com/,website lead
+mad-08,MAD,Madrid,bookshop,Tipos Infames,,Bookselling lead; confirm current location and hours.,,https://www.tiposinfames.com/,website lead
+mad-09,MAD,Madrid,heritage,Casa Museo Lope de Vega,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://casamuseolopedevega.org/,website lead
+mad-10,MAD,Madrid,heritage,Barrio de las Letras,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://www.google.com/search?q=Barrio+de+las+Letras+Madrid,research search
+lis-01,LIS,Lisbon,author,Fernando Pessoa,Fernando Pessoa,Born in Lisbon,,https://www.google.com/search?q=Fernando+Pessoa+Lisbon,research search
+lis-02,LIS,Lisbon,author,José Saramago,José Saramago,Lived and worked in Lisbon,,https://www.google.com/search?q=Jos%C3%A9+Saramago+Lisbon,research search
+lis-03,LIS,Lisbon,book,The Book of Disquiet,Fernando Pessoa,Fragmentary reflections of a Lisbon clerk,,https://search.worldcat.org/search?q=The+Book+of+Disquiet+Fernando+Pessoa,library catalog search
+lis-04,LIS,Lisbon,book,The Year of the Death of Ricardo Reis,José Saramago,Lisbon in 1936,,https://search.worldcat.org/search?q=The+Year+of+the+Death+of+Ricardo+Reis+Jos%C3%A9+Saramago,library catalog search
+lis-05,LIS,Lisbon,library,Biblioteca Nacional de Portugal,,Library or reading room; check visitor access and hours.,,https://www.bnportugal.gov.pt/,website lead
+lis-06,LIS,Lisbon,bookshop,Livraria Bertrand Chiado,,Bookselling lead; confirm current location and hours.,,https://www.bertrand.pt/,website lead
+lis-07,LIS,Lisbon,bookshop,Ler Devagar,,Bookselling lead; confirm current location and hours.,,https://www.google.com/search?q=Ler+Devagar+Lisbon,research search
+lis-08,LIS,Lisbon,heritage,Casa Fernando Pessoa,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://www.casafernandopessoa.pt/,website lead
+lis-09,LIS,Lisbon,heritage,Fundação José Saramago,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://www.josesaramago.org/,website lead
+opo-01,OPO,Porto,author,Almeida Garrett,Almeida Garrett,Born in Porto,,https://www.google.com/search?q=Almeida+Garrett+Porto,research search
+opo-02,OPO,Porto,author,Agustina Bessa-Luís,Agustina Bessa-Luís,Lived and died in Porto,,https://www.google.com/search?q=Agustina+Bessa-Lu%C3%ADs+Porto,research search
+opo-03,OPO,Porto,book,The City and the Mountains,Eça de Queirós,Paris and the Douro countryside,,https://search.worldcat.org/search?q=The+City+and+the+Mountains+E%C3%A7a+de+Queir%C3%B3s,library catalog search
+opo-04,OPO,Porto,book,A Sibila,Agustina Bessa-Luís,A family in northern Portugal,,https://search.worldcat.org/search?q=A+Sibila+Agustina+Bessa-Lu%C3%ADs,library catalog search
+opo-05,OPO,Porto,library,Biblioteca Pública Municipal do Porto,,Library or reading room; check visitor access and hours.,,https://www.google.com/search?q=Biblioteca+P%C3%BAblica+Municipal+do+Porto+Porto,research search
+opo-06,OPO,Porto,bookshop,Livraria Lello,,Bookselling lead; confirm current location and hours.,,https://www.livrarialello.pt/,website lead
+opo-07,OPO,Porto,heritage,Casa Museu Guerra Junqueiro,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://www.google.com/search?q=Casa+Museu+Guerra+Junqueiro+Porto,research search
+fra-01,FRA,Frankfurt,author,Johann Wolfgang von Goethe,Johann Wolfgang von Goethe,Born in Frankfurt,,https://www.google.com/search?q=Johann+Wolfgang+von+Goethe+Frankfurt,research search
+fra-02,FRA,Frankfurt,author,Bettina von Arnim,Bettina von Arnim,Born in Frankfurt,,https://www.google.com/search?q=Bettina+von+Arnim+Frankfurt,research search
+fra-03,FRA,Frankfurt,book,The Sorrows of Young Werther,Johann Wolfgang von Goethe,Inspired in part by nearby Wetzlar,,https://search.worldcat.org/search?q=The+Sorrows+of+Young+Werther+Johann+Wolfgang+von+Goethe,library catalog search
+fra-04,FRA,Frankfurt,book,The Seventh Cross,Anna Seghers,Rhineland and Frankfurt in Nazi Germany,,https://search.worldcat.org/search?q=The+Seventh+Cross+Anna+Seghers,library catalog search
+fra-05,FRA,Frankfurt,library,Deutsche Nationalbibliothek Frankfurt,,Library or reading room; check visitor access and hours.,,https://www.dnb.de/,website lead
+fra-06,FRA,Frankfurt,bookshop,Karl Marx Buchhandlung,,Bookselling lead; confirm current location and hours.,,https://www.google.com/search?q=Karl+Marx+Buchhandlung+Frankfurt,research search
+fra-07,FRA,Frankfurt,heritage,Goethe-Haus and German Romanticism Museum,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://deutsches-romantik-museum.de/,website lead
+muc-01,MUC,Munich,author,Thomas Mann,Thomas Mann,Lived and wrote in Munich,,https://www.google.com/search?q=Thomas+Mann+Munich,research search
+muc-02,MUC,Munich,author,Oskar Maria Graf,Oskar Maria Graf,Grew up in Bavaria and worked in Munich,,https://www.google.com/search?q=Oskar+Maria+Graf+Munich,research search
+muc-03,MUC,Munich,book,The White Rose,Inge Scholl,Nonfiction about the Munich student resistance,,https://search.worldcat.org/search?q=The+White+Rose+Inge+Scholl,library catalog search
+muc-04,MUC,Munich,library,Bavarian State Library,,Library or reading room; check visitor access and hours.,,https://www.bsb-muenchen.de/,website lead
+muc-05,MUC,Munich,bookshop,Literatur Moths,,Bookselling lead; confirm current location and hours.,,https://www.google.com/search?q=Literatur+Moths+Munich,research search
+muc-06,MUC,Munich,heritage,Monacensia im Hildebrandhaus,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://www.google.com/search?q=Monacensia+im+Hildebrandhaus+Munich,research search
+gla-01,GLA,Glasgow,author,Alasdair Gray,Alasdair Gray,Born in Glasgow,,https://www.google.com/search?q=Alasdair+Gray+Glasgow,research search
+gla-02,GLA,Glasgow,author,Douglas Stuart,Douglas Stuart,Born in Glasgow,,https://www.google.com/search?q=Douglas+Stuart+Glasgow,research search
+gla-03,GLA,Glasgow,author,Jackie Kay,Jackie Kay,Born in Edinburgh and raised near Glasgow,,https://www.google.com/search?q=Jackie+Kay+Glasgow,research search
+gla-04,GLA,Glasgow,book,Shuggie Bain,Douglas Stuart,Working-class Glasgow,,https://search.worldcat.org/search?q=Shuggie+Bain+Douglas+Stuart,library catalog search
+gla-05,GLA,Glasgow,book,Lanark,Alasdair Gray,Glasgow and its fantastical double,,https://search.worldcat.org/search?q=Lanark+Alasdair+Gray,library catalog search
+gla-06,GLA,Glasgow,library,Mitchell Library,,Library or reading room; check visitor access and hours.,,https://www.google.com/search?q=Mitchell+Library+Glasgow,research search
+gla-07,GLA,Glasgow,bookshop,Category Is Books,,Bookselling lead; confirm current location and hours.,,https://www.categoryisbooks.com/,website lead
+gla-08,GLA,Glasgow,bookshop,Voltaire & Rousseau,,Bookselling lead; confirm current location and hours.,,https://www.google.com/search?q=Voltaire+%26+Rousseau+Glasgow,research search
+gla-09,GLA,Glasgow,heritage,Alasdair Gray Archive,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://thealasdairgrayarchive.org/,website lead
+kef-01,KEF,Reykjavík,author,Halldór Laxness,Halldór Laxness,Born in Reykjavík,,https://www.google.com/search?q=Halld%C3%B3r+Laxness+Reykjav%C3%ADk,research search
+kef-02,KEF,Reykjavík,author,Auður Ava Ólafsdóttir,Auður Ava Ólafsdóttir,Born in Reykjavík,,https://www.google.com/search?q=Au%C3%B0ur+Ava+%C3%93lafsd%C3%B3ttir+Reykjav%C3%ADk,research search
+kef-03,KEF,Reykjavík,book,Independent People,Halldór Laxness,Rural Iceland,,https://search.worldcat.org/search?q=Independent+People+Halld%C3%B3r+Laxness,library catalog search
+kef-04,KEF,Reykjavík,book,Jar City,Arnaldur Indriðason,A Reykjavík crime novel,,https://search.worldcat.org/search?q=Jar+City+Arnaldur+Indri%C3%B0ason,library catalog search
+kef-05,KEF,Reykjavík,library,Reykjavík City Library,,Library or reading room; check visitor access and hours.,,https://borgarbokasafn.is/,website lead
+kef-06,KEF,Reykjavík,bookshop,Mál og menning,,Bookselling lead; confirm current location and hours.,,https://www.google.com/search?q=M%C3%A1l+og+menning+Reykjav%C3%ADk,research search
+kef-07,KEF,Reykjavík,heritage,Gljúfrasteinn,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://gljufrasteinn.is/,website lead
+kef-08,KEF,Reykjavík,heritage,Reykjavík City of Literature,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://www.google.com/search?q=Reykjav%C3%ADk+City+of+Literature+Reykjav%C3%ADk,research search
+zrh-01,ZRH,Zurich,author,Max Frisch,Max Frisch,Born in Zurich,,https://www.google.com/search?q=Max+Frisch+Zurich,research search
+zrh-02,ZRH,Zurich,author,Johanna Spyri,Johanna Spyri,Born in nearby Hirzel,,https://www.google.com/search?q=Johanna+Spyri+Zurich,research search
+zrh-03,ZRH,Zurich,book,Stiller,Max Frisch,Swiss identity and a Zurich prison,,https://search.worldcat.org/search?q=Stiller+Max+Frisch,library catalog search
+zrh-04,ZRH,Zurich,book,Heidi,Johanna Spyri,"The Swiss Alps, a regional reading",,https://search.worldcat.org/search?q=Heidi+Johanna+Spyri,library catalog search
+zrh-05,ZRH,Zurich,library,Zentralbibliothek Zürich,,Library or reading room; check visitor access and hours.,,https://www.zb.uzh.ch/,website lead
+zrh-06,ZRH,Zurich,bookshop,Orell Füssli Kramhof,,Bookselling lead; confirm current location and hours.,,https://www.google.com/search?q=Orell+F%C3%BCssli+Kramhof+Zurich,research search
+zrh-07,ZRH,Zurich,heritage,James Joyce Foundation,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://www.joycefoundation.ch/,website lead
+zrh-08,ZRH,Zurich,heritage,Johanna Spyri Museum Hirzel,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://www.google.com/search?q=Johanna+Spyri+Museum+Hirzel+Zurich,research search
+gva-01,GVA,Geneva,author,Jean-Jacques Rousseau,Jean-Jacques Rousseau,Born in Geneva,,https://www.google.com/search?q=Jean-Jacques+Rousseau+Geneva,research search
+gva-02,GVA,Geneva,author,Mary Shelley,Mary Shelley,Stayed by Lake Geneva during the genesis of Frankenstein,,https://www.google.com/search?q=Mary+Shelley+Geneva,research search
+gva-03,GVA,Geneva,book,Frankenstein,Mary Shelley,Geneva and Alpine landscapes,,https://search.worldcat.org/search?q=Frankenstein+Mary+Shelley,library catalog search
+gva-04,GVA,Geneva,book,"Julie, or the New Heloise",Jean-Jacques Rousseau,Lake Geneva region,,https://search.worldcat.org/search?q=Julie%2C+or+the+New+Heloise+Jean-Jacques+Rousseau,library catalog search
+gva-05,GVA,Geneva,library,Bibliothèque de Genève,,Library or reading room; check visitor access and hours.,,https://www.bge-geneve.ch/,website lead
+gva-06,GVA,Geneva,bookshop,Librairie du Boulevard,,Bookselling lead; confirm current location and hours.,,https://www.google.com/search?q=Librairie+du+Boulevard+Geneva,research search
+gva-07,GVA,Geneva,heritage,Maison de Rousseau et de la Littérature,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://m-r-l.ch/,website lead
+bru-01,BRU,Brussels,author,Hergé,Hergé,Born in Etterbeek,,https://www.google.com/search?q=Herg%C3%A9+Brussels,research search
+bru-02,BRU,Brussels,author,Amélie Nothomb,Amélie Nothomb,Belgian writer with Brussels ties,,https://www.google.com/search?q=Am%C3%A9lie+Nothomb+Brussels,research search
+bru-03,BRU,Brussels,book,The Adventures of Tintin: The Secret of the Unicorn,Hergé,Brussels-inspired urban settings,,https://search.worldcat.org/search?q=The+Adventures+of+Tintin%3A+The+Secret+of+the+Unicorn+Herg%C3%A9,library catalog search
+bru-04,BRU,Brussels,book,Villette,Charlotte Brontë,Fictional city modeled on Brussels,,https://search.worldcat.org/search?q=Villette+Charlotte+Bront%C3%AB,library catalog search
+bru-05,BRU,Brussels,library,KBR Royal Library,,Library or reading room; check visitor access and hours.,,https://www.kbr.be/,website lead
+bru-06,BRU,Brussels,bookshop,Passa Porta Bookshop,,Bookselling lead; confirm current location and hours.,,https://www.passaporta.be/,website lead
+bru-07,BRU,Brussels,heritage,Belgian Comic Strip Center,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://www.comicscenter.net/,website lead
+ath-01,ATH,Athens,author,Giorgos Seferis,Giorgos Seferis,Lived and studied in Athens,,https://www.google.com/search?q=Giorgos+Seferis+Athens,research search
+ath-02,ATH,Athens,author,Nikos Kazantzakis,Nikos Kazantzakis,Studied in Athens,,https://www.google.com/search?q=Nikos+Kazantzakis+Athens,research search
+ath-03,ATH,Athens,book,Deadline in Athens,Petros Markaris,An Inspector Haritos mystery in modern Athens,,https://groveatlantic.com/book/deadline-in-athens/,publisher source
+ath-04,ATH,Athens,book,The Athenian Murders,José Carlos Somoza,A mystery set in ancient Athens,,https://search.worldcat.org/search?q=The+Athenian+Murders+Jos%C3%A9+Carlos+Somoza,library catalog search
+ath-05,ATH,Athens,library,National Library of Greece at SNFCC,,Library or reading room; check visitor access and hours.,,https://www.nlg.gr/,website lead
+ath-06,ATH,Athens,bookshop,Politeia Bookstore,,Bookselling lead; confirm current location and hours.,,https://www.google.com/search?q=Politeia+Bookstore+Athens,research search
+ath-07,ATH,Athens,heritage,Benaki Museum Ghika Gallery,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://www.benaki.org/,website lead
+hnd-01,HND NRT,Tokyo,author,Haruki Murakami,Haruki Murakami,Studied and ran a jazz bar in Tokyo,,https://www.google.com/search?q=Haruki+Murakami+Tokyo,research search
+hnd-02,HND NRT,Tokyo,author,Natsume Sōseki,Natsume Sōseki,Born in Edo,,https://www.google.com/search?q=Natsume+S%C5%8Dseki+Tokyo,research search
+hnd-03,HND NRT,Tokyo,author,Yukio Mishima,Yukio Mishima,Born in Tokyo,,https://www.google.com/search?q=Yukio+Mishima+Tokyo,research search
+hnd-04,HND NRT,Tokyo,book,Norwegian Wood,Haruki Murakami,1960s Tokyo and its outskirts,,https://search.worldcat.org/search?q=Norwegian+Wood+Haruki+Murakami,library catalog search
+hnd-05,HND NRT,Tokyo,book,Kokoro,Natsume Sōseki,Meiji-era Tokyo and Kamakura,,https://search.worldcat.org/search?q=Kokoro+Natsume+S%C5%8Dseki,library catalog search
+hnd-06,HND NRT,Tokyo,book,Convenience Store Woman,Sayaka Murata,Contemporary Tokyo,,https://search.worldcat.org/search?q=Convenience+Store+Woman+Sayaka+Murata,library catalog search
+hnd-07,HND NRT,Tokyo,library,National Diet Library,,Library or reading room; check visitor access and hours.,,https://www.ndl.go.jp/en/,website lead
+hnd-08,HND NRT,Tokyo,bookshop,Books Kinokuniya Shinjuku,,Bookselling lead; confirm current location and hours.,,https://www.kinokuniya.co.jp/,website lead
+hnd-09,HND NRT,Tokyo,bookshop,Daikanyama Tsutaya Books,,Bookselling lead; confirm current location and hours.,,https://www.google.com/search?q=Daikanyama+Tsutaya+Books+Tokyo,research search
+hnd-10,HND NRT,Tokyo,heritage,Soseki Sanbo Memorial Museum,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://www.google.com/search?q=Soseki+Sanbo+Memorial+Museum+Tokyo,research search
+hnd-11,HND NRT,Tokyo,heritage,Waseda International House of Literature,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://www.waseda.jp/culture/wihl/,website lead
+kix-01,KIX,Osaka / Kyoto,author,Yasunari Kawabata,Yasunari Kawabata,Born in Osaka,,https://www.google.com/search?q=Yasunari+Kawabata+Osaka+%2F+Kyoto,research search
+kix-02,KIX,Osaka / Kyoto,author,Jun'ichirō Tanizaki,Jun'ichirō Tanizaki,Lived in the Kansai region,,https://www.google.com/search?q=Jun%27ichir%C5%8D+Tanizaki+Osaka+%2F+Kyoto,research search
+kix-03,KIX,Osaka / Kyoto,book,The Makioka Sisters,Jun'ichirō Tanizaki,Osaka and the Hanshin region,,https://search.worldcat.org/search?q=The+Makioka+Sisters+Jun%27ichir%C5%8D+Tanizaki,library catalog search
+kix-04,KIX,Osaka / Kyoto,book,The Old Capital,Yasunari Kawabata,Kyoto,,https://search.worldcat.org/search?q=The+Old+Capital+Yasunari+Kawabata,library catalog search
+kix-05,KIX,Osaka / Kyoto,library,Osaka Prefectural Nakanoshima Library,,Library or reading room; check visitor access and hours.,,https://www.google.com/search?q=Osaka+Prefectural+Nakanoshima+Library+Osaka+%2F+Kyoto,research search
+kix-06,KIX,Osaka / Kyoto,bookshop,Maruzen Kyoto,,Bookselling lead; confirm current location and hours.,,https://www.google.com/search?q=Maruzen+Kyoto+Osaka+%2F+Kyoto,research search
+kix-07,KIX,Osaka / Kyoto,heritage,Kyoto International Manga Museum,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://kyotomm.jp/,website lead
+kix-08,KIX,Osaka / Kyoto,heritage,Tanizaki Jun'ichiro Memorial Museum Ashiya,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://www.google.com/search?q=Tanizaki+Jun%27ichiro+Memorial+Museum+Ashiya+Osaka+%2F+Kyoto,research search
+icn-01,ICN,Seoul,author,Han Kang,Han Kang,Grew up in Seoul,,https://www.google.com/search?q=Han+Kang+Seoul,research search
+icn-02,ICN,Seoul,author,Kyung-sook Shin,Kyung-sook Shin,Lived and studied in Seoul,,https://www.google.com/search?q=Kyung-sook+Shin+Seoul,research search
+icn-03,ICN,Seoul,book,The Vegetarian,Han Kang,Contemporary Seoul,,https://search.worldcat.org/search?q=The+Vegetarian+Han+Kang,library catalog search
+icn-04,ICN,Seoul,book,Please Look After Mom,Kyung-sook Shin,A family's search in Seoul,,https://search.worldcat.org/search?q=Please+Look+After+Mom+Kyung-sook+Shin,library catalog search
+icn-05,ICN,Seoul,library,Starfield Library,,Library or reading room; check visitor access and hours.,,https://www.google.com/search?q=Starfield+Library+Seoul,research search
+icn-06,ICN,Seoul,library,National Library of Korea,,Library or reading room; check visitor access and hours.,,https://www.nl.go.kr/,website lead
+icn-07,ICN,Seoul,bookshop,Kyobo Book Centre Gwanghwamun,,Bookselling lead; confirm current location and hours.,,https://www.google.com/search?q=Kyobo+Book+Centre+Gwanghwamun+Seoul,research search
+tpe-01,TPE,Taipei,author,Pai Hsien-yung,Pai Hsien-yung,Studied in Taipei and set fiction there,,https://www.google.com/search?q=Pai+Hsien-yung+Taipei,research search
+tpe-02,TPE,Taipei,author,Wu Ming-yi,Wu Ming-yi,Born in Taipei,,https://www.google.com/search?q=Wu+Ming-yi+Taipei,research search
+tpe-03,TPE,Taipei,book,Crystal Boys,Pai Hsien-yung,Queer life in 1970s Taipei,,https://search.worldcat.org/search?q=Crystal+Boys+Pai+Hsien-yung,library catalog search
+tpe-04,TPE,Taipei,book,The Stolen Bicycle,Wu Ming-yi,Taiwanese memory and history including Taipei,,https://search.worldcat.org/search?q=The+Stolen+Bicycle+Wu+Ming-yi,library catalog search
+tpe-05,TPE,Taipei,library,National Central Library,,Library or reading room; check visitor access and hours.,,https://www.ncl.edu.tw/,website lead
+tpe-06,TPE,Taipei,bookshop,Eslite Spectrum Songyan,,Bookselling lead; confirm current location and hours.,,https://www.google.com/search?q=Eslite+Spectrum+Songyan+Taipei,research search
+tpe-07,TPE,Taipei,heritage,Taipei Literature House,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://www.google.com/search?q=Taipei+Literature+House+Taipei,research search
+hkg-01,HKG,Hong Kong,author,Eileen Chang,Eileen Chang,Studied at the University of Hong Kong,,https://www.google.com/search?q=Eileen+Chang+Hong+Kong,research search
+hkg-02,HKG,Hong Kong,author,Xi Xi,Xi Xi,Lived and wrote in Hong Kong,,https://www.google.com/search?q=Xi+Xi+Hong+Kong,research search
+hkg-03,HKG,Hong Kong,book,Love in a Fallen City,Eileen Chang,Hong Kong and Shanghai in wartime,,https://search.worldcat.org/search?q=Love+in+a+Fallen+City+Eileen+Chang,library catalog search
+hkg-04,HKG,Hong Kong,book,My City,Xi Xi,An imaginative portrait of Hong Kong,,https://search.worldcat.org/search?q=My+City+Xi+Xi,library catalog search
+hkg-05,HKG,Hong Kong,library,Hong Kong Central Library,,Library or reading room; check visitor access and hours.,,https://www.hkpl.gov.hk/,website lead
+hkg-06,HKG,Hong Kong,bookshop,Kubrick,,Bookselling lead; confirm current location and hours.,,https://www.google.com/search?q=Kubrick+Hong+Kong,research search
+hkg-07,HKG,Hong Kong,bookshop,Bookazine,,Bookselling lead; confirm current location and hours.,,https://www.google.com/search?q=Bookazine+Hong+Kong,research search
+hkg-08,HKG,Hong Kong,heritage,Hong Kong Literary Festival,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://www.festival.org.hk/,website lead
+sin-01,SIN,Singapore,author,Catherine Lim,Catherine Lim,Longtime Singapore writer,,https://www.google.com/search?q=Catherine+Lim+Singapore,research search
+sin-02,SIN,Singapore,author,Alfian Sa'at,Alfian Sa'at,Born in Singapore,,https://www.google.com/search?q=Alfian+Sa%27at+Singapore,research search
+sin-03,SIN,Singapore,book,The Singapore Grip,J. G. Farrell,Singapore before the Japanese invasion,,https://search.worldcat.org/search?q=The+Singapore+Grip+J.+G.+Farrell,library catalog search
+sin-04,SIN,Singapore,book,The Art of Charlie Chan Hock Chye,Sonny Liew,Singapore's political and cultural history,,https://search.worldcat.org/search?q=The+Art+of+Charlie+Chan+Hock+Chye+Sonny+Liew,library catalog search
+sin-05,SIN,Singapore,library,National Library Building,,Library or reading room; check visitor access and hours.,,https://www.nlb.gov.sg/,website lead
+sin-06,SIN,Singapore,bookshop,Kinokuniya Singapore,,Bookselling lead; confirm current location and hours.,,https://www.google.com/search?q=Kinokuniya+Singapore+Singapore,research search
+sin-07,SIN,Singapore,heritage,National Library literary collections,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://www.nlb.gov.sg/,website lead
+bkk-01,BKK,Bangkok,author,S. P. Somtow,S. P. Somtow,Born in Bangkok,,https://www.google.com/search?q=S.+P.+Somtow+Bangkok,research search
+bkk-02,BKK,Bangkok,author,Prabda Yoon,Prabda Yoon,Born in Bangkok,,https://www.google.com/search?q=Prabda+Yoon+Bangkok,research search
+bkk-03,BKK,Bangkok,book,The Sad Part Was,Prabda Yoon,Stories of modern urban Thai life,,https://search.worldcat.org/search?q=The+Sad+Part+Was+Prabda+Yoon,library catalog search
+bkk-04,BKK,Bangkok,book,Bangkok 8,John Burdett,Bangkok crime fiction,,https://search.worldcat.org/search?q=Bangkok+8+John+Burdett,library catalog search
+bkk-05,BKK,Bangkok,library,Neilson Hays Library,,Library or reading room; check visitor access and hours.,,https://neilsonhayslibrary.org/,website lead
+bkk-06,BKK,Bangkok,bookshop,Dasa Book Cafe,,Bookselling lead; confirm current location and hours.,,https://www.dasabookcafe.com/,website lead
+del-01,DEL,Delhi,author,Khushwant Singh,Khushwant Singh,Lived and wrote in Delhi,,https://www.google.com/search?q=Khushwant+Singh+Delhi,research search
+del-02,DEL,Delhi,author,Arundhati Roy,Arundhati Roy,Lives in Delhi,,https://www.google.com/search?q=Arundhati+Roy+Delhi,research search
+del-03,DEL,Delhi,book,Clear Light of Day,Anita Desai,An Old Delhi family,,https://search.worldcat.org/search?q=Clear+Light+of+Day+Anita+Desai,library catalog search
+del-04,DEL,Delhi,book,Delhi: A Novel,Khushwant Singh,Centuries of Delhi history,,https://search.worldcat.org/search?q=Delhi%3A+A+Novel+Khushwant+Singh,library catalog search
+del-05,DEL,Delhi,library,Delhi Public Library,,Library or reading room; check visitor access and hours.,,https://www.google.com/search?q=Delhi+Public+Library+Delhi,research search
+del-06,DEL,Delhi,bookshop,Bahrisons Booksellers,,Bookselling lead; confirm current location and hours.,,https://www.google.com/search?q=Bahrisons+Booksellers+Delhi,research search
+del-07,DEL,Delhi,bookshop,The Bookshop Jor Bagh,,Bookselling lead; confirm current location and hours.,,https://www.google.com/search?q=The+Bookshop+Jor+Bagh+Delhi,research search
+del-08,DEL,Delhi,heritage,Ghalib ki Haveli,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://www.google.com/search?q=Ghalib+ki+Haveli+Delhi,research search
+eze-01,EZE,Buenos Aires,author,Jorge Luis Borges,Jorge Luis Borges,Born in Buenos Aires,,https://www.google.com/search?q=Jorge+Luis+Borges+Buenos+Aires,research search
+eze-02,EZE,Buenos Aires,author,Julio Cortázar,Julio Cortázar,Grew up in Argentina and studied in Buenos Aires,,https://www.google.com/search?q=Julio+Cort%C3%A1zar+Buenos+Aires,research search
+eze-03,EZE,Buenos Aires,author,Silvina Ocampo,Silvina Ocampo,Born in Buenos Aires,,https://www.google.com/search?q=Silvina+Ocampo+Buenos+Aires,research search
+eze-04,EZE,Buenos Aires,book,Ficciones,Jorge Luis Borges,Includes Buenos Aires settings and literary labyrinths,,https://search.worldcat.org/search?q=Ficciones+Jorge+Luis+Borges,library catalog search
+eze-05,EZE,Buenos Aires,book,The Tunnel,Ernesto Sabato,Psychological fiction in Buenos Aires,,https://search.worldcat.org/search?q=The+Tunnel+Ernesto+Sabato,library catalog search
+eze-06,EZE,Buenos Aires,book,Hopscotch,Julio Cortázar,Paris and Buenos Aires,,https://search.worldcat.org/search?q=Hopscotch+Julio+Cort%C3%A1zar,library catalog search
+eze-07,EZE,Buenos Aires,library,Biblioteca Nacional Mariano Moreno,,Library or reading room; check visitor access and hours.,,https://www.bn.gob.ar/,website lead
+eze-08,EZE,Buenos Aires,bookshop,El Ateneo Grand Splendid,,Bookselling lead; confirm current location and hours.,,https://www.google.com/search?q=El+Ateneo+Grand+Splendid+Buenos+Aires,research search
+eze-09,EZE,Buenos Aires,bookshop,Eterna Cadencia,,Bookselling lead; confirm current location and hours.,,https://eternacadencia.com.ar/,website lead
+eze-10,EZE,Buenos Aires,heritage,Museo Casa de Ricardo Rojas,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://www.google.com/search?q=Museo+Casa+de+Ricardo+Rojas+Buenos+Aires,research search
+eze-11,EZE,Buenos Aires,heritage,Fundación Internacional Jorge Luis Borges,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://www.google.com/search?q=Fundaci%C3%B3n+Internacional+Jorge+Luis+Borges+Buenos+Aires,research search
+mex-01,MEX,Mexico City,author,Carlos Fuentes,Carlos Fuentes,Grew up partly abroad and became a major Mexican literary figure,,https://www.google.com/search?q=Carlos+Fuentes+Mexico+City,research search
+mex-02,MEX,Mexico City,author,Elena Poniatowska,Elena Poniatowska,Longtime Mexico City writer,,https://www.google.com/search?q=Elena+Poniatowska+Mexico+City,research search
+mex-03,MEX,Mexico City,author,José Emilio Pacheco,José Emilio Pacheco,Born in Mexico City,,https://www.google.com/search?q=Jos%C3%A9+Emilio+Pacheco+Mexico+City,research search
+mex-04,MEX,Mexico City,book,The Years with Laura Díaz,Carlos Fuentes,Mexico City and twentieth-century Mexico,,https://search.worldcat.org/search?q=The+Years+with+Laura+D%C3%ADaz+Carlos+Fuentes,library catalog search
+mex-05,MEX,Mexico City,book,Battles in the Desert,José Emilio Pacheco,Childhood in mid-century Mexico City,,https://search.worldcat.org/search?q=Battles+in+the+Desert+Jos%C3%A9+Emilio+Pacheco,library catalog search
+mex-06,MEX,Mexico City,library,Biblioteca Vasconcelos,,Library or reading room; check visitor access and hours.,,https://www.google.com/search?q=Biblioteca+Vasconcelos+Mexico+City,research search
+mex-07,MEX,Mexico City,library,Biblioteca de México,,Library or reading room; check visitor access and hours.,,https://www.google.com/search?q=Biblioteca+de+M%C3%A9xico+Mexico+City,research search
+mex-08,MEX,Mexico City,bookshop,Cafebrería El Péndulo,,Bookselling lead; confirm current location and hours.,,https://pendulo.com/,website lead
+mex-09,MEX,Mexico City,bookshop,Librería Rosario Castellanos,,Bookselling lead; confirm current location and hours.,,https://www.google.com/search?q=Librer%C3%ADa+Rosario+Castellanos+Mexico+City,research search
+bog-01,BOG,Bogotá,author,Gabriel García Márquez,Gabriel García Márquez,Studied and worked as a journalist in Bogotá,,https://www.google.com/search?q=Gabriel+Garc%C3%ADa+M%C3%A1rquez+Bogot%C3%A1,research search
+bog-02,BOG,Bogotá,author,Laura Restrepo,Laura Restrepo,Born in Bogotá,,https://www.google.com/search?q=Laura+Restrepo+Bogot%C3%A1,research search
+bog-03,BOG,Bogotá,book,Delirium,Laura Restrepo,A Bogotá family amid political violence,,https://search.worldcat.org/search?q=Delirium+Laura+Restrepo,library catalog search
+bog-04,BOG,Bogotá,book,The Sound of Things Falling,Juan Gabriel Vásquez,Bogotá and the legacy of the drug trade,,https://search.worldcat.org/search?q=The+Sound+of+Things+Falling+Juan+Gabriel+V%C3%A1squez,library catalog search
+bog-05,BOG,Bogotá,library,Biblioteca Luis Ángel Arango,,Library or reading room; check visitor access and hours.,,https://www.banrepcultural.org/,website lead
+bog-06,BOG,Bogotá,library,Biblioteca Virgilio Barco,,Library or reading room; check visitor access and hours.,,https://www.google.com/search?q=Biblioteca+Virgilio+Barco+Bogot%C3%A1,research search
+bog-07,BOG,Bogotá,bookshop,Librería Lerner,,Bookselling lead; confirm current location and hours.,,https://www.google.com/search?q=Librer%C3%ADa+Lerner+Bogot%C3%A1,research search
+bog-08,BOG,Bogotá,heritage,Casa de Poesía Silva,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://www.google.com/search?q=Casa+de+Poes%C3%ADa+Silva+Bogot%C3%A1,research search
+ctg-01,CTG,Cartagena,author,Gabriel García Márquez,Gabriel García Márquez,Worked as a journalist in Cartagena,,https://www.google.com/search?q=Gabriel+Garc%C3%ADa+M%C3%A1rquez+Cartagena,research search
+ctg-02,CTG,Cartagena,author,Germán Espinosa,Germán Espinosa,Born in Cartagena,,https://www.google.com/search?q=Germ%C3%A1n+Espinosa+Cartagena,research search
+ctg-03,CTG,Cartagena,book,Love in the Time of Cholera,Gabriel García Márquez,A fictional Caribbean port evokes Cartagena,,https://search.worldcat.org/search?q=Love+in+the+Time+of+Cholera+Gabriel+Garc%C3%ADa+M%C3%A1rquez,library catalog search
+ctg-04,CTG,Cartagena,book,The Weaver of Crowns,Germán Espinosa,Colonial Cartagena,,https://search.worldcat.org/search?q=The+Weaver+of+Crowns+Germ%C3%A1n+Espinosa,library catalog search
+ctg-05,CTG,Cartagena,library,Biblioteca Bartolomé Calvo,,Library or reading room; check visitor access and hours.,,https://www.google.com/search?q=Biblioteca+Bartolom%C3%A9+Calvo+Cartagena,research search
+ctg-06,CTG,Cartagena,bookshop,Ábaco Libros y Café,,Bookselling lead; confirm current location and hours.,,https://www.google.com/search?q=%C3%81baco+Libros+y+Caf%C3%A9+Cartagena,research search
+ctg-07,CTG,Cartagena,heritage,Gabriel García Márquez literary walk in the old city,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://www.google.com/search?q=Gabriel+Garc%C3%ADa+M%C3%A1rquez+literary+walk+in+the+old+city+Cartagena,research search
+lim-01,LIM,Lima,author,Mario Vargas Llosa,Mario Vargas Llosa,Studied and lived in Lima,,https://www.google.com/search?q=Mario+Vargas+Llosa+Lima,research search
+lim-02,LIM,Lima,author,Julio Ramón Ribeyro,Julio Ramón Ribeyro,Born in Lima,,https://www.google.com/search?q=Julio+Ram%C3%B3n+Ribeyro+Lima,research search
+lim-03,LIM,Lima,book,The Time of the Hero,Mario Vargas Llosa,Military school in Lima,,https://search.worldcat.org/search?q=The+Time+of+the+Hero+Mario+Vargas+Llosa,library catalog search
+lim-04,LIM,Lima,book,Conversation in the Cathedral,Mario Vargas Llosa,Lima under the Odría dictatorship,,https://search.worldcat.org/search?q=Conversation+in+the+Cathedral+Mario+Vargas+Llosa,library catalog search
+lim-05,LIM,Lima,library,Biblioteca Nacional del Perú,,Library or reading room; check visitor access and hours.,,https://www.bnp.gob.pe/,website lead
+lim-06,LIM,Lima,bookshop,Librería El Virrey,,Bookselling lead; confirm current location and hours.,,https://www.google.com/search?q=Librer%C3%ADa+El+Virrey+Lima,research search
+lim-07,LIM,Lima,heritage,Casa de la Literatura Peruana,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://www.casadelaliteratura.gob.pe/,website lead
+scl-01,SCL,Santiago,author,Pablo Neruda,Pablo Neruda,Lived in Santiago,,https://www.google.com/search?q=Pablo+Neruda+Santiago,research search
+scl-02,SCL,Santiago,author,Isabel Allende,Isabel Allende,Grew up and worked in Chile,,https://www.google.com/search?q=Isabel+Allende+Santiago,research search
+scl-03,SCL,Santiago,book,The House of the Spirits,Isabel Allende,A fictional country closely modeled on Chile,,https://search.worldcat.org/search?q=The+House+of+the+Spirits+Isabel+Allende,library catalog search
+scl-04,SCL,Santiago,book,The Postman,Antonio Skármeta,"Coastal Chile, a regional reading",,https://search.worldcat.org/search?q=The+Postman+Antonio+Sk%C3%A1rmeta,library catalog search
+scl-05,SCL,Santiago,library,Biblioteca Nacional de Chile,,Library or reading room; check visitor access and hours.,,https://www.bibliotecanacional.gob.cl/,website lead
+scl-06,SCL,Santiago,bookshop,Librería Catalonia,,Bookselling lead; confirm current location and hours.,,https://www.google.com/search?q=Librer%C3%ADa+Catalonia+Santiago,research search
+scl-07,SCL,Santiago,heritage,La Chascona,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://fundacionneruda.org/,website lead
+gru-01,GRU,São Paulo,author,Mário de Andrade,Mário de Andrade,Born in São Paulo,,https://www.google.com/search?q=M%C3%A1rio+de+Andrade+S%C3%A3o+Paulo,research search
+gru-02,GRU,São Paulo,author,Lygia Fagundes Telles,Lygia Fagundes Telles,Born in São Paulo,,https://www.google.com/search?q=Lygia+Fagundes+Telles+S%C3%A3o+Paulo,research search
+gru-03,GRU,São Paulo,book,Macunaíma,Mário de Andrade,Includes a journey to São Paulo,,https://search.worldcat.org/search?q=Macuna%C3%ADma+M%C3%A1rio+de+Andrade,library catalog search
+gru-04,GRU,São Paulo,book,The Girls,Lygia Fagundes Telles,Three students in dictatorship-era São Paulo,,https://search.worldcat.org/search?q=The+Girls+Lygia+Fagundes+Telles,library catalog search
+gru-05,GRU,São Paulo,library,Biblioteca Mário de Andrade,,Library or reading room; check visitor access and hours.,,https://www.google.com/search?q=Biblioteca+M%C3%A1rio+de+Andrade+S%C3%A3o+Paulo,research search
+gru-06,GRU,São Paulo,bookshop,Livraria da Vila,,Bookselling lead; confirm current location and hours.,,https://www.livrariadavila.com.br/,website lead
+gru-07,GRU,São Paulo,heritage,Casa Mário de Andrade,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://www.google.com/search?q=Casa+M%C3%A1rio+de+Andrade+S%C3%A3o+Paulo,research search
+gig-01,GIG,Rio de Janeiro,author,Machado de Assis,Machado de Assis,Born in Rio,,https://www.google.com/search?q=Machado+de+Assis+Rio+de+Janeiro,research search
+gig-02,GIG,Rio de Janeiro,author,Clarice Lispector,Clarice Lispector,Lived and wrote in Rio,,https://www.google.com/search?q=Clarice+Lispector+Rio+de+Janeiro,research search
+gig-03,GIG,Rio de Janeiro,book,Dom Casmurro,Machado de Assis,Nineteenth-century Rio,,https://search.worldcat.org/search?q=Dom+Casmurro+Machado+de+Assis,library catalog search
+gig-04,GIG,Rio de Janeiro,book,The Hour of the Star,Clarice Lispector,A young migrant in Rio,,https://search.worldcat.org/search?q=The+Hour+of+the+Star+Clarice+Lispector,library catalog search
+gig-05,GIG,Rio de Janeiro,library,Real Gabinete Português de Leitura,,Library or reading room; check visitor access and hours.,,https://www.realgabinete.com.br/,website lead
+gig-06,GIG,Rio de Janeiro,library,Biblioteca Nacional,,Library or reading room; check visitor access and hours.,,https://www.gov.br/bn/,website lead
+gig-07,GIG,Rio de Janeiro,bookshop,Livraria da Travessa,,Bookselling lead; confirm current location and hours.,,https://www.travessa.com.br/,website lead
+gig-08,GIG,Rio de Janeiro,heritage,Academia Brasileira de Letras,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://www.academia.org.br/,website lead
+cpt-01,CPT,Cape Town,author,J. M. Coetzee,J. M. Coetzee,Born in Cape Town,,https://www.google.com/search?q=J.+M.+Coetzee+Cape+Town,research search
+cpt-02,CPT,Cape Town,author,Damon Galgut,Damon Galgut,Lives in Cape Town,,https://www.google.com/search?q=Damon+Galgut+Cape+Town,research search
+cpt-03,CPT,Cape Town,book,Disgrace,J. M. Coetzee,Cape Town and the Eastern Cape,,https://search.worldcat.org/search?q=Disgrace+J.+M.+Coetzee,library catalog search
+cpt-04,CPT,Cape Town,library,National Library of South Africa Cape Town,,Library or reading room; check visitor access and hours.,,https://www.nlsa.ac.za/,website lead
+cpt-05,CPT,Cape Town,bookshop,The Book Lounge,,Bookselling lead; confirm current location and hours.,,https://booklounge.co.za/,website lead
+cpt-06,CPT,Cape Town,heritage,District Six Museum,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://www.districtsix.co.za/,website lead
+jnb-01,JNB,Johannesburg,author,Nadine Gordimer,Nadine Gordimer,Born in nearby Springs and lived in Johannesburg,,https://www.google.com/search?q=Nadine+Gordimer+Johannesburg,research search
+jnb-02,JNB,Johannesburg,author,Miriam Tlali,Miriam Tlali,Born in Johannesburg,,https://www.google.com/search?q=Miriam+Tlali+Johannesburg,research search
+jnb-03,JNB,Johannesburg,book,The Pickup,Nadine Gordimer,Johannesburg and an unnamed Arab country,,https://search.worldcat.org/search?q=The+Pickup+Nadine+Gordimer,library catalog search
+jnb-04,JNB,Johannesburg,book,Muriel at Metropolitan,Miriam Tlali,Apartheid-era Johannesburg,,https://search.worldcat.org/search?q=Muriel+at+Metropolitan+Miriam+Tlali,library catalog search
+jnb-05,JNB,Johannesburg,library,Johannesburg City Library,,Library or reading room; check visitor access and hours.,,https://www.google.com/search?q=Johannesburg+City+Library+Johannesburg,research search
+jnb-06,JNB,Johannesburg,bookshop,Bridge Books,,Bookselling lead; confirm current location and hours.,,https://www.google.com/search?q=Bridge+Books+Johannesburg,research search
+jnb-07,JNB,Johannesburg,heritage,Literary heritage at Constitution Hill,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://www.constitutionhill.org.za/,website lead
+syd-01,SYD,Sydney,author,Patrick White,Patrick White,Lived and wrote in Sydney,,https://www.google.com/search?q=Patrick+White+Sydney,research search
+syd-02,SYD,Sydney,author,Kate Grenville,Kate Grenville,Born in Sydney,,https://www.google.com/search?q=Kate+Grenville+Sydney,research search
+syd-03,SYD,Sydney,book,The Secret River,Kate Grenville,Hawkesbury River and colonial Sydney,,https://search.worldcat.org/search?q=The+Secret+River+Kate+Grenville,library catalog search
+syd-04,SYD,Sydney,book,The Vivisector,Patrick White,An artist's life in Sydney,,https://search.worldcat.org/search?q=The+Vivisector+Patrick+White,library catalog search
+syd-05,SYD,Sydney,library,State Library of New South Wales,,Library or reading room; check visitor access and hours.,,https://www.sl.nsw.gov.au/,website lead
+syd-06,SYD,Sydney,bookshop,Gleebooks,,Bookselling lead; confirm current location and hours.,,https://www.gleebooks.com.au/,website lead
+syd-07,SYD,Sydney,bookshop,Kinokuniya Sydney,,Bookselling lead; confirm current location and hours.,,https://www.google.com/search?q=Kinokuniya+Sydney+Sydney,research search
+syd-08,SYD,Sydney,heritage,May Gibbs' Nutcote,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://www.nutcote.org/,website lead
+mel-01,MEL,Melbourne,author,Helen Garner,Helen Garner,Longtime Melbourne writer,,https://www.google.com/search?q=Helen+Garner+Melbourne,research search
+mel-02,MEL,Melbourne,author,Christos Tsiolkas,Christos Tsiolkas,Born in Melbourne,,https://www.google.com/search?q=Christos+Tsiolkas+Melbourne,research search
+mel-03,MEL,Melbourne,book,Monkey Grip,Helen Garner,1970s inner Melbourne,,https://search.worldcat.org/search?q=Monkey+Grip+Helen+Garner,library catalog search
+mel-04,MEL,Melbourne,book,The Slap,Christos Tsiolkas,Suburban Melbourne,,https://search.worldcat.org/search?q=The+Slap+Christos+Tsiolkas,library catalog search
+mel-05,MEL,Melbourne,library,State Library Victoria,,Library or reading room; check visitor access and hours.,,https://www.slv.vic.gov.au/,website lead
+mel-06,MEL,Melbourne,bookshop,Readings Carlton,,Bookselling lead; confirm current location and hours.,,https://www.readings.com.au/,website lead
+mel-07,MEL,Melbourne,heritage,The Wheeler Centre,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://www.wheelercentre.com/,website lead
+akl-01,AKL,Auckland,author,Witi Ihimaera,Witi Ihimaera,Lived and taught in Auckland,,https://www.google.com/search?q=Witi+Ihimaera+Auckland,research search
+akl-02,AKL,Auckland,author,Albert Wendt,Albert Wendt,Taught at the University of Auckland,,https://www.google.com/search?q=Albert+Wendt+Auckland,research search
+akl-03,AKL,Auckland,library,Auckland Central City Library,,Library or reading room; check visitor access and hours.,,https://www.aucklandlibraries.govt.nz/,website lead
+akl-04,AKL,Auckland,bookshop,Unity Books Auckland,,Bookselling lead; confirm current location and hours.,,https://unitybooks.nz/,website lead
+akl-05,AKL,Auckland,heritage,Auckland Writers Festival,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://www.writersfestival.co.nz/,website lead
+akl-06,AKL,Auckland,book,Isobar Precinct,Angelique Kasmara,"A mystery in inner-city Auckland, including Karangahape Road and Symonds Street Cemetery",,https://thecubapress.nz/shop/isobar-precinct/,publisher source
+akl-07,AKL,Auckland,author,Paula Morris,Paula Morris,Born in Auckland; award-winning novelist and creative-writing teacher,,https://www.anzliterature.com/member/paula-morris/,author profile
+chc-01,CHC,Christchurch,author,Ngaio Marsh,Ngaio Marsh,Born in Christchurch,,https://www.google.com/search?q=Ngaio+Marsh+Christchurch,research search
+chc-02,CHC,Christchurch,author,Margaret Mahy,Margaret Mahy,Lived near Christchurch,,https://www.google.com/search?q=Margaret+Mahy+Christchurch,research search
+chc-03,CHC,Christchurch,book,The Changeover,Margaret Mahy,A fictionalized Christchurch,,https://search.worldcat.org/search?q=The+Changeover+Margaret+Mahy,library catalog search
+chc-04,CHC,Christchurch,book,Died in the Wool,Ngaio Marsh,Rural South Island setting,,https://search.worldcat.org/search?q=Died+in+the+Wool+Ngaio+Marsh,library catalog search
+chc-05,CHC,Christchurch,library,Tūranga Central Library,,Library or reading room; check visitor access and hours.,,https://my.christchurchcitylibraries.com/,website lead
+chc-06,CHC,Christchurch,bookshop,Scorpio Books,,Bookselling lead; confirm current location and hours.,,https://scorpiobooks.co.nz/,website lead
+chc-07,CHC,Christchurch,heritage,Ngaio Marsh House,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://www.google.com/search?q=Ngaio+Marsh+House+Christchurch,research search
+hnl-01,HNL,Honolulu,author,Queen Liliʻuokalani,Queen Liliʻuokalani,Born in Honolulu,,https://www.google.com/search?q=Queen+Lili%CA%BBuokalani+Honolulu,research search
+hnl-02,HNL,Honolulu,author,Lois-Ann Yamanaka,Lois-Ann Yamanaka,Born on Molokaʻi and associated with Hawaiʻi literature,,https://www.google.com/search?q=Lois-Ann+Yamanaka+Honolulu,research search
+hnl-03,HNL,Honolulu,book,Hawaii's Story by Hawaii's Queen,Liliʻuokalani,A sovereign's account of the overthrow and life in Hawaiʻi,,https://search.worldcat.org/search?q=Hawaii%27s+Story+by+Hawaii%27s+Queen+Lili%CA%BBuokalani,library catalog search
+hnl-04,HNL,Honolulu,book,The Descendants,Kaui Hart Hemmings,Oʻahu and Kauaʻi family life,,https://search.worldcat.org/search?q=The+Descendants+Kaui+Hart+Hemmings,library catalog search
+hnl-05,HNL,Honolulu,library,Hawaii State Library,,Library or reading room; check visitor access and hours.,,https://www.librarieshawaii.org/,website lead
+hnl-06,HNL,Honolulu,bookshop,Da Shop,,Bookselling lead; confirm current location and hours.,,https://dashophnl.com/,website lead
+hnl-07,HNL,Honolulu,heritage,ʻIolani Palace,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://www.iolanipalace.org/,website lead
+hnl-08,HNL,Honolulu,heritage,Hawaiian Mission Houses,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://missionhouses.org/,website lead
+sfo-01,SFO SJC,San Francisco Bay Area,author,Armistead Maupin,Armistead Maupin,Lived and wrote in San Francisco,,https://www.google.com/search?q=Armistead+Maupin+San+Francisco+Bay+Area,research search
+sfo-02,SFO SJC,San Francisco Bay Area,author,Amy Tan,Amy Tan,Born in Oakland,,https://www.google.com/search?q=Amy+Tan+San+Francisco+Bay+Area,research search
+sfo-03,SFO SJC,San Francisco Bay Area,author,Jack London,Jack London,Born in San Francisco,,https://www.google.com/search?q=Jack+London+San+Francisco+Bay+Area,research search
+sfo-04,SFO SJC,San Francisco Bay Area,book,Tales of the City,Armistead Maupin,Queer San Francisco in the 1970s,,https://search.worldcat.org/search?q=Tales+of+the+City+Armistead+Maupin,library catalog search
+sfo-05,SFO SJC,San Francisco Bay Area,book,The Joy Luck Club,Amy Tan,Chinese American families in San Francisco,,https://search.worldcat.org/search?q=The+Joy+Luck+Club+Amy+Tan,library catalog search
+sfo-06,SFO SJC,San Francisco Bay Area,book,The Maltese Falcon,Dashiell Hammett,San Francisco detective fiction,,https://search.worldcat.org/search?q=The+Maltese+Falcon+Dashiell+Hammett,library catalog search
+sfo-07,SFO SJC,San Francisco Bay Area,library,San Francisco Main Library,,Library or reading room; check visitor access and hours.,,https://sfpl.org/,website lead
+sfo-08,SFO SJC,San Francisco Bay Area,bookshop,City Lights,,Bookselling lead; confirm current location and hours.,,https://citylights.com/,website lead
+sfo-09,SFO SJC,San Francisco Bay Area,bookshop,Fabulosa Books,,Bookselling lead; confirm current location and hours.,,https://www.fabulosabooks.com/,website lead
+sfo-10,SFO SJC,San Francisco Bay Area,heritage,Jack London State Historic Park (Glen Ellen),,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://jacklondonpark.com/,website lead
+sfo-11,SFO SJC,San Francisco Bay Area,heritage,Beat Museum,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://www.kerouac.com/,website lead
+sfo-12,SFO SJC,San Francisco Bay Area,quote,The Scarlet Plague (1912),Jack London,A narrator recalls the Bay Area before a fictional catastrophe.,"I lived on the other side of San Francisco Bay, in Berkeley.",https://www.gutenberg.org/cache/epub/21970/pg21970-images.html,text source checked
+lax-01,LAX BUR ONT SNA,Los Angeles region,author,Joan Didion,Joan Didion,Lived and worked in Los Angeles,,https://www.google.com/search?q=Joan+Didion+Los+Angeles+region,research search
+lax-02,LAX BUR ONT SNA,Los Angeles region,author,Raymond Chandler,Raymond Chandler,Lived in Los Angeles,,https://www.google.com/search?q=Raymond+Chandler+Los+Angeles+region,research search
+lax-03,LAX BUR ONT SNA,Los Angeles region,author,Octavia E. Butler,Octavia E. Butler,Born in Pasadena,,https://www.google.com/search?q=Octavia+E.+Butler+Los+Angeles+region,research search
+lax-04,LAX BUR ONT SNA,Los Angeles region,book,The Big Sleep,Raymond Chandler,Los Angeles noir,,https://search.worldcat.org/search?q=The+Big+Sleep+Raymond+Chandler,library catalog search
+lax-05,LAX BUR ONT SNA,Los Angeles region,book,Play It as It Lays,Joan Didion,Hollywood and the desert,,https://search.worldcat.org/search?q=Play+It+as+It+Lays+Joan+Didion,library catalog search
+lax-06,LAX BUR ONT SNA,Los Angeles region,book,Parable of the Sower,Octavia E. Butler,A dystopian Southern California,,https://search.worldcat.org/search?q=Parable+of+the+Sower+Octavia+E.+Butler,library catalog search
+lax-07,LAX BUR ONT SNA,Los Angeles region,library,Los Angeles Central Library,,Library or reading room; check visitor access and hours.,,https://www.lapl.org/,website lead
+lax-08,LAX BUR ONT SNA,Los Angeles region,library,Huntington Library (San Marino),,Library or reading room; check visitor access and hours.,,https://huntington.org/,website lead
+lax-09,LAX BUR ONT SNA,Los Angeles region,bookshop,The Last Bookstore,,Bookselling lead; confirm current location and hours.,,https://www.lastbookstorela.com/,website lead
+lax-10,LAX BUR ONT SNA,Los Angeles region,bookshop,Skylight Books,,Bookselling lead; confirm current location and hours.,,https://www.skylightbooks.com/,website lead
+lax-11,LAX BUR ONT SNA,Los Angeles region,heritage,Octavia E. Butler papers at the Huntington,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://huntington.org/,website lead
+pdx-01,PDX,Portland,author,Ursula K. Le Guin,Ursula K. Le Guin,Lived and wrote in Portland,,https://www.google.com/search?q=Ursula+K.+Le+Guin+Portland,research search
+pdx-02,PDX,Portland,author,Beverly Cleary,Beverly Cleary,Grew up in Portland,,https://www.google.com/search?q=Beverly+Cleary+Portland,research search
+pdx-03,PDX,Portland,book,"Ramona Quimby, Age 8",Beverly Cleary,Portland childhood,,https://search.worldcat.org/search?q=Ramona+Quimby%2C+Age+8+Beverly+Cleary,library catalog search
+pdx-04,PDX,Portland,book,Geek Love,Katherine Dunn,"Portland-connected circus fiction, travels widely",,https://search.worldcat.org/search?q=Geek+Love+Katherine+Dunn,library catalog search
+pdx-05,PDX,Portland,library,Central Library,,Library or reading room; check visitor access and hours.,,https://multcolib.org/,website lead
+pdx-06,PDX,Portland,bookshop,Powell's City of Books,,Bookselling lead; confirm current location and hours.,,https://www.powells.com/,website lead
+pdx-07,PDX,Portland,heritage,Beverly Cleary Sculpture Garden at Grant Park,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://www.google.com/search?q=Beverly+Cleary+Sculpture+Garden+at+Grant+Park+Portland,research search
+sea-01,SEA,Seattle,author,Octavia E. Butler,Octavia E. Butler,Lived near Seattle late in life,,https://www.google.com/search?q=Octavia+E.+Butler+Seattle,research search
+sea-02,SEA,Seattle,author,Sherman Alexie,Sherman Alexie,Associated with Seattle and Spokane,,https://www.google.com/search?q=Sherman+Alexie+Seattle,research search
+sea-03,SEA,Seattle,book,Hotel on the Corner of Bitter and Sweet,Jamie Ford,Seattle's Chinatown-International District,,https://search.worldcat.org/search?q=Hotel+on+the+Corner+of+Bitter+and+Sweet+Jamie+Ford,library catalog search
+sea-04,SEA,Seattle,book,"Where'd You Go, Bernadette",Maria Semple,Seattle satire,,https://search.worldcat.org/search?q=Where%27d+You+Go%2C+Bernadette+Maria+Semple,library catalog search
+sea-05,SEA,Seattle,library,Seattle Central Library,,Library or reading room; check visitor access and hours.,,https://www.spl.org/,website lead
+sea-06,SEA,Seattle,bookshop,Elliott Bay Book Company,,Bookselling lead; confirm current location and hours.,,https://www.elliottbaybook.com/,website lead
+sea-07,SEA,Seattle,heritage,Seattle City of Literature,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://www.seattlecityoflit.org/,website lead
+ord-01,ORD,Chicago,author,Gwendolyn Brooks,Gwendolyn Brooks,Grew up and wrote in Chicago,,https://www.google.com/search?q=Gwendolyn+Brooks+Chicago,research search
+ord-02,ORD,Chicago,author,Richard Wright,Richard Wright,Lived and worked in Chicago,,https://www.google.com/search?q=Richard+Wright+Chicago,research search
+ord-03,ORD,Chicago,author,Sandra Cisneros,Sandra Cisneros,Born in Chicago,,https://www.google.com/search?q=Sandra+Cisneros+Chicago,research search
+ord-04,ORD,Chicago,book,Native Son,Richard Wright,Segregated Chicago,,https://search.worldcat.org/search?q=Native+Son+Richard+Wright,library catalog search
+ord-05,ORD,Chicago,book,The House on Mango Street,Sandra Cisneros,A Chicago neighborhood,,https://search.worldcat.org/search?q=The+House+on+Mango+Street+Sandra+Cisneros,library catalog search
+ord-06,ORD,Chicago,library,Harold Washington Library Center,,Library or reading room; check visitor access and hours.,,https://www.chipublib.org/,website lead
+ord-07,ORD,Chicago,library,Newberry Library,,Library or reading room; check visitor access and hours.,,https://www.newberry.org/,website lead
+ord-08,ORD,Chicago,bookshop,Seminary Co-op,,Bookselling lead; confirm current location and hours.,,https://www.semcoop.com/,website lead
+ord-09,ORD,Chicago,bookshop,Women & Children First,,Bookselling lead; confirm current location and hours.,,https://www.womenandchildrenfirst.com/,website lead
+ord-10,ORD,Chicago,heritage,Poetry Foundation,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://www.poetryfoundation.org/,website lead
+ord-11,ORD,Chicago,heritage,Gwendolyn Brooks Park,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://www.google.com/search?q=Gwendolyn+Brooks+Park+Chicago,research search
+ord-12,ORD,Chicago,quote,Chicago (1914),Carl Sandburg,The industrial city in Sandburg’s opening line.,"Hog Butcher for the World,",https://www.poetryfoundation.org/poetrymagazine/poems/12840/chicago,text source checked
+ewr-01,EWR LGA,New York,author,James Baldwin,James Baldwin,Born in Harlem,,https://www.google.com/search?q=James+Baldwin+New+York,research search
+ewr-02,EWR LGA,New York,author,Walt Whitman,Walt Whitman,Lived in Brooklyn,,https://www.google.com/search?q=Walt+Whitman+New+York,research search
+ewr-03,EWR LGA,New York,author,Edith Wharton,Edith Wharton,Born in New York,,https://www.google.com/search?q=Edith+Wharton+New+York,research search
+ewr-04,EWR LGA,New York,book,The Age of Innocence,Edith Wharton,Gilded Age New York,,https://search.worldcat.org/search?q=The+Age+of+Innocence+Edith+Wharton,library catalog search
+ewr-05,EWR LGA,New York,book,Go Tell It on the Mountain,James Baldwin,Harlem,,https://search.worldcat.org/search?q=Go+Tell+It+on+the+Mountain+James+Baldwin,library catalog search
+ewr-06,EWR LGA,New York,book,The City We Became,N. K. Jemisin,Contemporary New York imagined as living boroughs,,https://search.worldcat.org/search?q=The+City+We+Became+N.+K.+Jemisin,library catalog search
+ewr-07,EWR LGA,New York,library,New York Public Library Schwarzman Building,,Library or reading room; check visitor access and hours.,,https://www.nypl.org/,website lead
+ewr-08,EWR LGA,New York,library,Morgan Library & Museum,,Library or reading room; check visitor access and hours.,,https://www.themorgan.org/,website lead
+ewr-09,EWR LGA,New York,bookshop,Strand,,Bookselling lead; confirm current location and hours.,,https://www.strandbooks.com/,website lead
+ewr-10,EWR LGA,New York,bookshop,McNally Jackson,,Bookselling lead; confirm current location and hours.,,https://www.mcnallyjackson.com/,website lead
+ewr-11,EWR LGA,New York,bookshop,Bluestockings,,Bookselling lead; confirm current location and hours.,,https://www.google.com/search?q=Bluestockings+New+York,research search
+ewr-12,EWR LGA,New York,heritage,Edgar Allan Poe Cottage,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://bronxhistoricalsociety.org/,website lead
+ewr-13,EWR LGA,New York,heritage,Walt Whitman Birthplace (Long Island),,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://www.waltwhitman.org/,website lead
+ewr-14,EWR LGA,New York,quote,The New Colossus (1883),Emma Lazarus,A sonnet associated with the Statue of Liberty.,"Give me your tired, your poor,",https://www.poetryfoundation.org/poems/46550/the-new-colossus,text source checked
+bos-01,BOS,Boston / Concord,author,Louisa May Alcott,Louisa May Alcott,Lived in Concord,,https://www.google.com/search?q=Louisa+May+Alcott+Boston+%2F+Concord,research search
+bos-02,BOS,Boston / Concord,author,Ralph Waldo Emerson,Ralph Waldo Emerson,Born in Boston and lived in Concord,,https://www.google.com/search?q=Ralph+Waldo+Emerson+Boston+%2F+Concord,research search
+bos-03,BOS,Boston / Concord,author,Sylvia Plath,Sylvia Plath,Born in Boston,,https://www.google.com/search?q=Sylvia+Plath+Boston+%2F+Concord,research search
+bos-04,BOS,Boston / Concord,book,Little Women,Louisa May Alcott,Concord-inspired domestic life,,https://search.worldcat.org/search?q=Little+Women+Louisa+May+Alcott,library catalog search
+bos-05,BOS,Boston / Concord,book,Walden,Henry David Thoreau,Walden Pond in Concord,,https://search.worldcat.org/search?q=Walden+Henry+David+Thoreau,library catalog search
+bos-06,BOS,Boston / Concord,book,The Bell Jar,Sylvia Plath,Includes Boston-area and New York settings,,https://search.worldcat.org/search?q=The+Bell+Jar+Sylvia+Plath,library catalog search
+bos-07,BOS,Boston / Concord,library,Boston Public Library,,Library or reading room; check visitor access and hours.,,https://www.bpl.org/,website lead
+bos-08,BOS,Boston / Concord,library,Boston Athenæum,,Library or reading room; check visitor access and hours.,,https://bostonathenaeum.org/,website lead
+bos-09,BOS,Boston / Concord,bookshop,Brookline Booksmith,,Bookselling lead; confirm current location and hours.,,https://www.brooklinebooksmith.com/,website lead
+bos-10,BOS,Boston / Concord,bookshop,Brattle Book Shop,,Bookselling lead; confirm current location and hours.,,https://www.brattlebookshop.com/,website lead
+bos-11,BOS,Boston / Concord,heritage,Orchard House,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://louisamayalcott.org/,website lead
+bos-12,BOS,Boston / Concord,heritage,Walden Pond State Reservation,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://www.google.com/search?q=Walden+Pond+State+Reservation+Boston+%2F+Concord,research search
+bos-13,BOS,Boston / Concord,quote,Walden (1854),Henry David Thoreau,Regional: Walden Pond in Concord; excerpt reproduced in A History of American Literature.,I went to the woods because I wished to live deliberately,https://dev.gutenberg.org/cache/epub/45353/pg45353-images.html,text source checked
+phl-01,PHL,Philadelphia,author,Edgar Allan Poe,Edgar Allan Poe,Lived in Philadelphia,,https://www.google.com/search?q=Edgar+Allan+Poe+Philadelphia,research search
+phl-02,PHL,Philadelphia,author,Pearl S. Buck,Pearl S. Buck,Lived in nearby Bucks County,,https://www.google.com/search?q=Pearl+S.+Buck+Philadelphia,research search
+phl-03,PHL,Philadelphia,author,Lorene Cary,Lorene Cary,Born in Philadelphia,,https://www.google.com/search?q=Lorene+Cary+Philadelphia,research search
+phl-04,PHL,Philadelphia,book,The Price of a Child,Lorene Cary,Antebellum Philadelphia,,https://search.worldcat.org/search?q=The+Price+of+a+Child+Lorene+Cary,library catalog search
+phl-05,PHL,Philadelphia,book,Such a Fun Age,Kiley Reid,Contemporary Philadelphia,,https://search.worldcat.org/search?q=Such+a+Fun+Age+Kiley+Reid,library catalog search
+phl-06,PHL,Philadelphia,library,Free Library of Philadelphia,,Library or reading room; check visitor access and hours.,,https://www.freelibrary.org/,website lead
+phl-07,PHL,Philadelphia,library,Rosenbach,,Library or reading room; check visitor access and hours.,,https://rosenbach.org/,website lead
+phl-08,PHL,Philadelphia,bookshop,Giovanni's Room,,Bookselling lead; confirm current location and hours.,,https://www.queerbooks.com/,website lead
+phl-09,PHL,Philadelphia,heritage,Edgar Allan Poe National Historic Site,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://www.nps.gov/edal/,website lead
+iad-01,IAD DCA,"Washington, DC",author,Langston Hughes,Langston Hughes,Lived and worked in Washington,,https://www.google.com/search?q=Langston+Hughes+Washington%2C+DC,research search
+iad-02,IAD DCA,"Washington, DC",author,Edward P. Jones,Edward P. Jones,Born in Washington,,https://www.google.com/search?q=Edward+P.+Jones+Washington%2C+DC,research search
+iad-03,IAD DCA,"Washington, DC",book,The Beautiful Things That Heaven Bears,Dinaw Mengestu,Washington's immigrant life,,https://search.worldcat.org/search?q=The+Beautiful+Things+That+Heaven+Bears+Dinaw+Mengestu,library catalog search
+iad-04,IAD DCA,"Washington, DC",book,Lost in the City,Edward P. Jones,Washington stories,,https://search.worldcat.org/search?q=Lost+in+the+City+Edward+P.+Jones,library catalog search
+iad-05,IAD DCA,"Washington, DC",library,Library of Congress,,Library or reading room; check visitor access and hours.,,https://www.loc.gov/,website lead
+iad-06,IAD DCA,"Washington, DC",library,Martin Luther King Jr. Memorial Library,,Library or reading room; check visitor access and hours.,,https://www.dclibrary.org/,website lead
+iad-07,IAD DCA,"Washington, DC",bookshop,Politics and Prose,,Bookselling lead; confirm current location and hours.,,https://www.politics-prose.com/,website lead
+iad-08,IAD DCA,"Washington, DC",heritage,Folger Shakespeare Library,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://www.folger.edu/,website lead
+iad-09,IAD DCA,"Washington, DC",heritage,Frederick Douglass National Historic Site,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://www.nps.gov/frdo/,website lead
+msy-01,MSY,New Orleans,author,Tennessee Williams,Tennessee Williams,Lived and wrote in New Orleans,,https://www.google.com/search?q=Tennessee+Williams+New+Orleans,research search
+msy-02,MSY,New Orleans,author,Anne Rice,Anne Rice,Born in New Orleans,,https://www.google.com/search?q=Anne+Rice+New+Orleans,research search
+msy-03,MSY,New Orleans,author,John Kennedy Toole,John Kennedy Toole,Born in New Orleans,,https://www.google.com/search?q=John+Kennedy+Toole+New+Orleans,research search
+msy-04,MSY,New Orleans,book,A Confederacy of Dunces,John Kennedy Toole,Comic portrait of New Orleans,,https://search.worldcat.org/search?q=A+Confederacy+of+Dunces+John+Kennedy+Toole,library catalog search
+msy-05,MSY,New Orleans,book,Interview with the Vampire,Anne Rice,Historic New Orleans,,https://search.worldcat.org/search?q=Interview+with+the+Vampire+Anne+Rice,library catalog search
+msy-06,MSY,New Orleans,book,A Streetcar Named Desire,Tennessee Williams,French Quarter play,,https://search.worldcat.org/search?q=A+Streetcar+Named+Desire+Tennessee+Williams,library catalog search
+msy-07,MSY,New Orleans,library,New Orleans Public Library,,Library or reading room; check visitor access and hours.,,https://nolalibrary.org/,website lead
+msy-08,MSY,New Orleans,bookshop,Faulkner House Books,,Bookselling lead; confirm current location and hours.,,https://faulknerhousebooks.com/,website lead
+msy-09,MSY,New Orleans,bookshop,Garden District Book Shop,,Bookselling lead; confirm current location and hours.,,https://www.gardendistrictbookshop.com/,website lead
+msy-10,MSY,New Orleans,heritage,Historic New Orleans Collection,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://www.hnoc.org/,website lead
+msy-11,MSY,New Orleans,heritage,Tennessee Williams literary festival,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://tennesseewilliams.net/,website lead
+msy-12,MSY,New Orleans,quote,Life on the Mississippi (1883),Mark Twain,"Regional: the river running through New Orleans, not a description of the city alone.",THE Mississippi is well worth reading about.,https://www.gutenberg.org/files/245/245-h/245-h.htm,text source checked
+iah-01,IAH,Houston,author,Larry McMurtry,Larry McMurtry,Studied at Rice University and set work in Houston,,https://www.google.com/search?q=Larry+McMurtry+Houston,research search
+iah-02,IAH,Houston,author,Bryan Washington,Bryan Washington,Grew up in the Houston area,,https://www.google.com/search?q=Bryan+Washington+Houston,research search
+iah-03,IAH,Houston,author,Katherine Center,Katherine Center,Born in Houston,,https://www.google.com/search?q=Katherine+Center+Houston,research search
+iah-04,IAH,Houston,book,Memorial,Bryan Washington,A queer couple in Houston and Osaka,,https://search.worldcat.org/search?q=Memorial+Bryan+Washington,library catalog search
+iah-05,IAH,Houston,book,Lot,Bryan Washington,Stories across Houston neighborhoods,,https://search.worldcat.org/search?q=Lot+Bryan+Washington,library catalog search
+iah-06,IAH,Houston,book,Terms of Endearment,Larry McMurtry,Houston family life,,https://search.worldcat.org/search?q=Terms+of+Endearment+Larry+McMurtry,library catalog search
+iah-07,IAH,Houston,library,Houston Central Library,,Library or reading room; check visitor access and hours.,,https://houstonlibrary.org/,website lead
+iah-08,IAH,Houston,library,Julia Ideson Building,,Library or reading room; check visitor access and hours.,,https://www.google.com/search?q=Julia+Ideson+Building+Houston,research search
+iah-09,IAH,Houston,bookshop,Brazos Bookstore,,Bookselling lead; confirm current location and hours.,,https://www.brazosbookstore.com/,website lead
+iah-10,IAH,Houston,bookshop,Murder by the Book,,Bookselling lead; confirm current location and hours.,,https://www.murderbooks.com/,website lead
+iah-11,IAH,Houston,heritage,The Menil Collection's literary programming,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://www.menil.org/,website lead
+iah-12,IAH,Houston,heritage,Inprint,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://inprinthouston.org/,website lead
+aus-01,AUS,Austin,author,Sandra Cisneros,Sandra Cisneros,"Lived in Texas, including San Antonio",,https://www.google.com/search?q=Sandra+Cisneros+Austin,research search
+aus-02,AUS,Austin,author,O. Henry,O. Henry,Lived in Austin,,https://www.google.com/search?q=O.+Henry+Austin,research search
+aus-03,AUS,Austin,author,Elizabeth Crook,Elizabeth Crook,Austin-based novelist,,https://www.google.com/search?q=Elizabeth+Crook+Austin,research search
+aus-04,AUS,Austin,book,The Which Way Tree,Elizabeth Crook,Texas Hill Country historical fiction,,https://search.worldcat.org/search?q=The+Which+Way+Tree+Elizabeth+Crook,library catalog search
+aus-05,AUS,Austin,book,The Gay Place,Billy Lee Brammer,Austin-inspired Texas politics,,https://search.worldcat.org/search?q=The+Gay+Place+Billy+Lee+Brammer,library catalog search
+aus-06,AUS,Austin,library,Austin Central Library,,Library or reading room; check visitor access and hours.,,https://library.austintexas.gov/,website lead
+aus-07,AUS,Austin,library,Harry Ransom Center,,Library or reading room; check visitor access and hours.,,https://www.hrc.utexas.edu/,website lead
+aus-08,AUS,Austin,bookshop,BookPeople,,Bookselling lead; confirm current location and hours.,,https://www.bookpeople.com/,website lead
+aus-09,AUS,Austin,heritage,O. Henry Museum,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://www.google.com/search?q=O.+Henry+Museum+Austin,research search
+aus-10,AUS,Austin,heritage,Harry Ransom Center literary archives,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://www.hrc.utexas.edu/,website lead
+sat-01,SAT,San Antonio,author,Sandra Cisneros,Sandra Cisneros,Lived and wrote in San Antonio,,https://www.google.com/search?q=Sandra+Cisneros+San+Antonio,research search
+sat-02,SAT,San Antonio,author,Naomi Shihab Nye,Naomi Shihab Nye,Long associated with San Antonio,,https://www.google.com/search?q=Naomi+Shihab+Nye+San+Antonio,research search
+sat-03,SAT,San Antonio,book,Caramelo,Sandra Cisneros,Includes San Antonio and Mexico City,,https://search.worldcat.org/search?q=Caramelo+Sandra+Cisneros,library catalog search
+sat-04,SAT,San Antonio,library,San Antonio Central Library,,Library or reading room; check visitor access and hours.,,https://www.mysapl.org/,website lead
+sat-05,SAT,San Antonio,bookshop,The Twig Book Shop,,Bookselling lead; confirm current location and hours.,,https://www.thetwig.com/,website lead
+sat-06,SAT,San Antonio,heritage,Gemini Ink literary arts center,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://geminiink.org/,website lead
+mry-01,MRY,Monterey,author,John Steinbeck,John Steinbeck,Born in nearby Salinas,,https://www.google.com/search?q=John+Steinbeck+Monterey,research search
+mry-02,MRY,Monterey,author,Robinson Jeffers,Robinson Jeffers,Lived in Carmel,,https://www.google.com/search?q=Robinson+Jeffers+Monterey,research search
+mry-03,MRY,Monterey,book,Cannery Row,John Steinbeck,Monterey's cannery district,,https://search.worldcat.org/search?q=Cannery+Row+John+Steinbeck,library catalog search
+mry-04,MRY,Monterey,book,East of Eden,John Steinbeck,Salinas Valley,,https://search.worldcat.org/search?q=East+of+Eden+John+Steinbeck,library catalog search
+mry-05,MRY,Monterey,library,Monterey Public Library,,Library or reading room; check visitor access and hours.,,https://www.google.com/search?q=Monterey+Public+Library+Monterey,research search
+mry-06,MRY,Monterey,bookshop,Old Capitol Books,,Bookselling lead; confirm current location and hours.,,https://www.google.com/search?q=Old+Capitol+Books+Monterey,research search
+mry-07,MRY,Monterey,heritage,National Steinbeck Center Salinas,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://steinbeck.org/,website lead
+mry-08,MRY,Monterey,heritage,Tor House Carmel,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://www.torhouse.org/,website lead
+den-01,DEN,Denver,author,Neal Cassady,Neal Cassady,Grew up in Denver,,https://www.google.com/search?q=Neal+Cassady+Denver,research search
+den-02,DEN,Denver,author,Kent Haruf,Kent Haruf,Colorado-born and associated with the eastern plains,,https://www.google.com/search?q=Kent+Haruf+Denver,research search
+den-03,DEN,Denver,book,On the Road,Jack Kerouac,Includes Denver and other American cities,,https://search.worldcat.org/search?q=On+the+Road+Jack+Kerouac,library catalog search
+den-04,DEN,Denver,book,Plainsong,Kent Haruf,Fictional eastern Colorado town,,https://search.worldcat.org/search?q=Plainsong+Kent+Haruf,library catalog search
+den-05,DEN,Denver,library,Denver Central Library,,Library or reading room; check visitor access and hours.,,https://www.denverlibrary.org/,website lead
+den-06,DEN,Denver,bookshop,Tattered Cover,,Bookselling lead; confirm current location and hours.,,https://www.tatteredcover.com/,website lead
+saf-01,SAF ABQ,Santa Fe / Albuquerque,author,Leslie Marmon Silko,Leslie Marmon Silko,Born in Albuquerque,,https://www.google.com/search?q=Leslie+Marmon+Silko+Santa+Fe+%2F+Albuquerque,research search
+saf-02,SAF ABQ,Santa Fe / Albuquerque,author,Rudolfo Anaya,Rudolfo Anaya,Raised in New Mexico and lived in Albuquerque,,https://www.google.com/search?q=Rudolfo+Anaya+Santa+Fe+%2F+Albuquerque,research search
+saf-03,SAF ABQ,Santa Fe / Albuquerque,book,Ceremony,Leslie Marmon Silko,Laguna Pueblo and New Mexico,,https://search.worldcat.org/search?q=Ceremony+Leslie+Marmon+Silko,library catalog search
+saf-04,SAF ABQ,Santa Fe / Albuquerque,book,"Bless Me, Ultima",Rudolfo Anaya,Eastern New Mexico,,https://search.worldcat.org/search?q=Bless+Me%2C+Ultima+Rudolfo+Anaya,library catalog search
+saf-05,SAF ABQ,Santa Fe / Albuquerque,library,Santa Fe Public Library,,Library or reading room; check visitor access and hours.,,https://santafelibrary.org/,website lead
+saf-06,SAF ABQ,Santa Fe / Albuquerque,library,Albuquerque Main Library,,Library or reading room; check visitor access and hours.,,https://abqlibrary.org/,website lead
+saf-07,SAF ABQ,Santa Fe / Albuquerque,bookshop,Collected Works Bookstore (Santa Fe),,Bookselling lead; confirm current location and hours.,,https://www.collectedworksbookstore.com/,website lead
+saf-08,SAF ABQ,Santa Fe / Albuquerque,bookshop,Bookworks (Albuquerque),,Bookselling lead; confirm current location and hours.,,https://www.bkwrks.com/,website lead
+saf-09,SAF ABQ,Santa Fe / Albuquerque,heritage,New Mexico History Museum literary collections,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://nmhistorymuseum.org/,website lead
+cid-01,CID,Cedar Rapids / Iowa City,author,Marilynne Robinson,Marilynne Robinson,Taught at Iowa Writers' Workshop,,https://www.google.com/search?q=Marilynne+Robinson+Cedar+Rapids+%2F+Iowa+City,research search
+cid-02,CID,Cedar Rapids / Iowa City,author,Kurt Vonnegut,Kurt Vonnegut,Taught at Iowa Writers' Workshop,,https://www.google.com/search?q=Kurt+Vonnegut+Cedar+Rapids+%2F+Iowa+City,research search
+cid-03,CID,Cedar Rapids / Iowa City,book,Gilead,Marilynne Robinson,Fictional Iowa town,,https://search.worldcat.org/search?q=Gilead+Marilynne+Robinson,library catalog search
+cid-04,CID,Cedar Rapids / Iowa City,book,The Bridges of Madison County,Robert James Waller,Iowa countryside,,https://search.worldcat.org/search?q=The+Bridges+of+Madison+County+Robert+James+Waller,library catalog search
+cid-05,CID,Cedar Rapids / Iowa City,library,Iowa City Public Library,,Library or reading room; check visitor access and hours.,,https://www.icpl.org/,website lead
+cid-06,CID,Cedar Rapids / Iowa City,bookshop,Prairie Lights,,Bookselling lead; confirm current location and hours.,,https://www.prairielights.com/,website lead
+cid-07,CID,Cedar Rapids / Iowa City,heritage,Iowa Writers' Workshop,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://writersworkshop.uiowa.edu/,website lead
+cid-08,CID,Cedar Rapids / Iowa City,heritage,Iowa City UNESCO City of Literature,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://www.iowacityofliterature.org/,website lead
+yyz-01,YYZ,Toronto,author,Margaret Atwood,Margaret Atwood,Grew up partly in Toronto and lives there,,https://www.google.com/search?q=Margaret+Atwood+Toronto,research search
+yyz-02,YYZ,Toronto,author,Michael Ondaatje,Michael Ondaatje,Long associated with Toronto,,https://www.google.com/search?q=Michael+Ondaatje+Toronto,research search
+yyz-03,YYZ,Toronto,book,In the Skin of a Lion,Michael Ondaatje,Immigrant workers in historic Toronto,,https://search.worldcat.org/search?q=In+the+Skin+of+a+Lion+Michael+Ondaatje,library catalog search
+yyz-04,YYZ,Toronto,book,The Robber Bride,Margaret Atwood,Toronto friendships,,https://search.worldcat.org/search?q=The+Robber+Bride+Margaret+Atwood,library catalog search
+yyz-05,YYZ,Toronto,library,Toronto Reference Library,,Library or reading room; check visitor access and hours.,,https://www.torontopubliclibrary.ca/,website lead
+yyz-06,YYZ,Toronto,bookshop,Type Books,,Bookselling lead; confirm current location and hours.,,https://typebooks.ca/,website lead
+yyz-07,YYZ,Toronto,bookshop,Glad Day Bookshop,,Bookselling lead; confirm current location and hours.,,https://www.gladdaybookshop.com/,website lead
+yyz-08,YYZ,Toronto,heritage,Toronto International Festival of Authors,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://festivalofauthors.ca/,website lead
+yul-01,YUL,Montréal,author,Leonard Cohen,Leonard Cohen,Born in Westmount,,https://www.google.com/search?q=Leonard+Cohen+Montr%C3%A9al,research search
+yul-02,YUL,Montréal,author,Mordecai Richler,Mordecai Richler,Born in Montréal,,https://www.google.com/search?q=Mordecai+Richler+Montr%C3%A9al,research search
+yul-03,YUL,Montréal,author,Gabrielle Roy,Gabrielle Roy,Lived and wrote in Montréal,,https://www.google.com/search?q=Gabrielle+Roy+Montr%C3%A9al,research search
+yul-04,YUL,Montréal,book,The Apprenticeship of Duddy Kravitz,Mordecai Richler,Montréal's Jewish neighborhood,,https://search.worldcat.org/search?q=The+Apprenticeship+of+Duddy+Kravitz+Mordecai+Richler,library catalog search
+yul-05,YUL,Montréal,book,The Tin Flute,Gabrielle Roy,Working-class Saint-Henri,,https://search.worldcat.org/search?q=The+Tin+Flute+Gabrielle+Roy,library catalog search
+yul-06,YUL,Montréal,library,Grande Bibliothèque,,Library or reading room; check visitor access and hours.,,https://www.banq.qc.ca/,website lead
+yul-07,YUL,Montréal,bookshop,Librairie Drawn & Quarterly,,Bookselling lead; confirm current location and hours.,,https://mtl.drawnandquarterly.com/,website lead
+yul-08,YUL,Montréal,heritage,Jewish Museum of Montreal,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://museemontrealjuif.ca/,website lead
+yvr-01,YVR,Vancouver,author,Douglas Coupland,Douglas Coupland,Grew up in West Vancouver,,https://www.google.com/search?q=Douglas+Coupland+Vancouver,research search
+yvr-02,YVR,Vancouver,author,Eden Robinson,Eden Robinson,"British Columbia writer, associated with Vancouver",,https://www.google.com/search?q=Eden+Robinson+Vancouver,research search
+yvr-03,YVR,Vancouver,book,Hey Nostradamus!,Douglas Coupland,Vancouver and its suburbs,,https://search.worldcat.org/search?q=Hey+Nostradamus%21+Douglas+Coupland,library catalog search
+yvr-04,YVR,Vancouver,book,Obasan,Joy Kogawa,Vancouver and Japanese Canadian internment,,https://search.worldcat.org/search?q=Obasan+Joy+Kogawa,library catalog search
+yvr-05,YVR,Vancouver,library,Vancouver Central Library,,Library or reading room; check visitor access and hours.,,https://www.vpl.ca/,website lead
+yvr-06,YVR,Vancouver,bookshop,Massy Books,,Bookselling lead; confirm current location and hours.,,https://www.massybooks.com/,website lead
+yvr-07,YVR,Vancouver,bookshop,People's Co-op Bookstore,,Bookselling lead; confirm current location and hours.,,https://www.google.com/search?q=People%27s+Co-op+Bookstore+Vancouver,research search
+yvr-08,YVR,Vancouver,heritage,Historic Joy Kogawa House,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://www.kogawahouse.com/,website lead
+yqb-01,YQB,Québec City,author,Anne Hébert,Anne Hébert,Born near Québec City,,https://www.google.com/search?q=Anne+H%C3%A9bert+Qu%C3%A9bec+City,research search
+yqb-02,YQB,Québec City,author,Roger Lemelin,Roger Lemelin,Born in Québec City,,https://www.google.com/search?q=Roger+Lemelin+Qu%C3%A9bec+City,research search
+yqb-03,YQB,Québec City,book,Shadows on the Rock,Willa Cather,Seventeenth-century Québec,,https://search.worldcat.org/search?q=Shadows+on+the+Rock+Willa+Cather,library catalog search
+yqb-04,YQB,Québec City,book,The Plouffe Family,Roger Lemelin,Working-class Québec City,,https://search.worldcat.org/search?q=The+Plouffe+Family+Roger+Lemelin,library catalog search
+yqb-05,YQB,Québec City,library,Bibliothèque Gabrielle-Roy,,Library or reading room; check visitor access and hours.,,https://www.google.com/search?q=Biblioth%C3%A8que+Gabrielle-Roy+Qu%C3%A9bec+City,research search
+yqb-06,YQB,Québec City,bookshop,Librairie Pantoute,,Bookselling lead; confirm current location and hours.,,https://librairiepantoute.com/,website lead
+yqb-07,YQB,Québec City,heritage,Maison de la littérature,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://www.maisondelalitterature.qc.ca/,website lead
+sju-01,SJU,San Juan,author,Rosario Ferré,Rosario Ferré,Born in Ponce and associated with Puerto Rican literature,,https://www.google.com/search?q=Rosario+Ferr%C3%A9+San+Juan,research search
+sju-02,SJU,San Juan,author,Luis Rafael Sánchez,Luis Rafael Sánchez,Born in Humacao and studied in San Juan,,https://www.google.com/search?q=Luis+Rafael+S%C3%A1nchez+San+Juan,research search
+sju-03,SJU,San Juan,book,The House on the Lagoon,Rosario Ferré,A wealthy San Juan family,,https://search.worldcat.org/search?q=The+House+on+the+Lagoon+Rosario+Ferr%C3%A9,library catalog search
+sju-04,SJU,San Juan,book,The Line of the Sun,Judith Ortiz Cofer,Puerto Rico and the diaspora,,https://search.worldcat.org/search?q=The+Line+of+the+Sun+Judith+Ortiz+Cofer,library catalog search
+sju-05,SJU,San Juan,library,Biblioteca Nacional de Puerto Rico,,Library or reading room; check visitor access and hours.,,https://www.google.com/search?q=Biblioteca+Nacional+de+Puerto+Rico+San+Juan,research search
+sju-06,SJU,San Juan,bookshop,Librería Laberinto,,Bookselling lead; confirm current location and hours.,,https://www.google.com/search?q=Librer%C3%ADa+Laberinto+San+Juan,research search
+sju-07,SJU,San Juan,heritage,Casa del Libro,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://www.lacasadellibro.org/,website lead
+bna-01,BNA,Nashville,author,Ann Patchett,Ann Patchett,Grew up in Nashville,,https://www.google.com/search?q=Ann+Patchett+Nashville,research search
+bna-02,BNA,Nashville,author,Robert Penn Warren,Robert Penn Warren,Studied and taught at Vanderbilt,,https://www.google.com/search?q=Robert+Penn+Warren+Nashville,research search
+bna-03,BNA,Nashville,book,The Nashville Sound,Paul Hemphill,Nonfiction about Nashville’s country music scene,,https://search.worldcat.org/search?q=The+Nashville+Sound+Paul+Hemphill,library catalog search
+bna-04,BNA,Nashville,library,Nashville Public Library,,Library or reading room; check visitor access and hours.,,https://library.nashville.org/,website lead
+bna-05,BNA,Nashville,bookshop,Parnassus Books,,Bookselling lead; confirm current location and hours.,,https://www.parnassusbooks.net/,website lead
+bna-06,BNA,Nashville,heritage,Vanderbilt literary archives,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://www.library.vanderbilt.edu/,website lead
+stl-01,STL,St. Louis,author,T. S. Eliot,T. S. Eliot,Born in St. Louis,,https://www.google.com/search?q=T.+S.+Eliot+St.+Louis,research search
+stl-02,STL,St. Louis,author,Kate Chopin,Kate Chopin,Born in St. Louis,,https://www.google.com/search?q=Kate+Chopin+St.+Louis,research search
+stl-03,STL,St. Louis,author,Mark Twain,Mark Twain,"Grew up in Hannibal, Missouri",,https://www.google.com/search?q=Mark+Twain+St.+Louis,research search
+stl-04,STL,St. Louis,book,The Adventures of Tom Sawyer,Mark Twain,Fictional Mississippi River town based on Hannibal,,https://search.worldcat.org/search?q=The+Adventures+of+Tom+Sawyer+Mark+Twain,library catalog search
+stl-05,STL,St. Louis,book,The Twenty-Seventh City,Jonathan Franzen,St. Louis political fiction,,https://search.worldcat.org/search?q=The+Twenty-Seventh+City+Jonathan+Franzen,library catalog search
+stl-06,STL,St. Louis,library,St. Louis Central Library,,Library or reading room; check visitor access and hours.,,https://www.slpl.org/,website lead
+stl-07,STL,St. Louis,bookshop,Left Bank Books,,Bookselling lead; confirm current location and hours.,,https://www.left-bank.com/,website lead
+stl-08,STL,St. Louis,heritage,"Mark Twain Boyhood Home and Museum (Hannibal, regional trip)",,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://marktwainmuseum.org/,website lead
+mem-01,MEM,Memphis,author,Richard Wright,Richard Wright,Lived in Memphis as a young man,,https://www.google.com/search?q=Richard+Wright+Memphis,research search
+mem-02,MEM,Memphis,author,Peter Guralnick,Peter Guralnick,Music writer closely associated with Memphis subjects,,https://www.google.com/search?q=Peter+Guralnick+Memphis,research search
+mem-03,MEM,Memphis,book,The Reivers,William Faulkner,A journey from Mississippi to Memphis,,https://search.worldcat.org/search?q=The+Reivers+William+Faulkner,library catalog search
+mem-04,MEM,Memphis,book,A Summons to Memphis,Peter Taylor,A family in Memphis,,https://search.worldcat.org/search?q=A+Summons+to+Memphis+Peter+Taylor,library catalog search
+mem-05,MEM,Memphis,library,Benjamin L. Hooks Central Library,,Library or reading room; check visitor access and hours.,,https://www.memphislibrary.org/,website lead
+mem-06,MEM,Memphis,bookshop,Novel Memphis,,Bookselling lead; confirm current location and hours.,,https://www.novelmemphis.com/,website lead
+mem-07,MEM,Memphis,heritage,National Civil Rights Museum,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://www.civilrightsmuseum.org/,website lead
+sav-01,SAV,Savannah,author,Flannery O'Connor,Flannery O'Connor,Born in Savannah,,https://www.google.com/search?q=Flannery+O%27Connor+Savannah,research search
+sav-02,SAV,Savannah,author,Conrad Aiken,Conrad Aiken,Born in Savannah,,https://www.google.com/search?q=Conrad+Aiken+Savannah,research search
+sav-03,SAV,Savannah,book,Midnight in the Garden of Good and Evil,John Berendt,Nonfiction about Savannah,,https://search.worldcat.org/search?q=Midnight+in+the+Garden+of+Good+and+Evil+John+Berendt,library catalog search
+sav-04,SAV,Savannah,book,Savannah,Eugenia Price,Historical novel set in Savannah,,https://search.worldcat.org/search?q=Savannah+Eugenia+Price,library catalog search
+sav-05,SAV,Savannah,library,Live Oak Public Libraries,,Library or reading room; check visitor access and hours.,,https://liveoakpl.org/,website lead
+sav-06,SAV,Savannah,bookshop,E. Shaver Bookseller,,Bookselling lead; confirm current location and hours.,,https://www.eshaverbooks.com/,website lead
+sav-07,SAV,Savannah,heritage,Flannery O'Connor Childhood Home,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://www.flanneryoconnorhome.org/,website lead
+chs-01,CHS,Charleston,author,Pat Conroy,Pat Conroy,Lived in the South Carolina Lowcountry,,https://www.google.com/search?q=Pat+Conroy+Charleston,research search
+chs-02,CHS,Charleston,author,DuBose Heyward,DuBose Heyward,Born in Charleston,,https://www.google.com/search?q=DuBose+Heyward+Charleston,research search
+chs-03,CHS,Charleston,book,Porgy,DuBose Heyward,Charleston's Catfish Row,,https://search.worldcat.org/search?q=Porgy+DuBose+Heyward,library catalog search
+chs-04,CHS,Charleston,book,South of Broad,Pat Conroy,Charleston friendships,,https://search.worldcat.org/search?q=South+of+Broad+Pat+Conroy,library catalog search
+chs-05,CHS,Charleston,library,Charleston Library Society,,Library or reading room; check visitor access and hours.,,https://charlestonlibrarysociety.org/,website lead
+chs-06,CHS,Charleston,bookshop,Blue Bicycle Books,,Bookselling lead; confirm current location and hours.,,https://bluebicyclebooks.com/,website lead
+chs-07,CHS,Charleston,heritage,Charleston literary walking routes,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://www.google.com/search?q=Charleston+literary+walking+routes+Charleston,research search
+msp-01,MSP,Minneapolis / St. Paul,author,F. Scott Fitzgerald,F. Scott Fitzgerald,Born in St. Paul,,https://www.google.com/search?q=F.+Scott+Fitzgerald+Minneapolis+%2F+St.+Paul,research search
+msp-02,MSP,Minneapolis / St. Paul,author,Louise Erdrich,Louise Erdrich,Lives and writes in Minneapolis,,https://www.google.com/search?q=Louise+Erdrich+Minneapolis+%2F+St.+Paul,research search
+msp-03,MSP,Minneapolis / St. Paul,book,This Side of Paradise,F. Scott Fitzgerald,Includes St. Paul references,,https://search.worldcat.org/search?q=This+Side+of+Paradise+F.+Scott+Fitzgerald,library catalog search
+msp-04,MSP,Minneapolis / St. Paul,book,The Sentence,Louise Erdrich,A Minneapolis bookstore,,https://search.worldcat.org/search?q=The+Sentence+Louise+Erdrich,library catalog search
+msp-05,MSP,Minneapolis / St. Paul,library,Minneapolis Central Library,,Library or reading room; check visitor access and hours.,,https://www.hclib.org/,website lead
+msp-06,MSP,Minneapolis / St. Paul,bookshop,Birchbark Books,,Bookselling lead; confirm current location and hours.,,https://birchbarkbooks.com/,website lead
+msp-07,MSP,Minneapolis / St. Paul,heritage,Minnesota Historical Society Fitzgerald sites,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://www.mnhs.org/,website lead
+mia-01,MIA FLL,Miami / Fort Lauderdale,author,Edwidge Danticat,Edwidge Danticat,Lived in Miami,,https://www.google.com/search?q=Edwidge+Danticat+Miami+%2F+Fort+Lauderdale,research search
+mia-02,MIA FLL,Miami / Fort Lauderdale,author,Carl Hiaasen,Carl Hiaasen,Born in Fort Lauderdale,,https://www.google.com/search?q=Carl+Hiaasen+Miami+%2F+Fort+Lauderdale,research search
+mia-03,MIA FLL,Miami / Fort Lauderdale,book,Miami Blues,Charles Willeford,Miami crime fiction,,https://search.worldcat.org/search?q=Miami+Blues+Charles+Willeford,library catalog search
+mia-04,MIA FLL,Miami / Fort Lauderdale,book,Miami,Joan Didion,Nonfiction on Miami and Cuban exile politics,,https://search.worldcat.org/search?q=Miami+Joan+Didion,library catalog search
+mia-05,MIA FLL,Miami / Fort Lauderdale,library,Miami-Dade Main Library,,Library or reading room; check visitor access and hours.,,https://mdpls.org/,website lead
+mia-06,MIA FLL,Miami / Fort Lauderdale,bookshop,Books & Books Coral Gables,,Bookselling lead; confirm current location and hours.,,https://www.booksandbooks.com/,website lead
+mia-07,MIA FLL,Miami / Fort Lauderdale,heritage,The Betsy literary arts programming,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://www.thebetsyhotel.com/,website lead
+eyw-01,EYW,Key West,author,Ernest Hemingway,Ernest Hemingway,Lived in Key West,,https://www.google.com/search?q=Ernest+Hemingway+Key+West,research search
+eyw-02,EYW,Key West,author,Tennessee Williams,Tennessee Williams,Lived in Key West,,https://www.google.com/search?q=Tennessee+Williams+Key+West,research search
+eyw-03,EYW,Key West,book,To Have and Have Not,Ernest Hemingway,Key West and Cuba,,https://search.worldcat.org/search?q=To+Have+and+Have+Not+Ernest+Hemingway,library catalog search
+eyw-04,EYW,Key West,book,The Last Resort,Alison Lurie,Key West,,https://search.worldcat.org/search?q=The+Last+Resort+Alison+Lurie,library catalog search
+eyw-05,EYW,Key West,library,Key West Library,,Library or reading room; check visitor access and hours.,,https://www.google.com/search?q=Key+West+Library+Key+West,research search
+eyw-06,EYW,Key West,bookshop,Books & Books at the Studios,,Bookselling lead; confirm current location and hours.,,https://booksandbookskw.com/,website lead
+eyw-07,EYW,Key West,heritage,Hemingway Home & Museum,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://www.hemingwayhome.com/,website lead
+eyw-08,EYW,Key West,heritage,Tennessee Williams Museum,,"Literary heritage, archive or cultural program; check visitor access and dates.",,https://www.google.com/search?q=Tennessee+Williams+Museum+Key+West,research search

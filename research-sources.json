@@ -1,0 +1,7475 @@
+[
+  {
+    "url": "https://calgaryfrontrunners.wordpress.com/",
+    "module": "Front Runners",
+    "labels": [
+      "YYC · Calgary Frontrunners Club"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://calgaryfrontrunners.wordpress.com/saturday-runs/",
+    "module": "Front Runners",
+    "labels": [
+      "YYC · Calgary Frontrunners Club"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://charlotterunningclub.org/run-clubs/",
+    "module": "Front Runners",
+    "labels": [
+      "CLT · Charlotte Front Runners and Walkers"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://dcfrontrunners.org/",
+    "module": "Front Runners",
+    "labels": [
+      "DCA/IAD · DC Front Runners"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://dcfrontrunners.org/run-walk/",
+    "module": "Front Runners",
+    "labels": [
+      "DCA/IAD · DC Front Runners"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://dublinfrontrunners.ie/",
+    "module": "Front Runners",
+    "labels": [
+      "DUB · Dublin Front Runners AC"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://dublinfrontrunners.ie/home-1-2",
+    "module": "Front Runners",
+    "labels": [
+      "DUB · Dublin Front Runners AC"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://frny.org/",
+    "module": "Front Runners",
+    "labels": [
+      "EWR/LGA · Front Runners New York"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://frny.org/fun-runs",
+    "module": "Front Runners",
+    "labels": [
+      "EWR/LGA · Front Runners New York"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://frontrunners.org/FR/clubs/index.php?club=Halifax",
+    "module": "Front Runners",
+    "labels": [
+      "YHZ · Halifax Frontrunners"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://frontrunnersbuffalo.org/",
+    "module": "Front Runners",
+    "labels": [
+      "BUF · Buffalo Front Runners/Front Walkers"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://frontrunnerschicago.com/",
+    "module": "Front Runners",
+    "labels": [
+      "ORD · Frontrunners/Frontwalkers Chicago"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://frontrunnershousto.wixsite.com/frhou",
+    "module": "Front Runners",
+    "labels": [
+      "IAH · FrontRunners Houston"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://frontrunnershousto.wixsite.com/frhou/",
+    "module": "Front Runners",
+    "labels": [
+      "IAH · FrontRunners Houston"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://frontrunnershousto.wixsite.com/frhou/saturday-run",
+    "module": "Front Runners",
+    "labels": [
+      "IAH · FrontRunners Houston"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://frontrunnershousto.wixsite.com/frhou/thursday-run",
+    "module": "Front Runners",
+    "labels": [
+      "IAH · FrontRunners Houston"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://frontrunnershousto.wixsite.com/frhou/tuesday-run",
+    "module": "Front Runners",
+    "labels": [
+      "IAH · FrontRunners Houston"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://frontrunnerslex.com/",
+    "module": "Front Runners",
+    "labels": [
+      "LEX · Frontrunners Lexington"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://frontrunnersparis.org/",
+    "module": "Front Runners",
+    "labels": [
+      "CDG · Front Runners de Paris"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://frontrunnersparis.org/en/training-locations/",
+    "module": "Front Runners",
+    "labels": [
+      "CDG · Front Runners de Paris"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://frontrunnersslovenia.wixsite.com/",
+    "module": "Front Runners",
+    "labels": [
+      "LJU · Frontrunners Slovenija"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://frontrunnersslovenia.wixsite.com/frslo/about",
+    "module": "Front Runners",
+    "labels": [
+      "LJU · Frontrunners Slovenija"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://frwsd.org/",
+    "module": "Front Runners",
+    "labels": [
+      "SAN/CLD · Front Runners & Walkers San Diego"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://frwsd.org/schedule/",
+    "module": "Front Runners",
+    "labels": [
+      "SAN/CLD · Front Runners & Walkers San Diego"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://glasgowfrontrunners.org/",
+    "module": "Front Runners",
+    "labels": [
+      "GLA · Glasgow FrontRunners"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://glasgowfrontrunners.squarespace.com/weekly-runs",
+    "module": "Front Runners",
+    "labels": [
+      "GLA · Glasgow FrontRunners"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://groups.io/g/sjfrww",
+    "module": "Front Runners",
+    "labels": [
+      "SJC · San Jose Front Runners, Walkers & Wheelers"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://kcfrontrunners.org/",
+    "module": "Front Runners",
+    "labels": [
+      "MCI · Kansas City Frontrunners"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://kcfrontrunners.org/schedule/",
+    "module": "Front Runners",
+    "labels": [
+      "MCI · Kansas City Frontrunners"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://londonfrontrunners.org/",
+    "module": "Front Runners",
+    "labels": [
+      "LHR · London Frontrunners"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://londonfrontrunners.org/run/",
+    "module": "Front Runners",
+    "labels": [
+      "LHR · London Frontrunners"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://londonfrontrunners.org/saturday/",
+    "module": "Front Runners",
+    "labels": [
+      "LHR · London Frontrunners"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://melbournefrontrunners.com.au/",
+    "module": "Front Runners",
+    "labels": [
+      "MEL · Melbourne Frontrunners"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://outtherewinnipeg.squarespace.com/",
+    "module": "Front Runners",
+    "labels": [
+      "YWG · Winnipeg Frontrunners"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://outxout.com/sports/running?city=new-york-city",
+    "module": "Front Runners",
+    "labels": [
+      "PHL · Lez Run- Running Club Philadelphia"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://pdxfrontrunners.com/",
+    "module": "Front Runners",
+    "labels": [
+      "PDX · Portland Frontrunners"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://pittsburgh-frontrunners.org/Runs",
+    "module": "Front Runners",
+    "labels": [
+      "PIT · Pittsburgh Frontrunners"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://psfr.org/",
+    "module": "Front Runners",
+    "labels": [
+      "PSP · Palm Springs Front Runners & Walkers"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://psfr.org/Running",
+    "module": "Front Runners",
+    "labels": [
+      "PSP · Palm Springs Front Runners & Walkers"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://rainbowsport.ch/en/sports/running",
+    "module": "Front Runners",
+    "labels": [
+      "ZRH · Zurich Frontrunners"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://runsignup.com/MemberOrg/EastBayFrontrunnersandWalkers/Page/About",
+    "module": "Front Runners",
+    "labels": [
+      "SFO · East Bay Front Runners and Walkers"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://runvibe.co/columbus/outrunners-columbus?fromMetro=columbus-metro",
+    "module": "Front Runners",
+    "labels": [
+      "CMH · OutRunners Columbus"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://runvibe.co/metro/detroit-metro",
+    "module": "Front Runners",
+    "labels": [
+      "DTW · Motown Frontrunners"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://runvibe.co/riverside-ca",
+    "module": "Front Runners",
+    "labels": [
+      "ONT · Riverside Front Runners & Walkers"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://samarucs.org/es/horarios",
+    "module": "Front Runners",
+    "labels": [
+      "VLC · Club Deportivo LGTB + Samarucs Valencia"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://sffr.org/content.aspx",
+    "module": "Front Runners",
+    "labels": [
+      "SFO · San Francisco FrontRunners"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://sfrlb.com/weekly-runs/",
+    "module": "Front Runners",
+    "labels": [
+      "LAX · Shoreline Frontrunners of Long Beach"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://sgfrontrunners.blogspot.com/",
+    "module": "Front Runners",
+    "labels": [
+      "SIN · Singapore Frontrunners"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://stonewallneworleans.leagueapps.com/leagues/running",
+    "module": "Front Runners",
+    "labels": [
+      "MSY · Stonewall Sports New Orleans"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://stonewallneworleans.org/",
+    "module": "Front Runners",
+    "labels": [
+      "MSY · Stonewall Sports New Orleans"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://therunningdirectory.ca/runclubs/winnipeg-frontrunners",
+    "module": "Front Runners",
+    "labels": [
+      "YWG · Winnipeg Frontrunners"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.austinfrontrunners.org/",
+    "module": "Front Runners",
+    "labels": [
+      "AUS · Austin Front Runners"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.austinfrontrunners.org/about/runs/",
+    "module": "Front Runners",
+    "labels": [
+      "AUS · Austin Front Runners"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.austinfrontrunners.org/calendar/",
+    "module": "Front Runners",
+    "labels": [
+      "AUS · Austin Front Runners"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.baltimorefrontrunners.com/",
+    "module": "Front Runners",
+    "labels": [
+      "BWI · Baltimore Frontrunners"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.baltimorefrontrunners.com/weekly-runs",
+    "module": "Front Runners",
+    "labels": [
+      "BWI · Baltimore Frontrunners"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.baylands.org/",
+    "module": "Front Runners",
+    "labels": [
+      "SJC/SFO · BayLands FrontRunners (Palo Alto)"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.before6.com.au/run-clubs/brisbane/brisbane-frontrunners/",
+    "module": "Front Runners",
+    "labels": [
+      "BNE · Brisbane Frontrunners"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.berlinfrontrunners.com/",
+    "module": "Front Runners",
+    "labels": [
+      "BER · Berlin Frontrunners"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.bgs.org/",
+    "module": "Front Runners",
+    "labels": [
+      "BRU · Brussels Gay Sports"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.bgs.org/en/activities/running/",
+    "module": "Front Runners",
+    "labels": [
+      "BRU · Brussels Gay Sports"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.brisbanefrontrunners.org.au/",
+    "module": "Front Runners",
+    "labels": [
+      "BNE · Brisbane Frontrunners"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.clevelandfrontrunners.org/",
+    "module": "Front Runners",
+    "labels": [
+      "CLE · Cleveland Front Runners"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.clevelandfrontrunners.org/schedule",
+    "module": "Front Runners",
+    "labels": [
+      "CLE · Cleveland Front Runners"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.coloradofrontrunners.org/",
+    "module": "Front Runners",
+    "labels": [
+      "DEN · Colorado Front Runners"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.coloradofrontrunners.org/runs-walks",
+    "module": "Front Runners",
+    "labels": [
+      "DEN · Colorado Front Runners"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.edinburghfrontrunners.org/",
+    "module": "Front Runners",
+    "labels": [
+      "EDI · Edinburgh Frontrunners"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.edinburghfrontrunners.org/walk-jog-run",
+    "module": "Front Runners",
+    "labels": [
+      "EDI · Edinburgh Frontrunners"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.frontrunners.org/EN/clubs/index.php?club=Albuquerque",
+    "module": "Front Runners",
+    "labels": [
+      "ABQ · Albuquerque Frontrunners & Walkers"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.frontrunners.org/EN/clubs/index.php?club=Anchorage",
+    "module": "Front Runners",
+    "labels": [
+      "ANC · Anchorage Front Runners"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.frontrunners.org/EN/clubs/index.php?club=CapeTown",
+    "module": "Front Runners",
+    "labels": [
+      "CPT · Cape Town Frontrunners"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.frontrunners.org/EN/clubs/index.php?club=Cebu",
+    "module": "Front Runners",
+    "labels": [
+      "CEB · Cebu Frontrunners"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.frontrunners.org/EN/clubs/index.php?club=Cincinnati",
+    "module": "Front Runners",
+    "labels": [
+      "CVG · Frontrunners/Frontwalkers Cincinnati"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.frontrunners.org/EN/clubs/index.php?club=Dallas",
+    "module": "Front Runners",
+    "labels": [
+      "DFW · Dallas FrontRunners"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.frontrunners.org/EN/clubs/index.php?club=Dogos",
+    "module": "Front Runners",
+    "labels": [
+      "EZE · Dogos Running"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.frontrunners.org/EN/clubs/index.php?club=Eugene",
+    "module": "Front Runners",
+    "labels": [
+      "EUG · Eugene Front Runners & Walkers"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.frontrunners.org/EN/clubs/index.php?club=Guadalajara",
+    "module": "Front Runners",
+    "labels": [
+      "GDL · Unicornios GDL Running Team"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.frontrunners.org/EN/clubs/index.php?club=HongKong",
+    "module": "Front Runners",
+    "labels": [
+      "HKG · OutRunners HK"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.frontrunners.org/EN/clubs/index.php?club=Manila",
+    "module": "Front Runners",
+    "labels": [
+      "MNL · Manila Frontrunners"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.frontrunners.org/EN/clubs/index.php?club=MexicoCity",
+    "module": "Front Runners",
+    "labels": [
+      "MEX · G·Running"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.frontrunners.org/EN/clubs/index.php?club=Milano",
+    "module": "Front Runners",
+    "labels": [
+      "MXP · Front Runners Milano"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.frontrunners.org/EN/clubs/index.php?club=Milwaukee",
+    "module": "Front Runners",
+    "labels": [
+      "MKE · Milwaukee FrontRunners and FrontWalkers"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.frontrunners.org/EN/clubs/index.php?club=Montreal",
+    "module": "Front Runners",
+    "labels": [
+      "YUL · Les Galopins / Front Runners Montreal"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.frontrunners.org/EN/clubs/index.php?club=Munich",
+    "module": "Front Runners",
+    "labels": [
+      "MUC · Team Muenchen"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.frontrunners.org/EN/clubs/index.php?club=Nashville",
+    "module": "Front Runners",
+    "labels": [
+      "BNA · Nashville Frontrunners"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.frontrunners.org/EN/clubs/index.php?club=NewfoundlandLabrador",
+    "module": "Front Runners",
+    "labels": [
+      "YYT · Newfoundland and Labrador Frontrunners"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.frontrunners.org/EN/clubs/index.php?club=Omaha",
+    "module": "Front Runners",
+    "labels": [
+      "OMA · Omaha Front Runners/Walkers"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.frontrunners.org/EN/clubs/index.php?club=Orlando",
+    "module": "Front Runners",
+    "labels": [
+      "MCO · Orlando Front Runners and Walkers"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.frontrunners.org/EN/clubs/index.php?club=Philadelphia",
+    "module": "Front Runners",
+    "labels": [
+      "PHL · Philadelphia Front Runners"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.frontrunners.org/EN/clubs/index.php?club=PridePacers",
+    "module": "Front Runners",
+    "labels": [
+      "QRO · Querétaro Frontrunners"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.frontrunners.org/EN/clubs/index.php?club=PuertoVallarta",
+    "module": "Front Runners",
+    "labels": [
+      "PVR · Puerto Vallarta Frontrunners"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.frontrunners.org/EN/clubs/index.php?club=Spokane",
+    "module": "Front Runners",
+    "labels": [
+      "GEG · Spokane Front Runners"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.frontrunners.org/EN/clubs/index.php?club=Taipei",
+    "module": "Front Runners",
+    "labels": [
+      "TPE · Taipei Frontrunners / 跑跑台北"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.frontrunners.org/EN/clubs/index.php?club=TelAviv",
+    "module": "Front Runners",
+    "labels": [
+      "TLV · The Pink Panthers"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.frontrunners.org/EN/clubs/intl_clubs.php",
+    "module": "Front Runners",
+    "labels": [
+      "YQB · Galopins Québec (Frontrunners)"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.frontrunners.org/EN/clubs/us_clubs.php",
+    "module": "Front Runners",
+    "labels": [
+      "JAX · Jacksonville Frontrunners",
+      "ROA · Blue Ridge Front Runners"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.frontrunnersatlanta.org/",
+    "module": "Front Runners",
+    "labels": [
+      "ATL · Front Runners Atlanta"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.frontrunnersatlanta.org/runswalks",
+    "module": "Front Runners",
+    "labels": [
+      "ATL · Front Runners Atlanta"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.frontrunnersboston.org/",
+    "module": "Front Runners",
+    "labels": [
+      "BOS · Frontrunners Boston"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.frontrunnerschicago.org/",
+    "module": "Front Runners",
+    "labels": [
+      "ORD · Frontrunners/Frontwalkers Chicago"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.frontrunnersgeneva.com/",
+    "module": "Front Runners",
+    "labels": [
+      "GVA · FrontRunners Geneva"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.frontrunnerslex.com/",
+    "module": "Front Runners",
+    "labels": [
+      "LEX · Frontrunners Lexington"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.frontrunnersmarseille.org/",
+    "module": "Front Runners",
+    "labels": [
+      "MRS · FrontRunners Marseille"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.frontrunnersnice.org/",
+    "module": "Front Runners",
+    "labels": [
+      "NCE · Front Runners de Nice"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.frontrunnersri.com/",
+    "module": "Front Runners",
+    "labels": [
+      "PVD · Frontrunners Rhode Island"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.frontrunnersri.com/about-us.html",
+    "module": "Front Runners",
+    "labels": [
+      "PVD · Frontrunners Rhode Island"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.frontrunnerstoronto.ca/",
+    "module": "Front Runners",
+    "labels": [
+      "YYZ · Frontrunners Toronto"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.frontrunnerstoronto.ca/regular-meetups",
+    "module": "Front Runners",
+    "labels": [
+      "YYZ · Frontrunners Toronto"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.frwfl.org/",
+    "module": "Front Runners",
+    "labels": [
+      "FLL · Front Runners & Walkers Fort Lauderdale"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.frwfl.org/run-or-walk",
+    "module": "Front Runners",
+    "labels": [
+      "FLL · Front Runners & Walkers Fort Lauderdale"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.fvv.org/",
+    "module": "Front Runners",
+    "labels": [
+      "FRA · Frankfurter Volleyball Verein e.V."
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.fvv.org/sport/laufen/",
+    "module": "Front Runners",
+    "labels": [
+      "FRA · Frankfurter Volleyball Verein e.V."
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.gmadridsports.com/",
+    "module": "Front Runners",
+    "labels": [
+      "MAD · GMadrid Sports"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.honolulufrontrunners.org/",
+    "module": "Front Runners",
+    "labels": [
+      "HNL · Honolulu FrontRunners/FrontWalkers"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.honolulufrontrunners.org/index.html",
+    "module": "Front Runners",
+    "labels": [
+      "HNL · Honolulu FrontRunners/FrontWalkers"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.lafrontrunners.com/",
+    "module": "Front Runners",
+    "labels": [
+      "LAX/BUR · Los Angeles Frontrunners"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.lafrontrunners.com/fun-runs-walks",
+    "module": "Front Runners",
+    "labels": [
+      "LAX/BUR · Los Angeles Frontrunners"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.mspfrontrunners.org/run-walk-details.html",
+    "module": "Front Runners",
+    "labels": [
+      "MSP · Minneapolis-St. Paul Frontrunners"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.nightrunnerswpb.com/",
+    "module": "Front Runners",
+    "labels": [
+      "DJT · Night Runners WPB"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.ottawafrontrunners.org/",
+    "module": "Front Runners",
+    "labels": [
+      "YOW · Ottawa Frontrunners"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.ottawafrontrunners.org/en/runs/",
+    "module": "Front Runners",
+    "labels": [
+      "YOW · Ottawa Frontrunners"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.outrunners.org/",
+    "module": "Front Runners",
+    "labels": [
+      "CMH · OutRunners Columbus"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.panteresgrogues.org/",
+    "module": "Front Runners",
+    "labels": [
+      "BCN · Panteres Grogues Running"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.panteresgrogues.org/en/running-3/",
+    "module": "Front Runners",
+    "labels": [
+      "BCN · Panteres Grogues Running"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.pdxfrontrunners.com/",
+    "module": "Front Runners",
+    "labels": [
+      "PDX · Portland Frontrunners"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.phxfrontrunners.org/",
+    "module": "Front Runners",
+    "labels": [
+      "PHX · Frontrunners and Frontwalkers Phoenix"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.phxfrontrunners.org/runs-walks",
+    "module": "Front Runners",
+    "labels": [
+      "PHX · Frontrunners and Frontwalkers Phoenix"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.pittsburgh-frontrunners.org/",
+    "module": "Front Runners",
+    "labels": [
+      "PIT · Pittsburgh Frontrunners"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.rainbowathletics.amsterdam/",
+    "module": "Front Runners",
+    "labels": [
+      "AMS · Rainbow Athletics - Frontrunners Amsterdam"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.rainbowathletics.amsterdam/faq.html",
+    "module": "Front Runners",
+    "labels": [
+      "AMS · Rainbow Athletics - Frontrunners Amsterdam"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.rainbowsport.ch/",
+    "module": "Front Runners",
+    "labels": [
+      "ZRH · Zurich Frontrunners"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.runningclubsberlin.de/clubs/berlin-frontrunners",
+    "module": "Front Runners",
+    "labels": [
+      "BER · Berlin Frontrunners"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.runningsa.com.au/find-a-running-group-here",
+    "module": "Front Runners",
+    "labels": [
+      "ADL · Adelaide Frontrunners"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.sacfr.org/",
+    "module": "Front Runners",
+    "labels": [
+      "SMF · Sacramento FrontRunners & FrontWalkers"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.sacfr.org/schedule",
+    "module": "Front Runners",
+    "labels": [
+      "SMF · Sacramento FrontRunners & FrontWalkers"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.samarucs.org/",
+    "module": "Front Runners",
+    "labels": [
+      "VLC · Club Deportivo LGTB + Samarucs Valencia"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.seattlefrontrunners.org/",
+    "module": "Front Runners",
+    "labels": [
+      "SEA · Seattle Frontrunners"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.seattlefrontrunners.org/monday-night-mini-runs",
+    "module": "Front Runners",
+    "labels": [
+      "SEA · Seattle Frontrunners"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.seattlefrontrunners.org/runs-walks",
+    "module": "Front Runners",
+    "labels": [
+      "SEA · Seattle Frontrunners"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.seattlefrontrunners.org/saturday-morning",
+    "module": "Front Runners",
+    "labels": [
+      "SEA · Seattle Frontrunners"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.seattlefrontrunners.org/wednesday-night",
+    "module": "Front Runners",
+    "labels": [
+      "SEA · Seattle Frontrunners"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.sffr.org/",
+    "module": "Front Runners",
+    "labels": [
+      "SFO · San Francisco FrontRunners"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.sfrlb.com/",
+    "module": "Front Runners",
+    "labels": [
+      "LAX · Shoreline Frontrunners of Long Beach"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.sjfrontrunners.org/",
+    "module": "Front Runners",
+    "labels": [
+      "SJC · San Jose Front Runners, Walkers & Wheelers"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.sports-lgbt.fr/associations/front-runners-de-nice/",
+    "module": "Front Runners",
+    "labels": [
+      "NCE · Front Runners de Nice"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.sydneyfrontrunners.org/",
+    "module": "Front Runners",
+    "labels": [
+      "SYD · Sydney Frontrunners"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.sydneyfrontrunners.org/classes/28508",
+    "module": "Front Runners",
+    "labels": [
+      "SYD · Sydney Frontrunners"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.sydneyfrontrunners.org/our-runs-2",
+    "module": "Front Runners",
+    "labels": [
+      "SYD · Sydney Frontrunners"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.sydneyfrontrunners.org/saturday-8km-run-2/",
+    "module": "Front Runners",
+    "labels": [
+      "SYD · Sydney Frontrunners"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.tokyofrontrunners.org/home",
+    "module": "Front Runners",
+    "labels": [
+      "HND/NRT · Tokyo Front Runners"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.vancouverfrontrunners.org/",
+    "module": "Front Runners",
+    "labels": [
+      "YVR · Vancouver Frontrunners"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.vancouverfrontrunners.org/check-us-out",
+    "module": "Front Runners",
+    "labels": [
+      "YVR · Vancouver Frontrunners"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://atljazzfest.com/",
+    "module": "Listen",
+    "labels": [
+      "ATL · Atlanta Jazz Festival"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://buenosaires.gob.ar/",
+    "module": "Listen",
+    "labels": [
+      "EZE · Buenos Aires Jazz"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://capetownjazzfest.com/news/cape-town-international-jazz-festival-expands-across-the-city-for-march-2027",
+    "module": "Listen",
+    "labels": [
+      "CPT · Month of the Mother City – Cape Town International Jazz Festival"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://efglondonjazzfestival.org.uk/",
+    "module": "Listen",
+    "labels": [
+      "LHR · EFG London Jazz Festival"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://groundupmusicfestival.com/",
+    "module": "Listen",
+    "labels": [
+      "MIA/FLL · GroundUP Music Festival"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://gulbenkian.pt/",
+    "module": "Listen",
+    "labels": [
+      "LIS · Jazz em Agosto"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://jacksonvillejazzfest.com/",
+    "module": "Listen",
+    "labels": [
+      "JAX · Jacksonville Jazz Festival"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://jazz.org.nz/",
+    "module": "Listen",
+    "labels": [
+      "AKL · National Jazz Festival"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://jazznode.com/en/festivals",
+    "module": "Listen",
+    "labels": [
+      "HND/NRT · MET JAZZ TOKYO"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://jazzvitoria.com/",
+    "module": "Listen",
+    "labels": [
+      "BIO · Vitoria-Gasteiz Jazz Festival"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://mexicocity.cdmx.gob.mx/tag/jazz-music/?lang=en",
+    "module": "Listen",
+    "labels": [
+      "MEX · Jazz and world music calendar",
+      "MEX · Zinco Jazz Club",
+      "MEX · Casa Franca",
+      "MEX · Jazzatlán Capital"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://montereyjazz.org/festival/",
+    "module": "Listen",
+    "labels": [
+      "MRY · Monterey Jazz Festival"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://montrealjazzfest.com/en",
+    "module": "Listen",
+    "labels": [
+      "YUL · Festival International de Jazz de Montréal"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://ottawajazzfestival.com/",
+    "module": "Listen",
+    "labels": [
+      "YOW · Ottawa Jazz Festival"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://redlightjazz.com/",
+    "module": "Listen",
+    "labels": [
+      "AMS · Red Light Jazz"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://rochesterjazz.com/about/",
+    "module": "Listen",
+    "labels": [
+      "ROC · Rochester International Jazz Festival"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://savannahjazz.org/",
+    "module": "Listen",
+    "labels": [
+      "SAV · Savannah Jazz Festival",
+      "SAV · Savannah Jazz"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://sima.org.au/",
+    "module": "Listen",
+    "labels": [
+      "SYD · Sydney International Women’s Jazz Festival"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://spac.org/",
+    "module": "Listen",
+    "labels": [
+      "ALB · Saratoga Jazz Festival"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://torontojazz.com/",
+    "module": "Listen",
+    "labels": [
+      "YYZ · TD Toronto Jazz Festival"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://tucsonjazzfestival.org/",
+    "module": "Listen",
+    "labels": [
+      "TUS · Tucson Jazz Festival"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.alohajazzfestival.com/",
+    "module": "Listen",
+    "labels": [
+      "HNL · Aloha Jazz Festival"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.baltimorejazz.com/",
+    "module": "Listen",
+    "labels": [
+      "BWI · Baltimore Jazz Festival"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.beachesjazz.com/",
+    "module": "Listen",
+    "labels": [
+      "YYZ · Beaches Jazz Festival"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.berlinerfestspiele.de/",
+    "module": "Listen",
+    "labels": [
+      "BER · Jazzfest Berlin"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.brisbanejazzclub.com.au/",
+    "module": "Listen",
+    "labels": [
+      "BNE · Brisbane Jazz Festival / local jazz calendar",
+      "BNE · Brisbane Jazz Club"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.brusselsjazzweekend.be/",
+    "module": "Listen",
+    "labels": [
+      "BRU · Brussels Jazz Weekend"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.chicago.gov/",
+    "module": "Listen",
+    "labels": [
+      "ORD · Chicago Jazz Festival"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.coastaljazz.ca/",
+    "module": "Listen",
+    "labels": [
+      "YVR · Vancouver International Jazz Festival"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.dacamera.com/",
+    "module": "Listen",
+    "labels": [
+      "IAH · Da Camera jazz season",
+      "IAH · Da Camera",
+      "IAH · Texas Southern University and Houston jazz"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.dcjazzfest.org/",
+    "module": "Listen",
+    "labels": [
+      "IAD/DCA · DC JazzFest",
+      "DCA · Duke Ellington’s Washington",
+      "IAD · Duke Ellington’s Washington"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.detroitjazzfest.org/event/48th-annual-detroit-jazz-festival/",
+    "module": "Listen",
+    "labels": [
+      "DTW · Detroit Jazz Festival"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.edinburghjazzfestival.com/",
+    "module": "Listen",
+    "labels": [
+      "EDI · Edinburgh Jazz & Blues Festival"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.edmontonjazz.com/",
+    "module": "Listen",
+    "labels": [
+      "YEG · Edmonton International Jazz Festival"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.esplanade.com/",
+    "module": "Listen",
+    "labels": [
+      "SIN · Jazz in July"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.fillmorejazzfest.com/",
+    "module": "Listen",
+    "labels": [
+      "SFO · Fillmore Jazz Festival",
+      "SFO · Fillmore jazz district",
+      "SJC · Fillmore jazz district"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.hr.de/",
+    "module": "Listen",
+    "labels": [
+      "FRA · Deutsches Jazzfestival Frankfurt"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.hydeparkjazzfestival.org/",
+    "module": "Listen",
+    "labels": [
+      "ORD · Hyde Park Jazz Festival"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.idartes.gov.co/",
+    "module": "Listen",
+    "labels": [
+      "BOG · Jazz al Parque"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.ijfo.org/",
+    "module": "Listen",
+    "labels": [
+      "ALB · Saratoga Jazz Festival",
+      "FCO · Umbria Jazz",
+      "BIO · Vitoria-Gasteiz Jazz Festival",
+      "PVD · Newport Jazz Festival",
+      "IAD/DCA · DC JazzFest",
+      "MRY · Monterey Jazz Festival",
+      "LHR · EFG London Jazz Festival"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.jazz.barcelona/",
+    "module": "Listen",
+    "labels": [
+      "BCN · Barcelona Jazz Festival"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.jazzenjuin.com/",
+    "module": "Listen",
+    "labels": [
+      "YQB · Festival Québec Jazz en Juin"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.jazzfest.co.uk/",
+    "module": "Listen",
+    "labels": [
+      "GLA · Glasgow Jazz Festival"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.jazznojazz.ch/",
+    "module": "Listen",
+    "labels": [
+      "ZRH · jazznojazz"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.jazzyyc.com/",
+    "module": "Listen",
+    "labels": [
+      "YYC · JazzYYC Summer Festival",
+      "YYC · JazzYYC"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.joyofjazz.co.za/",
+    "module": "Listen",
+    "labels": [
+      "JNB · Joy of Jazz"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.madrid.es/",
+    "module": "Listen",
+    "labels": [
+      "MAD · JAZZMADRID"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.marseillejazz.com/",
+    "module": "Listen",
+    "labels": [
+      "MRS · Marseille Jazz des cinq continents"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.melbournejazz.com/",
+    "module": "Listen",
+    "labels": [
+      "MEL · Melbourne International Jazz Festival",
+      "MEL · Melbourne jazz tradition"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.metjazztokyo.com/",
+    "module": "Listen",
+    "labels": [
+      "HND/NRT · MET JAZZ TOKYO"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.montreuxjazzfestival.com/en/",
+    "module": "Listen",
+    "labels": [
+      "GVA · Montreux Jazz Festival"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.music.mahidol.ac.th/tijc/",
+    "module": "Listen",
+    "labels": [
+      "BKK · Thailand International Jazz Conference"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.newportjazz.org/",
+    "module": "Listen",
+    "labels": [
+      "PVD · Newport Jazz Festival"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.nicejazzfest.fr/",
+    "module": "Listen",
+    "labels": [
+      "NCE · Nice Jazz Fest"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.nojazzfest.com/faq/",
+    "module": "Listen",
+    "labels": [
+      "MSY · New Orleans Jazz & Heritage Festival"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.northseajazz.com/en/program-2027",
+    "module": "Listen",
+    "labels": [
+      "AMS · North Sea Jazz Festival"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.pdxjazz.org/pressroom/pdx-jazz-portland-jazz-festival-announcement-2027",
+    "module": "Listen",
+    "labels": [
+      "PDX · Biamp Portland Jazz Festival"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.savannahmusicfestival.org/2027-lineup-announcement/",
+    "module": "Listen",
+    "labels": [
+      "SAV · Savannah Music Festival"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.seouljazz.co.kr/",
+    "module": "Listen",
+    "labels": [
+      "ICN · Seoul Jazz Festival"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.sfjazz.org/",
+    "module": "Listen",
+    "labels": [
+      "SFO · SFJAZZ Festival",
+      "SFO · SFJAZZ Center",
+      "SJC · SFJAZZ Center"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.taipeijazzfestival.com/",
+    "module": "Listen",
+    "labels": [
+      "TPE · Taipei Jazz Festival"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.umbriajazz.it/",
+    "module": "Listen",
+    "labels": [
+      "FCO · Umbria Jazz"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.unterfahrt.de/",
+    "module": "Listen",
+    "labels": [
+      "MUC · Jazzfest München",
+      "MUC · Jazzclub Unterfahrt"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.vanportjazzfestival.com/",
+    "module": "Listen",
+    "labels": [
+      "PDX · Vanport Jazz Festival"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.visitkc.com/articles/jazz-clubs-in-kansas-city/",
+    "module": "Listen",
+    "labels": [
+      "MCI · Kansas City jazz calendar",
+      "MCI · Green Lady Lounge",
+      "MCI · The Majestic Restaurant"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.westk.hk/",
+    "module": "Listen",
+    "labels": [
+      "HKG · WestK Jazz Fest",
+      "HKG · WestK"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.winterjazzfest.com/",
+    "module": "Listen",
+    "labels": [
+      "EWR/LGA · Winter Jazzfest"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://beefdip.com/",
+    "module": "Play",
+    "labels": [
+      "PVR · BeefDip Bear Week"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://berlin.gaycities.com/",
+    "module": "Play",
+    "labels": [
+      "BER · Berghain / Panorama Bar",
+      "BER · Lab.oratory",
+      "BER · Easter leather weekend"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://capetown.gaycities.com/",
+    "module": "Play",
+    "labels": [
+      "CPT · De Waterkant",
+      "CPT · Cape Town Pride"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://cityofmiamibeach.com/lgbtq/",
+    "module": "Play",
+    "labels": [
+      "MIA · Miami Beach Pride"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://fiertemontreal.com/en",
+    "module": "Play",
+    "labels": [
+      "YUL · Fierté Montréal"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://losangeles.gaycities.com/",
+    "module": "Play",
+    "labels": [
+      "LAX · Pride season in Los Angeles / West Hollywood",
+      "BUR · Pride season in Los Angeles / West Hollywood"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://madridorgullo.com/en/about/",
+    "module": "Play",
+    "labels": [
+      "MAD · MADO Madrid Orgullo"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://montrosecenter.org/2026-montrose-center-lgbtq-pride-guide/",
+    "module": "Play",
+    "labels": [
+      "IAH · The Montrose Center",
+      "IAH · Houston Pride season"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://neworleans.gaycities.com/",
+    "module": "Play",
+    "labels": [
+      "MSY · Oz",
+      "MSY · Bourbon Pub / Parade",
+      "MSY · Bourbon and St. Ann",
+      "MSY · Southern Decadence",
+      "MSY · Gay Mardi Gras",
+      "MSY · The Country Club",
+      "MSY · The Friendly Bar",
+      "MSY · Pal’s Lounge"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://newyork.gaycities.com/",
+    "module": "Play",
+    "labels": [
+      "EWR · NYC Pride March",
+      "LGA · NYC Pride March"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://northalsted.com/",
+    "module": "Play",
+    "labels": [
+      "ORD · Haunted Halsted"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://northalsted.com/main-events/chicago-pride-parade/",
+    "module": "Play",
+    "labels": [
+      "ORD · Chicago Pride Parade"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://northalsted.com/main-events/northalsted-market-days/",
+    "module": "Play",
+    "labels": [
+      "ORD · Northalsted Market Days"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://palmsprings.gaycities.com/neighborhoods/arenas-road-area",
+    "module": "Play",
+    "labels": [
+      "PSP · Arenas Road district",
+      "PSP · Greater Palm Springs Pride"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://paris.gaycities.com/",
+    "module": "Play",
+    "labels": [
+      "CDG · Le Marais",
+      "CDG · Marche des Fiertés"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://pride.amsterdam/en/event/pride-walk/",
+    "module": "Play",
+    "labels": [
+      "AMS · Pride Walk"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://sanfrancisco.gaycities.com/",
+    "module": "Play",
+    "labels": [
+      "SFO · San Francisco Pride"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://seattle.gaycities.com/neighborhoods/capitol-hill",
+    "module": "Play",
+    "labels": [
+      "SEA · Capitol Hill",
+      "SEA · Seattle Pride"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://taipei.gaycities.com/",
+    "module": "Play",
+    "labels": [
+      "TPE · Red House district",
+      "TPE · Taiwan Pride"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://vallartapride.org/en/calendario-oficial/",
+    "module": "Play",
+    "labels": [
+      "PVR · Vallarta Pride"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.berlin.de/en/events/queer/",
+    "module": "Play",
+    "labels": [
+      "BER · Berlin CSD",
+      "BER · Lesbian and Gay City Festival",
+      "BER · Xposed Queer Film Festival"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.folsomstreet.org/",
+    "module": "Play",
+    "labels": [
+      "SFO · Folsom Street Fair"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.iamsterdam.com/en/whats-on/annual-event-calendar",
+    "module": "Play",
+    "labels": [
+      "AMS · Pride Amsterdam street parties",
+      "AMS · Homomonument 40th anniversary"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.iamsterdam.com/en/whats-on/pride-amsterdam",
+    "module": "Play",
+    "labels": [
+      "AMS · Milkshake Festival"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.mardigras.org.au/2027-festival/",
+    "module": "Play",
+    "labels": [
+      "SYD · Sydney Gay and Lesbian Mardi Gras"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.mardigras.org.au/event/fair-day/",
+    "module": "Play",
+    "labels": [
+      "SYD · Fair Day"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.mardigras.org.au/event/sydney-gay-and-lesbian-mardi-gras-parade/",
+    "module": "Play",
+    "labels": [
+      "SYD · Mardi Gras Parade"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.miamiandbeaches.com/event/winter-party-festival/181?category=2",
+    "module": "Play",
+    "labels": [
+      "MIA · Winter Party Festival"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.midsumma.org.au/",
+    "module": "Play",
+    "labels": [
+      "MEL · Midsumma Festival"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.midsumma.org.au/info/midsumma-festival-dates",
+    "module": "Play",
+    "labels": [
+      "MEL · Midsumma Pride March"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.pridebarcelona.org/en/",
+    "module": "Play",
+    "labels": [
+      "BCN · Pride Barcelona"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.pridetoronto.com/home-festival-theme/",
+    "module": "Play",
+    "labels": [
+      "YYZ · Church–Wellesley Village",
+      "YYZ · Pride Toronto"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.travelgay.com/essential-guide-to-rome",
+    "module": "Play",
+    "labels": [
+      "FCO · Roma Pride"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.travelgay.com/gay-map-of-bangkok",
+    "module": "Play",
+    "labels": [
+      "BKK · Chakran Sauna",
+      "BKK · Silom Soi 4",
+      "BKK · Bangkok Pride",
+      "BKK · Songkran queer party season"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.travelgay.com/gay-map-of-lisbon",
+    "module": "Play",
+    "labels": [
+      "LIS · Príncipe Real nightlife",
+      "LIS · Trombeta Bath",
+      "LIS · Príncipe Real",
+      "LIS · Lisbon Pride",
+      "LIS · TRUMPS",
+      "LIS · Bar 106",
+      "LIS · DRAKO Club",
+      "LIS · XXL Lisbon"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.travelgay.com/gay-map-of-tokyo",
+    "module": "Play",
+    "labels": [
+      "HND · Dragon MEN",
+      "HND · New Sazae",
+      "HND · Shinjuku Ni-chōme",
+      "HND · Tokyo Pride",
+      "NRT · Dragon MEN",
+      "NRT · New Sazae",
+      "NRT · Shinjuku Ni-chōme",
+      "NRT · Tokyo Pride"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.travelgay.com/mexico-city-gay-map",
+    "module": "Play",
+    "labels": [
+      "MEX · Kinky Bar",
+      "MEX · Guilt",
+      "MEX · Sodome Bath House",
+      "MEX · Calle Amberes, Zona Rosa",
+      "MEX · Marcha del Orgullo"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.vancouverpride.ca/events",
+    "module": "Play",
+    "labels": [
+      "YVR · Vancouver Pride"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.visitberlin.de/en/event/folsom-europe",
+    "module": "Play",
+    "labels": [
+      "BER · Folsom Europe"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.visitgreaterpalmsprings.com/events/events-and-festivals/club-skirts-dinah-shore-weekend/",
+    "module": "Play",
+    "labels": [
+      "PSP · The Dinah"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.visitlondon.com/things-to-do/event/25685785-pride-in-london",
+    "module": "Play",
+    "labels": [
+      "LHR · Pride in London"
+    ],
+    "priority": 1,
+    "status": "pending"
+  },
+  {
+    "url": "https://greatruns.com/100-best-runs-in-americas-cities/",
+    "module": "Run",
+    "labels": [
+      "AUS · Ann and Roy Butler Hike-and-Bike Trail"
+    ],
+    "priority": 2,
+    "status": "pending"
+  },
+  {
+    "url": "https://greatruns.com/ala-wai-canal/",
+    "module": "Run",
+    "labels": [
+      "HNL · Ala Wai Canal paths"
+    ],
+    "priority": 2,
+    "status": "pending"
+  },
+  {
+    "url": "https://greatruns.com/boston-the-charles-river-paths/",
+    "module": "Run",
+    "labels": [
+      "BOS · Charles River Esplanade"
+    ],
+    "priority": 2,
+    "status": "pending"
+  },
+  {
+    "url": "https://greatruns.com/chicago-lakefront-path-2/",
+    "module": "Run",
+    "labels": [
+      "ORD · Chicago Lakefront Trail"
+    ],
+    "priority": 2,
+    "status": "pending"
+  },
+  {
+    "url": "https://greatruns.com/hong-kong-peak-circle/",
+    "module": "Run",
+    "labels": [
+      "HKG · Victoria Peak Circle"
+    ],
+    "priority": 2,
+    "status": "pending"
+  },
+  {
+    "url": "https://greatruns.com/houston-buffalo-bayou-park/",
+    "module": "Run",
+    "labels": [
+      "IAH · Buffalo Bayou Park"
+    ],
+    "priority": 2,
+    "status": "pending"
+  },
+  {
+    "url": "https://greatruns.com/rome-tiber-river-paths/",
+    "module": "Run",
+    "labels": [
+      "FCO · Tiber River paths"
+    ],
+    "priority": 2,
+    "status": "pending"
+  },
+  {
+    "url": "https://greatruns.com/san-francisco-crissy-field-to-fort-point/",
+    "module": "Run",
+    "labels": [
+      "SFO · Crissy Field to Fort Point"
+    ],
+    "priority": 2,
+    "status": "pending"
+  },
+  {
+    "url": "https://greatruns.com/stanley-park/",
+    "module": "Run",
+    "labels": [
+      "YVR · Stanley Park Seawall"
+    ],
+    "priority": 2,
+    "status": "pending"
+  },
+  {
+    "url": "https://greatruns.com/the-national-mall/",
+    "module": "Run",
+    "labels": [
+      "DCA · National Mall"
+    ],
+    "priority": 2,
+    "status": "pending"
+  },
+  {
+    "url": "https://greatruns.com/tiergarten-2/",
+    "module": "Run",
+    "labels": [
+      "BER · Tiergarten"
+    ],
+    "priority": 2,
+    "status": "pending"
+  },
+  {
+    "url": "https://greatruns.com/toronto-on-martin-goodman-trail-east-section/",
+    "module": "Run",
+    "labels": [
+      "YYZ · Martin Goodman Trail"
+    ],
+    "priority": 2,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.baa.org/races/boston-marathon/",
+    "module": "Run",
+    "labels": [
+      "BOS · Boston Marathon"
+    ],
+    "priority": 2,
+    "status": "pending"
+  },
+  {
+    "url": "https://australianmarineparks.gov.au/access-use/other-approvals/recreational-fishing/",
+    "module": "Fish",
+    "labels": [
+      "ADL · fishing rules",
+      "BNE · fishing rules",
+      "MEL · fishing rules",
+      "SYD · fishing rules"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://cpw.state.co.us/fishing",
+    "module": "Fish",
+    "labels": [
+      "DEN · fishing rules",
+      "GJT · fishing rules",
+      "COS · fishing rules"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://cpw.state.co.us/state-parks/chatfield-state-park/chatfield-state-park-park-highlights",
+    "module": "Fish",
+    "labels": [
+      "DEN · Chatfield State Park"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://dar.hawaii.gov/know-the-rules/fishing-regulations/rules-regulations/",
+    "module": "Fish",
+    "labels": [
+      "HNL · fishing rules",
+      "KOA · fishing rules",
+      "OGG · fishing rules",
+      "LIH · fishing rules"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://dlnr.hawaii.gov/dar/fishing/fishing-regulations/regulated-areas/regulated-fishing-areas-on-oahu/",
+    "module": "Fish",
+    "labels": [
+      "HNL · Wahiawā Public Fishing Area",
+      "HNL · fishing rules"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://dlnr.hawaii.gov/dar/fishing/licenses-and-permits/",
+    "module": "Fish",
+    "labels": [
+      "HNL · Oʻahu marine fishing"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://fisheries.gov.bz/regulations/",
+    "module": "Fish",
+    "labels": [
+      "BZE · fishing rules"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://fishinginireland.info/sea/",
+    "module": "Fish",
+    "labels": [
+      "DUB · fishing rules",
+      "SNN · fishing rules"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://fwp.mt.gov/fish",
+    "module": "Fish",
+    "labels": [
+      "BZN · fishing rules"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://myfwc.com/fishing/freshwater/",
+    "module": "Fish",
+    "labels": [
+      "MCO · fishing rules"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://myfwc.com/fishing/saltwater/recreational/",
+    "module": "Fish",
+    "labels": [
+      "MIA · fishing rules",
+      "EYW · fishing rules",
+      "TPA · fishing rules",
+      "RSW · fishing rules",
+      "PNS · fishing rules",
+      "ECP · fishing rules"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://stinapabonaire.org/",
+    "module": "Fish",
+    "labels": [
+      "BON · fishing rules"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://tpwd.texas.gov/regulations/outdoor-annual/fishing/",
+    "module": "Fish",
+    "labels": [
+      "IAH · fishing rules",
+      "CRP · fishing rules",
+      "BRO · fishing rules",
+      "AUS · fishing rules",
+      "DFW · fishing rules"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://tpwd.texas.gov/state-parks/galveston-island",
+    "module": "Fish",
+    "labels": [
+      "IAH · Galveston Island State Park"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://visitmt.com/listing/gallatin-river-17836",
+    "module": "Fish",
+    "labels": [
+      "BZN · Gallatin River"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://wildlife.ca.gov/Fishing-in-the-City/SF/Gofish/Peninsula",
+    "module": "Fish",
+    "labels": [
+      "SFO · San Francisco waterfront"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://wildlife.ca.gov/Fishing/Ocean",
+    "module": "Fish",
+    "labels": [
+      "SFO · fishing rules",
+      "MRY · fishing rules",
+      "SAN · fishing rules",
+      "LAX · fishing rules",
+      "SBA · fishing rules"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.adfg.alaska.gov/index.cfm?adfg=ByAreaSouthcentralAnchorage.fishingInfo",
+    "module": "Fish",
+    "labels": [
+      "ANC · Ship Creek"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.adfg.alaska.gov/index.cfm?adfg=fishregulations.main",
+    "module": "Fish",
+    "labels": [
+      "ANC · fishing rules",
+      "FAI · fishing rules"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.afcd.gov.hk/english/conservation/con_mar/con_mar_abt_gen.html",
+    "module": "Fish",
+    "labels": [
+      "HKG · fishing rules"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.berlin.de/fischereiamt/angelfischen/angelfischen-fuer-touristen/",
+    "module": "Fish",
+    "labels": [
+      "BER · Berlin urban waters",
+      "BER · fishing rules"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.dfo-mpo.gc.ca/fisheries-peches/recreational-recreative/index-eng.html",
+    "module": "Fish",
+    "labels": [
+      "YEG · fishing rules",
+      "YHZ · fishing rules",
+      "YOW · fishing rules",
+      "YQB · fishing rules",
+      "YQR · fishing rules",
+      "YUL · fishing rules",
+      "YVR · fishing rules",
+      "YWG · fishing rules",
+      "YYC · fishing rules",
+      "YYT · fishing rules",
+      "YYZ · fishing rules"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.discoverpuertorico.com/things-to-do/outdoors/fishing",
+    "module": "Fish",
+    "labels": [
+      "SJU · San Juan lagoons and flats"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.dnr.state.mn.us/fishing/index.html",
+    "module": "Fish",
+    "labels": [
+      "MSP · fishing rules",
+      "DLH · fishing rules"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.dpird.nsw.gov.au/fishing/recreational",
+    "module": "Fish",
+    "labels": [
+      "SYD · fishing rules"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.fisheries.noaa.gov/topic/resources-fishing/recreational-fishing",
+    "module": "Fish",
+    "labels": [
+      "ACK · fishing rules",
+      "ACV · fishing rules",
+      "BOS · fishing rules",
+      "BQN · fishing rules",
+      "BRO · fishing rules",
+      "BWI · fishing rules",
+      "CHS · fishing rules",
+      "CLD · fishing rules",
+      "CRP · fishing rules",
+      "DJT · fishing rules",
+      "ECP · fishing rules",
+      "EWR · fishing rules",
+      "EYW · fishing rules",
+      "FLL · fishing rules",
+      "GPT · fishing rules",
+      "HHH · fishing rules",
+      "HNL · fishing rules",
+      "HRL · fishing rules",
+      "IAH · fishing rules",
+      "ILM · fishing rules",
+      "JAX · fishing rules",
+      "KOA · fishing rules",
+      "LAX · fishing rules",
+      "LCH · fishing rules",
+      "LGA · fishing rules",
+      "LIH · fishing rules",
+      "MIA · fishing rules",
+      "MOB · fishing rules",
+      "MRY · fishing rules",
+      "MSY · fishing rules",
+      "MYR · fishing rules",
+      "OGG · fishing rules",
+      "ORF · fishing rules",
+      "OTH · fishing rules",
+      "PNS · fishing rules",
+      "PVD · fishing rules",
+      "PWM · fishing rules",
+      "RSW · fishing rules",
+      "SAN · fishing rules",
+      "SAV · fishing rules",
+      "SBA · fishing rules",
+      "SBP · fishing rules",
+      "SEA · fishing rules",
+      "SFO · fishing rules",
+      "SJC · fishing rules",
+      "SJU · fishing rules",
+      "SNA · fishing rules",
+      "SRQ · fishing rules",
+      "STT · fishing rules",
+      "STX · fishing rules",
+      "TPA · fishing rules"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.fiskistofa.is/",
+    "module": "Fish",
+    "labels": [
+      "KEF · fishing rules"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.fws.gov/services/purchase-fishing-license",
+    "module": "Fish",
+    "labels": [
+      "ABE · fishing rules",
+      "ABI · fishing rules",
+      "ABQ · fishing rules",
+      "AEX · fishing rules",
+      "ALB · fishing rules",
+      "AMA · fishing rules",
+      "ANC · fishing rules",
+      "ASE · fishing rules",
+      "ATL · fishing rules",
+      "ATW · fishing rules",
+      "ATY · fishing rules",
+      "AUS · fishing rules",
+      "AVL · fishing rules",
+      "AVP · fishing rules",
+      "BDL · fishing rules",
+      "BFD · fishing rules",
+      "BFF · fishing rules",
+      "BFL · fishing rules",
+      "BGR · fishing rules",
+      "BHM · fishing rules",
+      "BIH · fishing rules",
+      "BIL · fishing rules",
+      "BIS · fishing rules",
+      "BNA · fishing rules",
+      "BOI · fishing rules",
+      "BTM · fishing rules",
+      "BTR · fishing rules",
+      "BTV · fishing rules",
+      "BUF · fishing rules",
+      "BUR · fishing rules",
+      "BZN · fishing rules",
+      "CAE · fishing rules",
+      "CAK · fishing rules",
+      "CHA · fishing rules",
+      "CHO · fishing rules",
+      "CID · fishing rules",
+      "CKB · fishing rules",
+      "CLE · fishing rules",
+      "CLT · fishing rules",
+      "CMH · fishing rules",
+      "CMX · fishing rules",
+      "CNY · fishing rules",
+      "COD · fishing rules",
+      "COS · fishing rules",
+      "COU · fishing rules",
+      "CPR · fishing rules",
+      "CRW · fishing rules",
+      "CVG · fishing rules",
+      "CYS · fishing rules",
+      "DAY · fishing rules",
+      "DCA · fishing rules",
+      "DDC · fishing rules",
+      "DEC · fishing rules",
+      "DEN · fishing rules",
+      "DFW · fishing rules",
+      "DIK · fishing rules",
+      "DLH · fishing rules",
+      "DRO · fishing rules",
+      "DSM · fishing rules",
+      "DTW · fishing rules",
+      "DVL · fishing rules",
+      "EAR · fishing rules",
+      "EAU · fishing rules",
+      "EGE · fishing rules",
+      "ELP · fishing rules",
+      "EUG · fishing rules",
+      "FAI · fishing rules",
+      "FAR · fishing rules",
+      "FAT · fishing rules",
+      "FCA · fishing rules",
+      "FLG · fishing rules",
+      "FMN · fishing rules",
+      "FNT · fishing rules",
+      "FOD · fishing rules",
+      "FSD · fishing rules",
+      "FWA · fishing rules",
+      "GCC · fishing rules",
+      "GEG · fishing rules",
+      "GJT · fishing rules",
+      "GRB · fishing rules",
+      "GRR · fishing rules",
+      "GSO · fishing rules",
+      "GSP · fishing rules",
+      "GTF · fishing rules",
+      "GUC · fishing rules",
+      "HDN · fishing rules",
+      "HEZ · fishing rules",
+      "HLN · fishing rules",
+      "HOB · fishing rules",
+      "HSV · fishing rules",
+      "HYS · fishing rules",
+      "IAD · fishing rules",
+      "ICT · fishing rules",
+      "IDA · fishing rules",
+      "IND · fishing rules",
+      "ITH · fishing rules",
+      "JAC · fishing rules",
+      "JAN · fishing rules",
+      "JLN · fishing rules",
+      "JMS · fishing rules",
+      "JST · fishing rules",
+      "LAF · fishing rules",
+      "LAR · fishing rules",
+      "LAS · fishing rules",
+      "LBB · fishing rules",
+      "LBF · fishing rules",
+      "LBL · fishing rules",
+      "LEX · fishing rules",
+      "LFT · fishing rules",
+      "LIT · fishing rules",
+      "LNK · fishing rules",
+      "LNS · fishing rules",
+      "LRD · fishing rules",
+      "LYH · fishing rules",
+      "MAF · fishing rules",
+      "MBS · fishing rules",
+      "MCI · fishing rules",
+      "MCO · fishing rules",
+      "MCW · fishing rules",
+      "MDT · fishing rules",
+      "MEI · fishing rules",
+      "MEM · fishing rules",
+      "MFE · fishing rules",
+      "MFR · fishing rules",
+      "MGM · fishing rules",
+      "MGW · fishing rules",
+      "MHT · fishing rules",
+      "MKE · fishing rules",
+      "MLI · fishing rules",
+      "MOT · fishing rules",
+      "MSN · fishing rules",
+      "MSO · fishing rules",
+      "MSP · fishing rules",
+      "MTJ · fishing rules",
+      "OKC · fishing rules",
+      "OMA · fishing rules",
+      "ONT · fishing rules",
+      "ORD · fishing rules",
+      "OWB · fishing rules",
+      "PAH · fishing rules",
+      "PDX · fishing rules",
+      "PHL · fishing rules",
+      "PHX · fishing rules",
+      "PIA · fishing rules",
+      "PIB · fishing rules",
+      "PIR · fishing rules",
+      "PIT · fishing rules",
+      "PRC · fishing rules",
+      "PSC · fishing rules",
+      "PSP · fishing rules",
+      "RAP · fishing rules",
+      "RDD · fishing rules",
+      "RDM · fishing rules",
+      "RDU · fishing rules",
+      "RIC · fishing rules",
+      "RIW · fishing rules",
+      "RKS · fishing rules",
+      "RNO · fishing rules",
+      "ROA · fishing rules",
+      "ROC · fishing rules",
+      "ROW · fishing rules",
+      "SAF · fishing rules",
+      "SAT · fishing rules",
+      "SBN · fishing rules",
+      "SCE · fishing rules",
+      "SDF · fishing rules",
+      "SGF · fishing rules",
+      "SGU · fishing rules",
+      "SHR · fishing rules",
+      "SHV · fishing rules",
+      "SLC · fishing rules",
+      "SLN · fishing rules",
+      "SMF · fishing rules",
+      "STL · fishing rules",
+      "SUN · fishing rules",
+      "SUX · fishing rules",
+      "SYR · fishing rules",
+      "TUL · fishing rules",
+      "TUS · fishing rules",
+      "TVC · fishing rules",
+      "TYS · fishing rules",
+      "VCT · fishing rules",
+      "XNA · fishing rules",
+      "XWA · fishing rules"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.gob.mx/conapesca",
+    "module": "Fish",
+    "labels": [
+      "SJD · fishing rules"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.gov.uk/freshwater-rod-fishing-rules",
+    "module": "Fish",
+    "labels": [
+      "LHR · fishing rules"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.gov.za/",
+    "module": "Fish",
+    "labels": [
+      "CPT · fishing rules"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.jfa.maff.go.jp/j/kanri/gaikokujin_yugyo_en.html",
+    "module": "Fish",
+    "labels": [
+      "CTS · fishing rules",
+      "HND · fishing rules",
+      "KIX · fishing rules",
+      "NGO · fishing rules",
+      "NRT · fishing rules",
+      "OKA · fishing rules"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.mpi.govt.nz/fishing-aquaculture/recreational-fishing/fishing-rules",
+    "module": "Fish",
+    "labels": [
+      "AKL · fishing rules",
+      "CHC · fishing rules"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.mpi.govt.nz/fishing-aquaculture/recreational-fishing/fishing-rules/",
+    "module": "Fish",
+    "labels": [
+      "AKL · fishing rules",
+      "CHC · fishing rules"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.mpi.govt.nz/fishing-aquaculture/recreational-fishing/fishing-rules/auckland-kermadec-fishing-rules",
+    "module": "Fish",
+    "labels": [
+      "AKL · Hauraki Gulf / Tīkapa Moana"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.nps.gov/thingstodo/torpedo-wharf-fishing.htm",
+    "module": "Fish",
+    "labels": [
+      "SFO · Torpedo Wharf"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.pac.dfo-mpo.gc.ca/fm-gp/rec/index-eng.html",
+    "module": "Fish",
+    "labels": [
+      "YVR · fishing rules"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://allthatjazz.kr/",
+    "module": "Listen",
+    "labels": [
+      "ICN · All That Jazz"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://americanjazzmuseum.org/visit/",
+    "module": "Listen",
+    "labels": [
+      "MCI · Blue Room",
+      "MCI · 18th & Vine / American Jazz Museum"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://ballandchainmiami.com/",
+    "module": "Listen",
+    "labels": [
+      "FLL · Ball & Chain",
+      "MIA · Ball & Chain"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://billingssymphony.org/",
+    "module": "Listen",
+    "labels": [
+      "BIL · Billings Symphony"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://birdsbasement.com/",
+    "module": "Listen",
+    "labels": [
+      "MEL · Bird’s Basement"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://blackcatsf.com/",
+    "module": "Listen",
+    "labels": [
+      "SFO · Black Cat",
+      "SJC · Black Cat"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://bluenoterio.com.br/",
+    "module": "Listen",
+    "labels": [
+      "GIG · Blue Note Rio"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://bluenotesp.com/",
+    "module": "Listen",
+    "labels": [
+      "GRU · Blue Note São Paulo"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://bozemansymphony.org/",
+    "module": "Listen",
+    "labels": [
+      "BZN · Bozeman Symphony"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://cafecentralmadrid.com/",
+    "module": "Listen",
+    "labels": [
+      "MAD · Café Central"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://capetownjazzfest.com/",
+    "module": "Listen",
+    "labels": [
+      "CPT · Cape jazz"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://casadamusica.com/",
+    "module": "Listen",
+    "labels": [
+      "OPO · Casa da Música"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://catalinajazzclub.com/",
+    "module": "Listen",
+    "labels": [
+      "BUR · Catalina Jazz Club",
+      "LAX · Catalina Jazz Club",
+      "ONT · Catalina Jazz Club",
+      "SNA · Catalina Jazz Club"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://charlestonjazz.com/",
+    "module": "Listen",
+    "labels": [
+      "CHS · Charleston Jazz"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://churchofsound.co.uk/",
+    "module": "Listen",
+    "labels": [
+      "LHR · Church of Sound"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://cliffbells.com/",
+    "module": "Listen",
+    "labels": [
+      "DTW · Cliff Bell’s"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://constellation-chicago.com/",
+    "module": "Listen",
+    "labels": [
+      "ORD · Constellation"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://croonersmn.com/",
+    "module": "Listen",
+    "labels": [
+      "MSP · Crooners"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://crosstownarts.org/",
+    "module": "Listen",
+    "labels": [
+      "MEM · The Green Room at Crosstown Arts"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://greenmilljazz.com/",
+    "module": "Listen",
+    "labels": [
+      "ORD · Green Mill"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://handelhendrix.org/",
+    "module": "Listen",
+    "labels": [
+      "LHR · Handel Hendrix House"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://hcp.pt/",
+    "module": "Listen",
+    "labels": [
+      "LIS · Hot Clube de Portugal"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://high.org/",
+    "module": "Listen",
+    "labels": [
+      "ATL · Jazz at the High"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://houstonjazzcollective.com/",
+    "module": "Listen",
+    "labels": [
+      "IAH · Houston Jazz Collective"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://jamboreejazz.com/",
+    "module": "Listen",
+    "labels": [
+      "BCN · Jamboree"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://jazz.org/",
+    "module": "Listen",
+    "labels": [
+      "EWR · Dizzy’s Club",
+      "LGA · Dizzy’s Club"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://jazzgallery.org/",
+    "module": "Listen",
+    "labels": [
+      "EWR · The Jazz Gallery",
+      "LGA · The Jazz Gallery"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://jazzhall.com/",
+    "module": "Listen",
+    "labels": [
+      "BHM · Alabama Jazz Hall of Fame"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://jazzshowcase.com/",
+    "module": "Listen",
+    "labels": [
+      "ORD · Jazz Showcase"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://jazzstation.be/",
+    "module": "Listen",
+    "labels": [
+      "BRU · Jazz Station"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://jazzstl.org/",
+    "module": "Listen",
+    "labels": [
+      "STL · Jazz St. Louis"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://jazztx.com/",
+    "module": "Listen",
+    "labels": [
+      "SAT · Jazz, TX"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://jmih.org/",
+    "module": "Listen",
+    "labels": [
+      "EWR · Harlem and the National Jazz Museum",
+      "LGA · Harlem and the National Jazz Museum"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://mostateparks.com/park/scott-joplin-house-state-historic-site",
+    "module": "Listen",
+    "labels": [
+      "STL · Scott Joplin House"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://nocturnejazz.com/",
+    "module": "Listen",
+    "labels": [
+      "DEN · Nocturne"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://nolajazzmuseum.org/",
+    "module": "Listen",
+    "labels": [
+      "MSY · Congo Square / New Orleans Jazz Museum"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://ornithologyjazzclub.com/",
+    "module": "Listen",
+    "labels": [
+      "EWR · Ornithology Jazz Club",
+      "LGA · Ornithology Jazz Club"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://outpostspace.org/",
+    "module": "Listen",
+    "labels": [
+      "ABQ · Outpost Performance Space"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://parisjetaime.com/eng/article/jazz-hotspots-in-paris-a044",
+    "module": "Listen",
+    "labels": [
+      "CDG · 38Riv",
+      "CDG · Django Reinhardt and the Hot Club tradition"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://quasimodo.de/",
+    "module": "Listen",
+    "labels": [
+      "BER · Quasimodo"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://rochesterjazz.com/",
+    "module": "Listen",
+    "labels": [
+      "ROC · Rochester International Jazz Festival"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://santacecilia.it/",
+    "module": "Listen",
+    "labels": [
+      "FCO · Accademia Nazionale di Santa Cecilia"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://teatrocolon.org.ar/",
+    "module": "Listen",
+    "labels": [
+      "EZE · Teatro Colón"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://thecryptjazz.com/",
+    "module": "Listen",
+    "labels": [
+      "CPT · The Crypt Jazz Restaurant"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://thehatbar.de/",
+    "module": "Listen",
+    "labels": [
+      "BER · The Hat Bar"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://thejazzcafelondon.com/",
+    "module": "Listen",
+    "labels": [
+      "LHR · Jazz Cafe"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://thejazzkitchen.com/",
+    "module": "Listen",
+    "labels": [
+      "IND · Jazz Kitchen"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://thejazzlab.com.au/",
+    "module": "Listen",
+    "labels": [
+      "MEL · The Jazzlab"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://thenash.org/",
+    "module": "Listen",
+    "labels": [
+      "PHX · The Nash"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://thesugarclub.com/",
+    "module": "Listen",
+    "labels": [
+      "DUB · The Sugar Club"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://thevelvetnote.com/",
+    "module": "Listen",
+    "labels": [
+      "ATL · The Velvet Note"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://villagevanguard.com/",
+    "module": "Listen",
+    "labels": [
+      "EWR · Village Vanguard",
+      "LGA · Village Vanguard"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://westvillagejazz.org/listen",
+    "module": "Listen",
+    "labels": [
+      "DTW · Baker’s Keyboard Lounge",
+      "HND · Jazz kissa listening culture",
+      "NRT · Jazz kissa listening culture"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://worthajourney.com/jazz-clubs/",
+    "module": "Listen",
+    "labels": [
+      "BER · B-flat",
+      "BKK · Buddha & Pals",
+      "BKK · Saxophone Pub",
+      "EDI · The Jazz Bar"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.606club.co.uk/",
+    "module": "Listen",
+    "labels": [
+      "LHR · 606 Club"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.a-trane.de/",
+    "module": "Listen",
+    "labels": [
+      "BER · A-Trane"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.alexanderplatzjazz.com/",
+    "module": "Listen",
+    "labels": [
+      "FCO · Alexanderplatz Jazz Club"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.amr-geneve.ch/",
+    "module": "Listen",
+    "labels": [
+      "GVA · AMR"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.barbayeux.com/",
+    "module": "Listen",
+    "labels": [
+      "EWR · Bar Bayeux",
+      "LGA · Bar Bayeux"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.berliner-philharmoniker.de/",
+    "module": "Listen",
+    "labels": [
+      "BER · Berlin Philharmonie"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.bimhuis.nl/",
+    "module": "Listen",
+    "labels": [
+      "AMS · BIMHUIS"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.birdlandjazz.com/",
+    "module": "Listen",
+    "labels": [
+      "EWR · Birdland",
+      "LGA · Birdland"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.bluenote.co.jp/",
+    "module": "Listen",
+    "labels": [
+      "HND · Blue Note Tokyo",
+      "NRT · Blue Note Tokyo"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.bluenotejazz.com/",
+    "module": "Listen",
+    "labels": [
+      "EWR · Blue Note",
+      "LGA · Blue Note"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.bluenotejazz.com/hawaii/",
+    "module": "Listen",
+    "labels": [
+      "HNL · Blue Note Hawaii"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.bluenotemilano.com/",
+    "module": "Listen",
+    "labels": [
+      "MXP · Blue Note Milano"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.bluesalley.com/",
+    "module": "Listen",
+    "labels": [
+      "BWI · Blues Alley",
+      "DCA · Blues Alley",
+      "IAD · Blues Alley"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.bourbonstreet.com.br/",
+    "module": "Listen",
+    "labels": [
+      "GRU · Bourbon Street Music Club"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.bso.org/",
+    "module": "Listen",
+    "labels": [
+      "BOS · Symphony Hall"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.caffevivace.com/",
+    "module": "Listen",
+    "labels": [
+      "CVG · Caffè Vivace"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.caveaudelahuchette.fr/",
+    "module": "Listen",
+    "labels": [
+      "CDG · Caveau de la Huchette"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.centralavejazzfest.com/",
+    "module": "Listen",
+    "labels": [
+      "BUR · Central Avenue jazz legacy",
+      "LAX · Central Avenue jazz legacy"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.chrisjazzcafe.com/",
+    "module": "Listen",
+    "labels": [
+      "PHL · Chris’ Jazz Cafe"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.conalmapgh.com/",
+    "module": "Listen",
+    "labels": [
+      "PIT · Con Alma"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.concertgebouw.nl/",
+    "module": "Listen",
+    "labels": [
+      "AMS · Royal Concertgebouw",
+      "AMS · Concertgebouw"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.cottonclubjapan.co.jp/",
+    "module": "Listen",
+    "labels": [
+      "HND · Cotton Club",
+      "NRT · Cotton Club"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.dakotacooks.com/",
+    "module": "Listen",
+    "labels": [
+      "MSP · Dakota"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.dazzledenver.com/",
+    "module": "Listen",
+    "labels": [
+      "DEN · Dazzle"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.ducdeslombards.com/",
+    "module": "Listen",
+    "labels": [
+      "CDG · Duc des Lombards"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.dug.co.jp/",
+    "module": "Listen",
+    "labels": [
+      "HND · DUG",
+      "NRT · DUG"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.elephantroom.com/",
+    "module": "Listen",
+    "labels": [
+      "AUS · The Elephant Room"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.esm.rochester.edu/",
+    "module": "Listen",
+    "labels": [
+      "ROC · Eastman School of Music"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.eubieblake.org/",
+    "module": "Listen",
+    "labels": [
+      "BWI · Eubie Blake National Jazz Institute"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.festivalcasals.com/",
+    "module": "Listen",
+    "labels": [
+      "SJU · Pablo Casals and Puerto Rico"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.frankiesjazzclub.ca/",
+    "module": "Listen",
+    "labels": [
+      "YVR · Frankie’s Jazz Club"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.gigspace.ca/",
+    "module": "Listen",
+    "labels": [
+      "YOW · GigSpace"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.gingerrabbitjazz.com/",
+    "module": "Listen",
+    "labels": [
+      "CMH · Ginger Rabbit Jazz Lounge"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.honolulu.gov/royal-hawaiian-band/",
+    "module": "Listen",
+    "labels": [
+      "HNL · Royal Hawaiian Band"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.iamsterdam.com/en/whats-on/concerts-and-gigs/jazz-venues",
+    "module": "Listen",
+    "labels": [
+      "AMS · TenClub"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.inba.gob.mx/",
+    "module": "Listen",
+    "labels": [
+      "MEX · Palacio de Bellas Artes"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.indianahistory.org/",
+    "module": "Listen",
+    "labels": [
+      "IND · Wes Montgomery and Indiana Avenue"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.jazz-eagle.com/",
+    "module": "Listen",
+    "labels": [
+      "HND · Jazz Kissa Eagle",
+      "NRT · Jazz Kissa Eagle"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.jazz24.org/news/2026-08-13/the-worlds-best-jazz-clubs-according-to-jazz24-listeners",
+    "module": "Listen",
+    "labels": [
+      "SIN · Blu Jaz Cafe"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.jazzalley.com/",
+    "module": "Listen",
+    "labels": [
+      "SEA · Dimitriou’s Jazz Alley"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.jazzb.com.br/",
+    "module": "Listen",
+    "labels": [
+      "GRU · JazzB"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.jazzbar-vogler.com/",
+    "module": "Listen",
+    "labels": [
+      "MUC · Jazzbar Vogler"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.jazzinchicago.org/",
+    "module": "Listen",
+    "labels": [
+      "ORD · Chicago jazz and the Great Migration"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.jazzinstitut.de/",
+    "module": "Listen",
+    "labels": [
+      "BER · Jazz in divided Berlin"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.jazzkeller.com/",
+    "module": "Listen",
+    "labels": [
+      "FRA · Jazzkeller"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.jazznearyou.com/world/venues",
+    "module": "Listen",
+    "labels": [
+      "ADL · Southern Jazz Club",
+      "AKL · Auckland Jazz and Blues Club",
+      "CHC · Christchurch Jazz and Blues Festival",
+      "DFW · The Balcony Club",
+      "DUB · The International Bar",
+      "HKG · Peel Fresco",
+      "JNB · Niki’s Oasis",
+      "KIX · Mister Kelly’s",
+      "KIX · Royal Horse",
+      "LIM · Jazz Zone",
+      "MKE · The Jazz Estate",
+      "MNL · Tago Jazz Cafe",
+      "NAP · Bourbon Street Jazz Club",
+      "SCL · Club de Jazz de Santiago",
+      "SYD · Foundry616",
+      "TPE · Blue Note Taipei"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.jobim.org/",
+    "module": "Listen",
+    "labels": [
+      "GIG · Antônio Carlos Jobim and bossa nova"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.kennedy-center.org/",
+    "module": "Listen",
+    "labels": [
+      "BWI · The Kennedy Center",
+      "DCA · The Kennedy Center",
+      "IAD · The Kennedy Center"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.lagniappehouse.com/",
+    "module": "Listen",
+    "labels": [
+      "FLL · Lagniappe",
+      "MIA · Lagniappe"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.lebaisersale.com/",
+    "module": "Listen",
+    "labels": [
+      "CDG · Le Baiser Salé"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.ljathenaeum.org/",
+    "module": "Listen",
+    "labels": [
+      "SAN · Jazz at the Athenaeum"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.louisarmstronghouse.org/",
+    "module": "Listen",
+    "labels": [
+      "EWR · Louis Armstrong House Museum",
+      "LGA · Louis Armstrong House Museum"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.mapleleafbar.com/",
+    "module": "Listen",
+    "labels": [
+      "MSY · Maple Leaf Bar"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.mezzrow.com/",
+    "module": "Listen",
+    "labels": [
+      "EWR · Mezzrow",
+      "LGA · Mezzrow"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.mim.be/",
+    "module": "Listen",
+    "labels": [
+      "BRU · Musical Instruments Museum"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.montreuxjazzfestival.com/en/festival/about-montreux-jazz-festival/",
+    "module": "Listen",
+    "labels": [
+      "GVA · Montreux Jazz Festival archives"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.moods.ch/",
+    "module": "Listen",
+    "labels": [
+      "ZRH · Moods"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.motownmuseum.org/",
+    "module": "Listen",
+    "labels": [
+      "DTW · Motown Museum and Detroit jazz"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.mtl.org/en/experience/best-jazz-and-blues-clubs-montreal",
+    "module": "Listen",
+    "labels": [
+      "YUL · Cabaret Jazz L’Entracte",
+      "YUL · Oscar Peterson and Little Burgundy"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.musicinafrica.net/",
+    "module": "Listen",
+    "labels": [
+      "JNB · South African jazz"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.newmorning.com/",
+    "module": "Listen",
+    "labels": [
+      "CDG · New Morning"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.neworleans.com/things-to-do/music/jazz-clubs/",
+    "module": "Listen",
+    "labels": [
+      "MSY · The Spotted Cat"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.operadeparis.fr/",
+    "module": "Listen",
+    "labels": [
+      "CDG · Palais Garnier"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.palaumusica.cat/",
+    "module": "Listen",
+    "labels": [
+      "BCN · Palau de la Música Catalana"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.parkerjazzclub.com/",
+    "module": "Listen",
+    "labels": [
+      "AUS · Parker Jazz Club"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.pdxjazz.org/",
+    "module": "Listen",
+    "labels": [
+      "PDX · PDX Jazz"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.philajazzproject.org/",
+    "module": "Listen",
+    "labels": [
+      "PHL · John Coltrane and Philadelphia"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.pit-inn.com/",
+    "module": "Listen",
+    "labels": [
+      "HND · Shinjuku Pit Inn",
+      "NRT · Shinjuku Pit Inn"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.pizzaexpresslive.com/",
+    "module": "Listen",
+    "labels": [
+      "LHR · PizzaExpress Jazz Club"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.preservationhall.com/",
+    "module": "Listen",
+    "labels": [
+      "MSY · Preservation Hall"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.regattabarjazz.com/",
+    "module": "Listen",
+    "labels": [
+      "BOS · Regattabar"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.ronniescotts.co.uk/",
+    "module": "Listen",
+    "labels": [
+      "LHR · Ronnie Scott’s",
+      "LHR · Ronnie Scott’s and Soho"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.rudysjazzroom.com/",
+    "module": "Listen",
+    "labels": [
+      "BNA · Rudy’s Jazz Room"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.samfirstbar.com/",
+    "module": "Listen",
+    "labels": [
+      "BUR · Sam First",
+      "LAX · Sam First",
+      "ONT · Sam First",
+      "SNA · Sam First"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.savannahmusicfestival.org/",
+    "module": "Listen",
+    "labels": [
+      "SAV · Johnny Mercer"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.scatjazzlounge.com/",
+    "module": "Listen",
+    "labels": [
+      "DFW · Scat Jazz Lounge"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.scullersjazz.com/",
+    "module": "Listen",
+    "labels": [
+      "BOS · Scullers Jazz Club"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.smallslive.com/",
+    "module": "Listen",
+    "labels": [
+      "EWR · Smalls Jazz Club",
+      "LGA · Smalls Jazz Club"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.smokejazz.com/",
+    "module": "Listen",
+    "labels": [
+      "EWR · Smoke Jazz Club",
+      "LGA · Smoke Jazz Club"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.snugjazz.com/",
+    "module": "Listen",
+    "labels": [
+      "MSY · Snug Harbor"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.staatsoper.de/",
+    "module": "Listen",
+    "labels": [
+      "MUC · Richard Strauss and the Bavarian State Opera"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.sunset-sunside.com/",
+    "module": "Listen",
+    "labels": [
+      "CDG · Sunset / Sunside"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.sydneyoperahouse.com/",
+    "module": "Listen",
+    "labels": [
+      "SYD · Sydney Opera House"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.teatroallascala.org/",
+    "module": "Listen",
+    "labels": [
+      "MXP · Teatro alla Scala"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.teatromassimo.it/",
+    "module": "Listen",
+    "labels": [
+      "PMO · Teatro Massimo"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.teatroreal.es/",
+    "module": "Listen",
+    "labels": [
+      "MAD · Teatro Real"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.teatrosancarlo.it/",
+    "module": "Listen",
+    "labels": [
+      "NAP · Teatro di San Carlo"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.the1905.org/",
+    "module": "Listen",
+    "labels": [
+      "PDX · The 1905"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.thebakedpotato.com/",
+    "module": "Listen",
+    "labels": [
+      "BUR · The Baked Potato",
+      "LAX · The Baked Potato",
+      "ONT · The Baked Potato",
+      "SNA · The Baked Potato"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.thelonious.com.ar/",
+    "module": "Listen",
+    "labels": [
+      "EZE · Thelonious Club"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.themusicsettlement.org/bop-stop",
+    "module": "Listen",
+    "labels": [
+      "CLE · Bop Stop"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.themusicvillage.com/",
+    "module": "Listen",
+    "labels": [
+      "BRU · The Music Village"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.therex.ca/",
+    "module": "Listen",
+    "labels": [
+      "YYZ · The Rex"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.tonhalle-orchester.ch/",
+    "module": "Listen",
+    "labels": [
+      "ZRH · Tonhalle"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.upstairsjazz.com/",
+    "module": "Listen",
+    "labels": [
+      "YUL · Upstairs Jazz Bar & Grill"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.veneziaunica.it/",
+    "module": "Listen",
+    "labels": [
+      "VCE · Vivaldi and the Ospedale della Pietà"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.vortexjazz.co.uk/",
+    "module": "Listen",
+    "labels": [
+      "LHR · Vortex Jazz Club"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.zigzag-jazzclub.berlin/",
+    "module": "Listen",
+    "labels": [
+      "BER · Zig Zag Jazz Club"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://yardbirdsuite.com/",
+    "module": "Listen",
+    "labels": [
+      "YEG · Yardbird Suite"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://amsterdam.gaycities.com/",
+    "module": "Play",
+    "labels": [
+      "AMS · Reguliersdwarsstraat"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://amsterdam.gaycities.com/heritage/308659-homomonument",
+    "module": "Play",
+    "labels": [
+      "AMS · Homomonument"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://capetown.gaycities.com/bars?type=dancing",
+    "module": "Play",
+    "labels": [
+      "CPT · De Waterkant nightlife"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://chicago.gaycities.com/bathhouses/190048-steamworks-baths-chicago",
+    "module": "Play",
+    "labels": [
+      "ORD · Steamworks Baths Chicago"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://fortlauderdale.gaycities.com/bars",
+    "module": "Play",
+    "labels": [
+      "FLL · DrYnk",
+      "FLL · Hunters Fort Lauderdale",
+      "FLL · Georgie’s Alibi Monkey Bar"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://fortlauderdale.gaycities.com/bars/309115-eagle-wilton-manors",
+    "module": "Play",
+    "labels": [
+      "FLL · Eagle Wilton Manors"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://fortlauderdale.gaycities.com/bars?type=dancing",
+    "module": "Play",
+    "labels": [
+      "FLL · Wilton Drive nightlife"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://fortlauderdale.gaycities.com/bathhouses/190021-club-fort-lauderdale",
+    "module": "Play",
+    "labels": [
+      "FLL · Club Fort Lauderdale"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://fortlauderdale.gaycities.com/bathhouses/190040-slammer",
+    "module": "Play",
+    "labels": [
+      "FLL · 321 Slammer"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://fortlauderdale.gaycities.com/neighborhoods/wilton-manors",
+    "module": "Play",
+    "labels": [
+      "FLL · Wilton Manors"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://gaycation.eu/city-guides",
+    "module": "Play",
+    "labels": [
+      "FCO · Gay Street"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://houston.gaycities.com/bars?type=dancing",
+    "module": "Play",
+    "labels": [
+      "IAH · Papi’s"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://houston.gaycities.com/bathhouses/190103-club-houston",
+    "module": "Play",
+    "labels": [
+      "IAH · Club Houston"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://houston.gaycities.com/neighborhoods/montrose",
+    "module": "Play",
+    "labels": [
+      "IAH · Montrose",
+      "IAH · Barnaby’s Café",
+      "IAH · George",
+      "IAH · Ripcord"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://london.gaycities.com/",
+    "module": "Play",
+    "labels": [
+      "LHR · Old Compton Street"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://london.gaycities.com/bars/1715-village",
+    "module": "Play",
+    "labels": [
+      "LHR · Village"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://losangeles.gaycities.com/bars?neighborhood=west-hollywood",
+    "module": "Play",
+    "labels": [
+      "LAX · The Abbey",
+      "BUR · The Abbey"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://losangeles.gaycities.com/neighborhoods/west-hollywood",
+    "module": "Play",
+    "labels": [
+      "LAX · Micky’s WeHo",
+      "LAX · Revolver Video Bar",
+      "LAX · Mother Lode",
+      "LAX · Beaches Tropicana",
+      "LAX · Santa Monica Boulevard",
+      "BUR · Micky’s WeHo",
+      "BUR · Revolver Video Bar",
+      "BUR · Mother Lode",
+      "BUR · Beaches Tropicana",
+      "BUR · Santa Monica Boulevard"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://montreal.gaycities.com/",
+    "module": "Play",
+    "labels": [
+      "YUL · Village nightlife"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://montreal.gaycities.com/neighborhoods/the-villagele-village",
+    "module": "Play",
+    "labels": [
+      "YUL · Le Village"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://neworleans.gaycities.com/bars/",
+    "module": "Play",
+    "labels": [
+      "MSY · Cafe Lafitte in Exile"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://newyork.gaycities.com/bathhouses/190019-east-side-club",
+    "module": "Play",
+    "labels": [
+      "EWR · East Side Club",
+      "LGA · East Side Club"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://palmsprings.gaycities.com/bars?neighborhood=arenas-road-area",
+    "module": "Play",
+    "labels": [
+      "PSP · Arenas Road nightlife",
+      "PSP · Hunters Palm Springs",
+      "PSP · QUADZ",
+      "PSP · Chill Bar",
+      "PSP · Street Bar",
+      "PSP · Blackbook"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://paris.gaycities.com/bars/1668-le-raidd-paris",
+    "module": "Play",
+    "labels": [
+      "CDG · Le Raidd"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://paris.gaycities.com/bars/303898-krash-bar",
+    "module": "Play",
+    "labels": [
+      "CDG · Krash Bar"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://paris.gaycities.com/neighborhoods/le-marais",
+    "module": "Play",
+    "labels": [
+      "CDG · Le Marais nightlife"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://parisdiversity.com/en/explorer",
+    "module": "Play",
+    "labels": [
+      "CDG · Le Tango",
+      "CDG · La Station - Gare des Mines",
+      "CDG · Freedj",
+      "CDG · Banana Café",
+      "CDG · La Mutinerie"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://parisdiversity.com/explorer",
+    "module": "Play",
+    "labels": [
+      "CDG · Les Mots à la Bouche",
+      "CDG · Violette and Co",
+      "CDG · Centre LGBTQI+ Paris"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://queerbritain.org.uk/visit",
+    "module": "Play",
+    "labels": [
+      "LHR · Queer Britain"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://sanfrancisco.gaycities.com/bars/309054-cat-club",
+    "module": "Play",
+    "labels": [
+      "SFO · Cat Club"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://sanfrancisco.gaycities.com/bars?neighborhood=the-castro",
+    "module": "Play",
+    "labels": [
+      "SFO · Beaux"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://sanfrancisco.gaycities.com/bathhouses/309360-transform",
+    "module": "Play",
+    "labels": [
+      "SFO · Transform1060"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://sanfrancisco.gaycities.com/neighborhoods/the-castro",
+    "module": "Play",
+    "labels": [
+      "SFO · Castro District"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://seattle.gaycities.com/bars",
+    "module": "Play",
+    "labels": [
+      "SEA · The Cuff Complex",
+      "SEA · Neighbours Nightclub",
+      "SEA · Seattle Eagle"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://seattle.gaycities.com/bars?neighborhood=capitol-hill",
+    "module": "Play",
+    "labels": [
+      "SEA · Capitol Hill nightlife"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://spartacus.gayguide.travel/goingout/berlin",
+    "module": "Play",
+    "labels": [
+      "BER · HustlaBall"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://stg.travelgay.com/gay-map-of-berlin",
+    "module": "Play",
+    "labels": [
+      "BER · Tom’s Bar",
+      "BER · New Action",
+      "BER · Mutschmann’s",
+      "BER · Scheune",
+      "BER · Club Culture Houze",
+      "BER · Ficken 3000"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://stgp.travelgay.com/gay-miami-map",
+    "module": "Play",
+    "labels": [
+      "MIA · Gaythering Sauna",
+      "MIA · Club Aqua"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://stgp.travelgay.com/toronto-gay-map",
+    "module": "Play",
+    "labels": [
+      "YYZ · Steamworks Toronto",
+      "YYZ · Splash Steam and Sauna",
+      "YYZ · Buddies in Bad Times Theatre",
+      "YYZ · Hanlan’s Point"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://sydney.gaycities.com/",
+    "module": "Play",
+    "labels": [
+      "SYD · Oxford Street"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://sydney.gaycities.com/bars/309177-universal-sydney",
+    "module": "Play",
+    "labels": [
+      "SYD · Universal Sydney"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://sydney.gaycities.com/bathhouses/312608-aarows-gay-sauna-spa-parramatta",
+    "module": "Play",
+    "labels": [
+      "SYD · Aarows"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://thegays.app/city/san-francisco",
+    "module": "Play",
+    "labels": [
+      "SFO · Lookout",
+      "SFO · Badlands",
+      "SFO · Midnight Sun",
+      "SFO · The Stud",
+      "SFO · Twin Peaks Tavern"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://vallarta.gaycities.com/bars",
+    "module": "Play",
+    "labels": [
+      "PVR · CC Slaughters"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://vallarta.gaycities.com/bathhouses/304472-spartacus-spa-sauna",
+    "module": "Play",
+    "labels": [
+      "PVR · Spartacus Spa/Sauna"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://vallarta.gaycities.com/neighborhoods/zona-romantica",
+    "module": "Play",
+    "labels": [
+      "PVR · Zona Romántica"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://vancouver.gaycities.com/bars?neighborhood=davie-village",
+    "module": "Play",
+    "labels": [
+      "YVR · Davie Village nightlife"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://vancouver.gaycities.com/bathhouses/190099-f-steam-vancouver",
+    "module": "Play",
+    "labels": [
+      "YVR · F212 Steam Vancouver"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://vancouver.gaycities.com/neighborhoods/davie-village",
+    "module": "Play",
+    "labels": [
+      "YVR · Davie Village"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://whereis.gay/cities/sydney",
+    "module": "Play",
+    "labels": [
+      "SYD · Palms on Oxford",
+      "SYD · The Newtown Hotel",
+      "SYD · Stonewall Newtown",
+      "SYD · Sydney Sauna",
+      "SYD · Trough X Sydney"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.choosechicago.com/neighborhoods/boystown/",
+    "module": "Play",
+    "labels": [
+      "ORD · Northalsted"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.gaycities.com/articles/101149/new-yorks-legendary-90s-gay-bar-g-lounge-is-making-a-comeback/",
+    "module": "Play",
+    "labels": [
+      "EWR · g Lounge",
+      "LGA · g Lounge"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.gaycities.com/articles/107548/west-hollywood-just-made-it-easier-to-find-your-way-around-its-rainbow-district/",
+    "module": "Play",
+    "labels": [
+      "LAX · West Hollywood Rainbow District",
+      "BUR · West Hollywood Rainbow District"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.gaycities.com/articles/69787/gay-taipei-where-to-soak-up-the-sun-and-dance-until-dawn/",
+    "module": "Play",
+    "labels": [
+      "TPE · Pawnshop"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.gaycities.com/articles/74910/",
+    "module": "Play",
+    "labels": [
+      "SFO · Leather & LGBTQ Cultural District"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.gaycities.com/articles/81849/best-gay-bars-new-york-city/",
+    "module": "Play",
+    "labels": [
+      "EWR · Industry Bar",
+      "LGA · Industry Bar"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.gaycities.com/articles/81881/best-gay-bars-chicago/",
+    "module": "Play",
+    "labels": [
+      "ORD · Hydrate",
+      "ORD · Charlie’s"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.gaycities.com/articles/91842/the-gay-insiders-guide-on-where-to-party-stay-shop-and-eat-in-west-hollywood/",
+    "module": "Play",
+    "labels": [
+      "LAX · Precinct",
+      "BUR · Precinct"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.glbthistory.org/museum-about-visitor-info",
+    "module": "Play",
+    "labels": [
+      "SFO · GLBT Historical Society Museum"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.midsumma.org.au/hubs",
+    "module": "Play",
+    "labels": [
+      "MEL · Victorian Pride Centre",
+      "MEL · Northcote Town Hall Arts Centre"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.nps.gov/places/christopher-park.htm",
+    "module": "Play",
+    "labels": [
+      "EWR · Christopher Park",
+      "LGA · Christopher Park"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.nps.gov/ston/",
+    "module": "Play",
+    "labels": [
+      "EWR · Stonewall National Monument",
+      "LGA · Stonewall National Monument"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.travelgay.com/GAY-NEW-YORK-CITY-MAP",
+    "module": "Play",
+    "labels": [
+      "EWR · 3 Dollar Bill",
+      "EWR · Metropolitan",
+      "EWR · HUSH HK",
+      "EWR · The Ritz Bar and Lounge",
+      "EWR · Playhouse",
+      "EWR · Club Cumming",
+      "EWR · The Rosemont",
+      "EWR · Julius’",
+      "EWR · Marie’s Crisis",
+      "EWR · New York LGBTQ+ Center",
+      "EWR · New York City AIDS Memorial",
+      "EWR · Bureau of General Services – Queer Division",
+      "LGA · 3 Dollar Bill",
+      "LGA · Metropolitan",
+      "LGA · HUSH HK",
+      "LGA · The Ritz Bar and Lounge",
+      "LGA · Playhouse",
+      "LGA · Club Cumming",
+      "LGA · The Rosemont",
+      "LGA · Julius’",
+      "LGA · Marie’s Crisis",
+      "LGA · New York LGBTQ+ Center",
+      "LGA · New York City AIDS Memorial",
+      "LGA · Bureau of General Services – Queer Division"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.travelgay.com/London-gay-saunas",
+    "module": "Play",
+    "labels": [
+      "LHR · Pleasuredrome"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.travelgay.com/bangkok-gay-dance-clubs",
+    "module": "Play",
+    "labels": [
+      "BKK · Bipolar Club Silom",
+      "BKK · DJ Station",
+      "BKK · G Bangkok",
+      "BKK · Fake Club",
+      "BKK · BACKDOOR.BKK"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.travelgay.com/bangkok-gay-saunas",
+    "module": "Play",
+    "labels": [
+      "BKK · Krubb Bangkok"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.travelgay.com/buenos-aires-gay-map",
+    "module": "Play",
+    "labels": [
+      "EZE · Contramano",
+      "EZE · Flux Bar",
+      "EZE · Madison Club de Hombres",
+      "EZE · Homosapiens",
+      "EZE · Pride Café"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.travelgay.com/destination/gay-germany/gay-Berlin",
+    "module": "Play",
+    "labels": [
+      "BER · Der Boiler"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.travelgay.com/destination/gay-spain/gay-barcelona",
+    "module": "Play",
+    "labels": [
+      "BCN · The Basement Club",
+      "BCN · Sauna Casanova"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.travelgay.com/destination/gay-spain/gay-madrid",
+    "module": "Play",
+    "labels": [
+      "MAD · Chueca"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.travelgay.com/editorial/gay-cruising-spots-rome",
+    "module": "Play",
+    "labels": [
+      "FCO · Censured Club"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.travelgay.com/essential-guide-to-barcelona",
+    "module": "Play",
+    "labels": [
+      "BCN · Arena Madre",
+      "BCN · Pervert Club",
+      "BCN · Gaixample"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.travelgay.com/fort-lauderdale-gay-map",
+    "module": "Play",
+    "labels": [
+      "FLL · Sebastian Street Beach"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.travelgay.com/gay-map-of-amsterdam",
+    "module": "Play",
+    "labels": [
+      "AMS · Club NYX",
+      "AMS · TRUT",
+      "AMS · Sauna Nieuwezijds",
+      "AMS · BLUE at Club Church",
+      "AMS · BEAR-Necessity",
+      "AMS · RAPIDO",
+      "AMS · FunHouse",
+      "AMS · BACKDOOR Amsterdam",
+      "AMS · Danserette",
+      "AMS · Café ’t Mandje",
+      "AMS · Café Saarein",
+      "AMS · The Queen’s Head",
+      "AMS · PRIK"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.travelgay.com/gay-map-of-barcelona",
+    "module": "Play",
+    "labels": [
+      "BCN · BELIEVE Club",
+      "BCN · Candy Darling",
+      "BCN · Dmen’s Gay Bar",
+      "BCN · El Cangrejo",
+      "BCN · Moeem Barcelona"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.travelgay.com/gay-map-of-berlin",
+    "module": "Play",
+    "labels": [
+      "BER · Gayhane at SO36",
+      "BER · KitKatClub",
+      "BER · Herrensauna",
+      "BER · B:EAST Party",
+      "BER · Connection Club",
+      "BER · Cafe Fatal at SO36",
+      "BER · Revolver Party"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.travelgay.com/gay-map-of-london",
+    "module": "Play",
+    "labels": [
+      "LHR · Vault 139",
+      "LHR · Horse Meat Disco",
+      "LHR · BEEFMINCE",
+      "LHR · Queer House Party",
+      "LHR · FOLD",
+      "LHR · ROAST",
+      "LHR · Bootylicious",
+      "LHR · Royal Vauxhall Tavern",
+      "LHR · Dalston Superstore",
+      "LHR · The Two Brewers",
+      "LHR · Sailors Sauna",
+      "LHR · The Locker Room",
+      "LHR · E15 Club",
+      "LHR · Covent Garden Health Spa",
+      "LHR · The Underground Club",
+      "LHR · MA1: The Bunker",
+      "LHR · Torture Garden",
+      "LHR · HUNTER London",
+      "LHR · The Common Press",
+      "LHR · Admiral Duncan",
+      "LHR · Retro Bar"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.travelgay.com/gay-map-of-madrid",
+    "module": "Play",
+    "labels": [
+      "MAD · The Ring Private",
+      "MAD · Sauna Paraiso",
+      "MAD · Sauna Octopus",
+      "MAD · Sauna Puerta de Toledo",
+      "MAD · Sauna Center",
+      "MAD · Sauna Gran Via"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.travelgay.com/gay-map-of-paris",
+    "module": "Play",
+    "labels": [
+      "CDG · IDM Sauna",
+      "CDG · Sun City",
+      "CDG · Les Bains d’Odessa",
+      "CDG · Key West Sauna",
+      "CDG · Atlantide Sauna",
+      "CDG · Euro Men’s Club",
+      "CDG · Les Bains Thai",
+      "CDG · Amphibi"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.travelgay.com/gay-miami-map",
+    "module": "Play",
+    "labels": [
+      "MIA · Palace"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.travelgay.com/houston-gay-map",
+    "module": "Play",
+    "labels": [
+      "IAH · South Beach Houston"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.travelgay.com/madrid-gay-bars",
+    "module": "Play",
+    "labels": [
+      "MAD · Studio 54 Madrid",
+      "MAD · DLRO Live",
+      "MAD · Club 33",
+      "MAD · Barbanarama"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.travelgay.com/madrid-gay-dance-clubs-parties",
+    "module": "Play",
+    "labels": [
+      "MAD · Bearbie"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.travelgay.com/madrid-gay-saunas",
+    "module": "Play",
+    "labels": [
+      "MAD · Sauna Lavapiés"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.travelgay.com/montreal-gay-map",
+    "module": "Play",
+    "labels": [
+      "YUL · Club Unity",
+      "YUL · Club Date",
+      "YUL · Bar Renard"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.travelgay.com/puerto-vallarta-gay-map",
+    "module": "Play",
+    "labels": [
+      "PVR · Mantamar Beach Club",
+      "PVR · Kooky Karaoke",
+      "PVR · Flamingo",
+      "PVR · One Six One PV",
+      "PVR · Act2PV",
+      "PVR · Cuates & Cuetes"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.travelgay.com/rome-gay-clubs",
+    "module": "Play",
+    "labels": [
+      "FCO · Rome gay dance nights"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.travelgay.com/rome-gay-saunas",
+    "module": "Play",
+    "labels": [
+      "FCO · Apollion Sauna",
+      "FCO · Adam Sauna Roma"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.travelgay.com/sydney-gay-bars",
+    "module": "Play",
+    "labels": [
+      "SYD · Stonewall Hotel"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.travelgay.com/toronto-gay-map",
+    "module": "Play",
+    "labels": [
+      "YYZ · Crews and Tangos",
+      "YYZ · El Convento Rico",
+      "YYZ · Woody’s",
+      "YYZ · The Drink",
+      "YYZ · Pegasus"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.travelgay.com/venue/club-church",
+    "module": "Play",
+    "labels": [
+      "AMS · Club Church"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.travelgay.com/venue/sweatbox-gym-sauna",
+    "module": "Play",
+    "labels": [
+      "LHR · Sweatbox"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.visitberlin.de/en/gay-berlin-lgbtq-guide-berlin",
+    "module": "Play",
+    "labels": [
+      "BER · Schwules Museum",
+      "BER · Nollendorfplatz and Motzstraße"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://abc.nl/",
+    "module": "Read",
+    "labels": [
+      "AMS · American Book Center"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://abqlibrary.org/",
+    "module": "Read",
+    "labels": [
+      "SAF · Albuquerque Main Library",
+      "ABQ · Albuquerque Main Library"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://bibliotecanazionalemarciana.cultura.gov.it/",
+    "module": "Read",
+    "labels": [
+      "VCE · Biblioteca Nazionale Marciana"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://birchbarkbooks.com/",
+    "module": "Read",
+    "labels": [
+      "MSP · Birchbark Books"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://bluebicyclebooks.com/",
+    "module": "Read",
+    "labels": [
+      "CHS · Blue Bicycle Books"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://booklounge.co.za/",
+    "module": "Read",
+    "labels": [
+      "CPT · The Book Lounge"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://booksandbookskw.com/",
+    "module": "Read",
+    "labels": [
+      "EYW · Books & Books at the Studios"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://booksupstairs.ie/",
+    "module": "Read",
+    "labels": [
+      "DUB · Books Upstairs"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://borgarbokasafn.is/",
+    "module": "Read",
+    "labels": [
+      "KEF · Reykjavík City Library"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://bostonathenaeum.org/",
+    "module": "Read",
+    "labels": [
+      "BOS · Boston Athenæum"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://bronxhistoricalsociety.org/",
+    "module": "Read",
+    "labels": [
+      "EWR · Edgar Allan Poe Cottage",
+      "LGA · Edgar Allan Poe Cottage"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://carlogoldoni.visitmuve.it/",
+    "module": "Read",
+    "labels": [
+      "VCE · Casa di Carlo Goldoni"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://casamuseolopedevega.org/",
+    "module": "Read",
+    "labels": [
+      "MAD · Casa Museo Lope de Vega"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://charlestonlibrarysociety.org/",
+    "module": "Read",
+    "labels": [
+      "CHS · Charleston Library Society"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://citylights.com/",
+    "module": "Read",
+    "labels": [
+      "SFO · City Lights",
+      "SJC · City Lights"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://dashophnl.com/",
+    "module": "Read",
+    "labels": [
+      "HNL · Da Shop"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://dauntbooks.co.uk/",
+    "module": "Read",
+    "labels": [
+      "LHR · Daunt Books Marylebone"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://deutsches-romantik-museum.de/",
+    "module": "Read",
+    "labels": [
+      "FRA · Goethe-Haus and German Romanticism Museum"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://dickensmuseum.com/",
+    "module": "Read",
+    "labels": [
+      "LHR · Charles Dickens Museum"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://embassyofthefreemind.com/",
+    "module": "Read",
+    "labels": [
+      "AMS · Embassy of the Free Mind"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://eternacadencia.com.ar/",
+    "module": "Read",
+    "labels": [
+      "EZE · Eterna Cadencia"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://faulknerhousebooks.com/",
+    "module": "Read",
+    "labels": [
+      "MSY · Faulkner House Books"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://festivalofauthors.ca/",
+    "module": "Read",
+    "labels": [
+      "YYZ · Toronto International Festival of Authors"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://fundacionneruda.org/",
+    "module": "Read",
+    "labels": [
+      "SCL · La Chascona"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://geminiink.org/",
+    "module": "Read",
+    "labels": [
+      "SAT · Gemini Ink literary arts center"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://gljufrasteinn.is/",
+    "module": "Read",
+    "labels": [
+      "KEF · Gljúfrasteinn"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://houstonlibrary.org/",
+    "module": "Read",
+    "labels": [
+      "IAH · Houston Central Library"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://huntington.org/",
+    "module": "Read",
+    "labels": [
+      "LAX · Huntington Library (San Marino)",
+      "LAX · Octavia E. Butler papers at the Huntington",
+      "BUR · Huntington Library (San Marino)",
+      "BUR · Octavia E. Butler papers at the Huntington",
+      "ONT · Huntington Library (San Marino)",
+      "ONT · Octavia E. Butler papers at the Huntington",
+      "SNA · Huntington Library (San Marino)",
+      "SNA · Octavia E. Butler papers at the Huntington"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://inprinthouston.org/",
+    "module": "Read",
+    "labels": [
+      "IAH · Inprint"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://jacklondonpark.com/",
+    "module": "Read",
+    "labels": [
+      "SFO · Jack London State Historic Park (Glen Ellen)",
+      "SJC · Jack London State Historic Park (Glen Ellen)"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://jamesjoyce.ie/",
+    "module": "Read",
+    "labels": [
+      "DUB · James Joyce Centre"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://ksh.roma.it/",
+    "module": "Read",
+    "labels": [
+      "FCO · Keats-Shelley House"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://kyotomm.jp/",
+    "module": "Read",
+    "labels": [
+      "KIX · Kyoto International Manga Museum"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://librairiepantoute.com/",
+    "module": "Read",
+    "labels": [
+      "YQB · Librairie Pantoute"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://library.austintexas.gov/",
+    "module": "Read",
+    "labels": [
+      "AUS · Austin Central Library"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://library.nashville.org/",
+    "module": "Read",
+    "labels": [
+      "BNA · Nashville Public Library"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://lighthousebookshop.com/",
+    "module": "Read",
+    "labels": [
+      "EDI · Lighthouse Books"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://liveoakpl.org/",
+    "module": "Read",
+    "labels": [
+      "SAV · Live Oak Public Libraries"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://louisamayalcott.org/",
+    "module": "Read",
+    "labels": [
+      "BOS · Orchard House"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://m-r-l.ch/",
+    "module": "Read",
+    "labels": [
+      "GVA · Maison de Rousseau et de la Littérature"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://marktwainmuseum.org/",
+    "module": "Read",
+    "labels": [
+      "STL · Mark Twain Boyhood Home and Museum (Hannibal, regional trip)"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://marshlibrary.ie/",
+    "module": "Read",
+    "labels": [
+      "DUB · Marsh's Library"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://mdpls.org/",
+    "module": "Read",
+    "labels": [
+      "MIA · Miami-Dade Main Library",
+      "FLL · Miami-Dade Main Library"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://missionhouses.org/",
+    "module": "Read",
+    "labels": [
+      "HNL · Hawaiian Mission Houses"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://moli.ie/",
+    "module": "Read",
+    "labels": [
+      "DUB · Museum of Literature Ireland"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://mtl.drawnandquarterly.com/",
+    "module": "Read",
+    "labels": [
+      "YUL · Librairie Drawn & Quarterly"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://multcolib.org/",
+    "module": "Read",
+    "labels": [
+      "PDX · Central Library"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://museemontrealjuif.ca/",
+    "module": "Read",
+    "labels": [
+      "YUL · Jewish Museum of Montreal"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://my.christchurchcitylibraries.com/",
+    "module": "Read",
+    "labels": [
+      "CHC · Tūranga Central Library"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://neilsonhayslibrary.org/",
+    "module": "Read",
+    "labels": [
+      "BKK · Neilson Hays Library"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://nmhistorymuseum.org/",
+    "module": "Read",
+    "labels": [
+      "SAF · New Mexico History Museum literary collections",
+      "ABQ · New Mexico History Museum literary collections"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://nolalibrary.org/",
+    "module": "Read",
+    "labels": [
+      "MSY · New Orleans Public Library"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://pendulo.com/",
+    "module": "Read",
+    "labels": [
+      "MEX · Cafebrería El Péndulo"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://rosenbach.org/",
+    "module": "Read",
+    "labels": [
+      "PHL · Rosenbach"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://santafelibrary.org/",
+    "module": "Read",
+    "labels": [
+      "SAF · Santa Fe Public Library",
+      "ABQ · Santa Fe Public Library"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://scorpiobooks.co.nz/",
+    "module": "Read",
+    "labels": [
+      "CHC · Scorpio Books"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://sfpl.org/",
+    "module": "Read",
+    "labels": [
+      "SFO · San Francisco Main Library",
+      "SJC · San Francisco Main Library"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://staatsbibliothek-berlin.de/",
+    "module": "Read",
+    "labels": [
+      "BER · Staatsbibliothek zu Berlin"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://steinbeck.org/",
+    "module": "Read",
+    "labels": [
+      "MRY · National Steinbeck Center Salinas"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://tennesseewilliams.net/",
+    "module": "Read",
+    "labels": [
+      "MSY · Tennessee Williams literary festival"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://thealasdairgrayarchive.org/",
+    "module": "Read",
+    "labels": [
+      "GLA · Alasdair Gray Archive"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://typebooks.ca/",
+    "module": "Read",
+    "labels": [
+      "YYZ · Type Books"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://unitybooks.nz/",
+    "module": "Read",
+    "labels": [
+      "AKL · Unity Books Auckland"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://writersworkshop.uiowa.edu/",
+    "module": "Read",
+    "labels": [
+      "CID · Iowa Writers' Workshop"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.academia.org.br/",
+    "module": "Read",
+    "labels": [
+      "GIG · Academia Brasileira de Letras"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.adk.de/",
+    "module": "Read",
+    "labels": [
+      "BER · Brecht-Weigel Museum"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.altair.es/",
+    "module": "Read",
+    "labels": [
+      "BCN · Altaïr"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.ambrosiana.it/",
+    "module": "Read",
+    "labels": [
+      "MXP · Biblioteca Ambrosiana"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.annefrank.org/",
+    "module": "Read",
+    "labels": [
+      "AMS · Anne Frank House"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.athenaeum.nl/",
+    "module": "Read",
+    "labels": [
+      "AMS · Athenaeum Boekhandel"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.aucklandlibraries.govt.nz/",
+    "module": "Read",
+    "labels": [
+      "AKL · Auckland Central City Library"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.banq.qc.ca/",
+    "module": "Read",
+    "labels": [
+      "YUL · Grande Bibliothèque"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.banrepcultural.org/",
+    "module": "Read",
+    "labels": [
+      "BOG · Biblioteca Luis Ángel Arango"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.benaki.org/",
+    "module": "Read",
+    "labels": [
+      "ATH · Benaki Museum Ghika Gallery"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.bertrand.pt/",
+    "module": "Read",
+    "labels": [
+      "LIS · Livraria Bertrand Chiado"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.bge-geneve.ch/",
+    "module": "Read",
+    "labels": [
+      "GVA · Bibliothèque de Genève"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.bibliotecanacional.gob.cl/",
+    "module": "Read",
+    "labels": [
+      "SCL · Biblioteca Nacional de Chile"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.bkwrks.com/",
+    "module": "Read",
+    "labels": [
+      "SAF · Bookworks (Albuquerque)",
+      "ABQ · Bookworks (Albuquerque)"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.bl.uk/",
+    "module": "Read",
+    "labels": [
+      "LHR · British Library"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.bn.gob.ar/",
+    "module": "Read",
+    "labels": [
+      "EZE · Biblioteca Nacional Mariano Moreno"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.bnc.cat/",
+    "module": "Read",
+    "labels": [
+      "BCN · Biblioteca de Catalunya"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.bne.es/",
+    "module": "Read",
+    "labels": [
+      "MAD · Biblioteca Nacional de España"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.bnf.fr/",
+    "module": "Read",
+    "labels": [
+      "CDG · Bibliothèque nationale de France Richelieu"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.bnp.gob.pe/",
+    "module": "Read",
+    "labels": [
+      "LIM · Biblioteca Nacional del Perú"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.bnportugal.gov.pt/",
+    "module": "Read",
+    "labels": [
+      "LIS · Biblioteca Nacional de Portugal"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.bookpeople.com/",
+    "module": "Read",
+    "labels": [
+      "AUS · BookPeople"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.booksandbooks.com/",
+    "module": "Read",
+    "labels": [
+      "MIA · Books & Books Coral Gables",
+      "FLL · Books & Books Coral Gables"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.bpl.org/",
+    "module": "Read",
+    "labels": [
+      "BOS · Boston Public Library"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.brattlebookshop.com/",
+    "module": "Read",
+    "labels": [
+      "BOS · Brattle Book Shop"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.brazosbookstore.com/",
+    "module": "Read",
+    "labels": [
+      "IAH · Brazos Bookstore"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.brooklinebooksmith.com/",
+    "module": "Read",
+    "labels": [
+      "BOS · Brookline Booksmith"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.bsb-muenchen.de/",
+    "module": "Read",
+    "labels": [
+      "MUC · Bavarian State Library"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.casadelaliteratura.gob.pe/",
+    "module": "Read",
+    "labels": [
+      "LIM · Casa de la Literatura Peruana"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.casadelmanzoni.it/",
+    "module": "Read",
+    "labels": [
+      "MXP · Casa Manzoni"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.casadigoethe.it/",
+    "module": "Read",
+    "labels": [
+      "FCO · Casa di Goethe"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.casafernandopessoa.pt/",
+    "module": "Read",
+    "labels": [
+      "LIS · Casa Fernando Pessoa"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.categoryisbooks.com/",
+    "module": "Read",
+    "labels": [
+      "GLA · Category Is Books"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.chipublib.org/",
+    "module": "Read",
+    "labels": [
+      "ORD · Harold Washington Library Center"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.civilrightsmuseum.org/",
+    "module": "Read",
+    "labels": [
+      "MEM · National Civil Rights Museum"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.collectedworksbookstore.com/",
+    "module": "Read",
+    "labels": [
+      "SAF · Collected Works Bookstore (Santa Fe)",
+      "ABQ · Collected Works Bookstore (Santa Fe)"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.comicscenter.net/",
+    "module": "Read",
+    "labels": [
+      "BRU · Belgian Comic Strip Center"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.constitutionhill.org.za/",
+    "module": "Read",
+    "labels": [
+      "JNB · Literary heritage at Constitution Hill"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.dasabookcafe.com/",
+    "module": "Read",
+    "labels": [
+      "BKK · Dasa Book Cafe"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.dclibrary.org/",
+    "module": "Read",
+    "labels": [
+      "IAD · Martin Luther King Jr. Memorial Library",
+      "DCA · Martin Luther King Jr. Memorial Library"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.denverlibrary.org/",
+    "module": "Read",
+    "labels": [
+      "DEN · Denver Central Library"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.districtsix.co.za/",
+    "module": "Read",
+    "labels": [
+      "CPT · District Six Museum"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.dnb.de/",
+    "module": "Read",
+    "labels": [
+      "FRA · Deutsche Nationalbibliothek Frankfurt"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.elliottbaybook.com/",
+    "module": "Read",
+    "labels": [
+      "SEA · Elliott Bay Book Company"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.eshaverbooks.com/",
+    "module": "Read",
+    "labels": [
+      "SAV · E. Shaver Bookseller"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.fabulosabooks.com/",
+    "module": "Read",
+    "labels": [
+      "SFO · Fabulosa Books",
+      "SJC · Fabulosa Books"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.festival.org.hk/",
+    "module": "Read",
+    "labels": [
+      "HKG · Hong Kong Literary Festival"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.flanneryoconnorhome.org/",
+    "module": "Read",
+    "labels": [
+      "SAV · Flannery O'Connor Childhood Home"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.folger.edu/",
+    "module": "Read",
+    "labels": [
+      "IAD · Folger Shakespeare Library",
+      "DCA · Folger Shakespeare Library"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.freelibrary.org/",
+    "module": "Read",
+    "labels": [
+      "PHL · Free Library of Philadelphia"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.gardendistrictbookshop.com/",
+    "module": "Read",
+    "labels": [
+      "MSY · Garden District Book Shop"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.gaystheword.co.uk/",
+    "module": "Read",
+    "labels": [
+      "LHR · Gay's the Word"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.gladdaybookshop.com/",
+    "module": "Read",
+    "labels": [
+      "YYZ · Glad Day Bookshop"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.gleebooks.com.au/",
+    "module": "Read",
+    "labels": [
+      "SYD · Gleebooks"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.gov.br/bn/",
+    "module": "Read",
+    "labels": [
+      "GIG · Biblioteca Nacional"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.hclib.org/",
+    "module": "Read",
+    "labels": [
+      "MSP · Minneapolis Central Library"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.hemingwayhome.com/",
+    "module": "Read",
+    "labels": [
+      "EYW · Hemingway Home & Museum"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.hkpl.gov.hk/",
+    "module": "Read",
+    "labels": [
+      "HKG · Hong Kong Central Library"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.hnoc.org/",
+    "module": "Read",
+    "labels": [
+      "MSY · Historic New Orleans Collection"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.hoepli.it/",
+    "module": "Read",
+    "labels": [
+      "MXP · Libreria Hoepli"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.hrc.utexas.edu/",
+    "module": "Read",
+    "labels": [
+      "AUS · Harry Ransom Center",
+      "AUS · Harry Ransom Center literary archives"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.icpl.org/",
+    "module": "Read",
+    "labels": [
+      "CID · Iowa City Public Library"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.iolanipalace.org/",
+    "module": "Read",
+    "labels": [
+      "HNL · ʻIolani Palace"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.iowacityofliterature.org/",
+    "module": "Read",
+    "labels": [
+      "CID · Iowa City UNESCO City of Literature"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.josesaramago.org/",
+    "module": "Read",
+    "labels": [
+      "LIS · Fundação José Saramago"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.joycefoundation.ch/",
+    "module": "Read",
+    "labels": [
+      "ZRH · James Joyce Foundation"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.kbr.be/",
+    "module": "Read",
+    "labels": [
+      "BRU · KBR Royal Library"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.kerouac.com/",
+    "module": "Read",
+    "labels": [
+      "SFO · Beat Museum",
+      "SJC · Beat Museum"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.kinokuniya.co.jp/",
+    "module": "Read",
+    "labels": [
+      "HND · Books Kinokuniya Shinjuku",
+      "NRT · Books Kinokuniya Shinjuku"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.kogawahouse.com/",
+    "module": "Read",
+    "labels": [
+      "YVR · Historic Joy Kogawa House"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.kulturkaufhaus.de/",
+    "module": "Read",
+    "labels": [
+      "BER · Dussmann das KulturKaufhaus"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.lacasadellibro.org/",
+    "module": "Read",
+    "labels": [
+      "SJU · Casa del Libro"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.lacentral.com/",
+    "module": "Read",
+    "labels": [
+      "BCN · La Central"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.lapl.org/",
+    "module": "Read",
+    "labels": [
+      "LAX · Los Angeles Central Library",
+      "BUR · Los Angeles Central Library",
+      "ONT · Los Angeles Central Library",
+      "SNA · Los Angeles Central Library"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.lastbookstorela.com/",
+    "module": "Read",
+    "labels": [
+      "LAX · The Last Bookstore",
+      "BUR · The Last Bookstore",
+      "ONT · The Last Bookstore",
+      "SNA · The Last Bookstore"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.left-bank.com/",
+    "module": "Read",
+    "labels": [
+      "STL · Left Bank Books"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.librarieshawaii.org/",
+    "module": "Read",
+    "labels": [
+      "HNL · Hawaii State Library"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.library.vanderbilt.edu/",
+    "module": "Read",
+    "labels": [
+      "BNA · Vanderbilt literary archives"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.libreriadesnivel.com/",
+    "module": "Read",
+    "labels": [
+      "MAD · Librería Desnivel"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.literaturhaus-berlin.de/",
+    "module": "Read",
+    "labels": [
+      "BER · Literaturhaus Berlin"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.livrariadavila.com.br/",
+    "module": "Read",
+    "labels": [
+      "GRU · Livraria da Vila"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.livrarialello.pt/",
+    "module": "Read",
+    "labels": [
+      "OPO · Livraria Lello"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.loc.gov/",
+    "module": "Read",
+    "labels": [
+      "IAD · Library of Congress",
+      "DCA · Library of Congress"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.maisondebalzac.paris.fr/",
+    "module": "Read",
+    "labels": [
+      "CDG · Maison de Balzac"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.maisondelalitterature.qc.ca/",
+    "module": "Read",
+    "labels": [
+      "YQB · Maison de la littérature"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.maisonsvictorhugo.paris.fr/",
+    "module": "Read",
+    "labels": [
+      "CDG · Maison de Victor Hugo"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.massybooks.com/",
+    "module": "Read",
+    "labels": [
+      "YVR · Massy Books"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.mcnallyjackson.com/",
+    "module": "Read",
+    "labels": [
+      "EWR · McNally Jackson",
+      "LGA · McNally Jackson"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.memphislibrary.org/",
+    "module": "Read",
+    "labels": [
+      "MEM · Benjamin L. Hooks Central Library"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.menil.org/",
+    "module": "Read",
+    "labels": [
+      "IAH · The Menil Collection's literary programming"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.mnhs.org/",
+    "module": "Read",
+    "labels": [
+      "MSP · Minnesota Historical Society Fitzgerald sites"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.murderbooks.com/",
+    "module": "Read",
+    "labels": [
+      "IAH · Murder by the Book"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.mysapl.org/",
+    "module": "Read",
+    "labels": [
+      "SAT · San Antonio Central Library"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.ncl.edu.tw/",
+    "module": "Read",
+    "labels": [
+      "TPE · National Central Library"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.ndl.go.jp/en/",
+    "module": "Read",
+    "labels": [
+      "HND · National Diet Library",
+      "NRT · National Diet Library"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.newberry.org/",
+    "module": "Read",
+    "labels": [
+      "ORD · Newberry Library"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.nl.go.kr/",
+    "module": "Read",
+    "labels": [
+      "ICN · National Library of Korea"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.nlb.gov.sg/",
+    "module": "Read",
+    "labels": [
+      "SIN · National Library Building",
+      "SIN · National Library literary collections"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.nlg.gr/",
+    "module": "Read",
+    "labels": [
+      "ATH · National Library of Greece at SNFCC"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.nls.uk/",
+    "module": "Read",
+    "labels": [
+      "EDI · National Library of Scotland"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.nlsa.ac.za/",
+    "module": "Read",
+    "labels": [
+      "CPT · National Library of South Africa Cape Town"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.novelmemphis.com/",
+    "module": "Read",
+    "labels": [
+      "MEM · Novel Memphis"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.nps.gov/edal/",
+    "module": "Read",
+    "labels": [
+      "PHL · Edgar Allan Poe National Historic Site"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.nps.gov/frdo/",
+    "module": "Read",
+    "labels": [
+      "IAD · Frederick Douglass National Historic Site",
+      "DCA · Frederick Douglass National Historic Site"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.nutcote.org/",
+    "module": "Read",
+    "labels": [
+      "SYD · May Gibbs' Nutcote"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.nypl.org/",
+    "module": "Read",
+    "labels": [
+      "EWR · New York Public Library Schwarzman Building",
+      "LGA · New York Public Library Schwarzman Building"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.oba.nl/",
+    "module": "Read",
+    "labels": [
+      "AMS · OBA Oosterdok"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.otherland-berlin.de/",
+    "module": "Read",
+    "labels": [
+      "BER · Otherland"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.parnassusbooks.net/",
+    "module": "Read",
+    "labels": [
+      "BNA · Parnassus Books"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.passaporta.be/",
+    "module": "Read",
+    "labels": [
+      "BRU · Passa Porta Bookshop"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.poetryfoundation.org/",
+    "module": "Read",
+    "labels": [
+      "ORD · Poetry Foundation"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.politics-prose.com/",
+    "module": "Read",
+    "labels": [
+      "IAD · Politics and Prose",
+      "DCA · Politics and Prose"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.powells.com/",
+    "module": "Read",
+    "labels": [
+      "PDX · Powell's City of Books"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.prairielights.com/",
+    "module": "Read",
+    "labels": [
+      "CID · Prairie Lights"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.queerbooks.com/",
+    "module": "Read",
+    "labels": [
+      "PHL · Giovanni's Room"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.readings.com.au/",
+    "module": "Read",
+    "labels": [
+      "MEL · Readings Carlton"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.realgabinete.com.br/",
+    "module": "Read",
+    "labels": [
+      "GIG · Real Gabinete Português de Leitura"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.rijksmuseum.nl/",
+    "module": "Read",
+    "labels": [
+      "AMS · Rijksmuseum Research Library"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.seattlecityoflit.org/",
+    "module": "Read",
+    "labels": [
+      "SEA · Seattle City of Literature"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.semcoop.com/",
+    "module": "Read",
+    "labels": [
+      "ORD · Seminary Co-op"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.shakespeareandcompany.com/",
+    "module": "Read",
+    "labels": [
+      "CDG · Shakespeare and Company"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.skylightbooks.com/",
+    "module": "Read",
+    "labels": [
+      "LAX · Skylight Books",
+      "BUR · Skylight Books",
+      "ONT · Skylight Books",
+      "SNA · Skylight Books"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.sl.nsw.gov.au/",
+    "module": "Read",
+    "labels": [
+      "SYD · State Library of New South Wales"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.slpl.org/",
+    "module": "Read",
+    "labels": [
+      "STL · St. Louis Central Library"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.slv.vic.gov.au/",
+    "module": "Read",
+    "labels": [
+      "MEL · State Library Victoria"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.spl.org/",
+    "module": "Read",
+    "labels": [
+      "SEA · Seattle Central Library"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.strandbooks.com/",
+    "module": "Read",
+    "labels": [
+      "EWR · Strand",
+      "LGA · Strand"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.tatteredcover.com/",
+    "module": "Read",
+    "labels": [
+      "DEN · Tattered Cover"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.thebetsyhotel.com/",
+    "module": "Read",
+    "labels": [
+      "MIA · The Betsy literary arts programming",
+      "FLL · The Betsy literary arts programming"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.themorgan.org/",
+    "module": "Read",
+    "labels": [
+      "EWR · Morgan Library & Museum",
+      "LGA · Morgan Library & Museum"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.thetwig.com/",
+    "module": "Read",
+    "labels": [
+      "SAT · The Twig Book Shop"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.tiposinfames.com/",
+    "module": "Read",
+    "labels": [
+      "MAD · Tipos Infames"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.torhouse.org/",
+    "module": "Read",
+    "labels": [
+      "MRY · Tor House Carmel"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.torontopubliclibrary.ca/",
+    "module": "Read",
+    "labels": [
+      "YYZ · Toronto Reference Library"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.travessa.com.br/",
+    "module": "Read",
+    "labels": [
+      "GIG · Livraria da Travessa"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.visittrinity.ie/",
+    "module": "Read",
+    "labels": [
+      "DUB · Trinity College Old Library"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.vpl.ca/",
+    "module": "Read",
+    "labels": [
+      "YVR · Vancouver Central Library"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.waltwhitman.org/",
+    "module": "Read",
+    "labels": [
+      "EWR · Walt Whitman Birthplace (Long Island)",
+      "LGA · Walt Whitman Birthplace (Long Island)"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.waseda.jp/culture/wihl/",
+    "module": "Read",
+    "labels": [
+      "HND · Waseda International House of Literature",
+      "NRT · Waseda International House of Literature"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.wheelercentre.com/",
+    "module": "Read",
+    "labels": [
+      "MEL · The Wheeler Centre"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.womenandchildrenfirst.com/",
+    "module": "Read",
+    "labels": [
+      "ORD · Women & Children First"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.writersfestival.co.nz/",
+    "module": "Read",
+    "labels": [
+      "AKL · Auckland Writers Festival"
+    ],
+    "priority": 3,
+    "status": "pending"
+  },
+  {
+    "url": "https://www.zb.uzh.ch/",
+    "module": "Read",
+    "labels": [
+      "ZRH · Zentralbibliothek Zürich"
+    ],
+    "priority": 3,
+    "status": "pending"
+  }
+]

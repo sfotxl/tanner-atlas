@@ -1,0 +1,3018 @@
+[
+  {
+    "codes": [
+      "ANC"
+    ],
+    "name": "Anchorage Front Runners",
+    "website": "https://www.frontrunners.org/EN/clubs/index.php?club=Anchorage",
+    "directory": "https://www.frontrunners.org/EN/clubs/us_clubs.php",
+    "status": "IFR chapter schedule",
+    "sessions": [
+      {
+        "day": "Tuesday",
+        "time": "6:00 PM",
+        "place": "Westchester Lagoon, west parking lot near W 15th and U St, Anchorage",
+        "route": "Coastal Trail",
+        "source": "https://www.frontrunners.org/EN/clubs/index.php?club=Anchorage",
+        "routeLinks": []
+      }
+    ],
+    "note": "Confirm the latest schedule with the club before traveling.",
+    "checked": "2026-12-15",
+    "kind": "Front Runners",
+    "schedule": "https://www.frontrunners.org/EN/clubs/index.php?club=Anchorage"
+  },
+  {
+    "codes": [
+      "FLG"
+    ],
+    "name": "Flagstaff Front Runners and Front Walkers",
+    "website": "https://sites.google.com/view/flagfrontrunners/home",
+    "directory": "https://www.frontrunners.org/EN/clubs/us_clubs.php",
+    "status": "Club schedule checked",
+    "sessions": [
+      {
+        "day": "Sunday",
+        "time": "8:00 AM",
+        "place": "Usually Civano Coffee House, downtown Flagstaff; sometimes a trailhead, check weekly post",
+        "route": "",
+        "source": "https://sites.google.com/view/flagfrontrunners/home",
+        "routeLinks": []
+      }
+    ],
+    "note": "Club website publishes weekly time; exact location may rotate.",
+    "checked": "2026-12-15",
+    "kind": "Front Runners",
+    "schedule": "https://sites.google.com/view/flagfrontrunners/home"
+  },
+  {
+    "codes": [
+      "PHX"
+    ],
+    "name": "Frontrunners and Frontwalkers Phoenix",
+    "website": "https://www.phxfrontrunners.org",
+    "directory": "https://www.frontrunners.org/EN/clubs/us_clubs.php",
+    "status": "Club schedule checked",
+    "sessions": [
+      {
+        "day": "Tuesday",
+        "time": "6:00 PM winter; confirm summer time",
+        "place": "Margaret T Hance Park, 67 W Culver St, Phoenix",
+        "route": "3–6 mi",
+        "source": "https://www.phxfrontrunners.org/runs-walks",
+        "routeLinks": []
+      },
+      {
+        "day": "Thursday",
+        "time": "6:00 PM winter; confirm summer time",
+        "place": "Rotating: Tempe Beach Park (1st/3rd/5th); Indian School Park, Scottsdale (2nd/4th)",
+        "route": "3–6 mi",
+        "source": "https://www.phxfrontrunners.org/runs-walks",
+        "routeLinks": []
+      },
+      {
+        "day": "Saturday",
+        "time": "8:00 AM winter",
+        "place": "Phoenix Zoo north parking lot, 455 N Galvin Pkwy",
+        "route": "Papago Park, 3–6 mi",
+        "source": "https://www.phxfrontrunners.org/runs-walks",
+        "routeLinks": []
+      },
+      {
+        "day": "Saturday",
+        "time": "7:00 AM summer",
+        "place": "Murphy Bridle Path, central Phoenix; check exact start",
+        "route": "3–6 mi",
+        "source": "https://www.phxfrontrunners.org/runs-walks",
+        "routeLinks": []
+      }
+    ],
+    "note": "Seasonal changes; club course maps: https://www.phxfrontrunners.org/route-maps",
+    "checked": "2026-12-15",
+    "kind": "Front Runners",
+    "schedule": "https://www.phxfrontrunners.org/runs-walks"
+  },
+  {
+    "codes": [
+      "SFO"
+    ],
+    "name": "San Francisco FrontRunners",
+    "website": "https://www.sffr.org",
+    "directory": "https://www.frontrunners.org/EN/clubs/us_clubs.php",
+    "status": "Club schedule checked",
+    "sessions": [
+      {
+        "day": "Monday",
+        "time": "6:30 AM",
+        "place": "Northwest corner, Mission Dolores Park, 18th and Church, San Francisco",
+        "route": "",
+        "source": "https://sffr.org/content.aspx",
+        "routeLinks": []
+      },
+      {
+        "day": "Tuesday",
+        "time": "6:30 PM",
+        "place": "Ferry Building clock tower, San Francisco",
+        "route": "",
+        "source": "https://sffr.org/content.aspx",
+        "routeLinks": []
+      },
+      {
+        "day": "Thursday",
+        "time": "6:30 PM",
+        "place": "Market and Noe Streets, San Francisco",
+        "route": "",
+        "source": "https://sffr.org/content.aspx",
+        "routeLinks": []
+      },
+      {
+        "day": "Saturday",
+        "time": "9:00 AM",
+        "place": "Blue Heron Lake, Golden Gate Park, San Francisco",
+        "route": "",
+        "source": "https://sffr.org/content.aspx",
+        "routeLinks": []
+      }
+    ],
+    "note": "See weekly schedule for individual routes and holiday changes.",
+    "schedule": "https://sffr.org/content.aspx",
+    "checked": "2026-12-15",
+    "kind": "Front Runners"
+  },
+  {
+    "codes": [
+      "SJC"
+    ],
+    "name": "San Jose Front Runners, Walkers & Wheelers",
+    "website": "https://www.sjfrontrunners.org",
+    "directory": "https://www.frontrunners.org/EN/clubs/us_clubs.php",
+    "status": "Club schedule checked",
+    "sessions": [
+      {
+        "day": "Saturday",
+        "time": "9:00 AM",
+        "place": "Panera Bread parking lot, 503 Coleman Ave, San Jose",
+        "route": "Guadalupe River Park",
+        "source": "https://groups.io/g/sjfrww",
+        "routeLinks": []
+      }
+    ],
+    "note": "Club public group page.",
+    "checked": "2026-12-15",
+    "kind": "Front Runners",
+    "schedule": "https://groups.io/g/sjfrww"
+  },
+  {
+    "codes": [
+      "SJC",
+      "SFO"
+    ],
+    "name": "BayLands FrontRunners (Palo Alto)",
+    "website": "https://www.baylands.org",
+    "directory": "https://www.frontrunners.org/EN/clubs/us_clubs.php",
+    "status": "Partial schedule",
+    "sessions": [
+      {
+        "day": "Saturday",
+        "time": "Morning; exact time not published",
+        "place": "Rotating; consult club calendar",
+        "route": "",
+        "source": "https://www.baylands.org/",
+        "routeLinks": []
+      }
+    ],
+    "note": "Club posts a weekly Saturday run; exact time and meeting point not established.",
+    "checked": "2026-12-15",
+    "kind": "Front Runners",
+    "schedule": "https://www.baylands.org/"
+  },
+  {
+    "codes": [
+      "SFO"
+    ],
+    "name": "East Bay Front Runners and Walkers",
+    "website": "https://runsignup.com/MemberOrg/EastBayFrontrunnersandWalkers/Page/About",
+    "directory": "https://www.frontrunners.org/EN/clubs/us_clubs.php",
+    "status": "Club schedule checked",
+    "sessions": [
+      {
+        "day": "Saturday",
+        "time": "9:00 AM",
+        "place": "Rotating East Bay locations; check club route schedule",
+        "route": "",
+        "source": "https://runsignup.com/MemberOrg/EastBayFrontrunnersandWalkers/Page/About",
+        "routeLinks": []
+      }
+    ],
+    "note": "Routes and rotation: https://runsignup.com/MemberOrg/EastBayFrontrunnersandWalkers/Page/RunsWalks",
+    "checked": "2026-12-15",
+    "kind": "Front Runners",
+    "schedule": "https://runsignup.com/MemberOrg/EastBayFrontrunnersandWalkers/Page/About"
+  },
+  {
+    "codes": [
+      "LAX",
+      "BUR"
+    ],
+    "name": "Los Angeles Frontrunners",
+    "website": "https://www.lafrontrunners.com",
+    "directory": "https://www.frontrunners.org/EN/clubs/us_clubs.php",
+    "status": "Club schedule checked",
+    "sessions": [
+      {
+        "day": "Tuesday",
+        "time": "8:00 AM",
+        "place": "Jimmy Stewart Memorial flagpole, Griffith Park, Los Angeles",
+        "route": "",
+        "source": "https://www.lafrontrunners.com/fun-runs-walks",
+        "routeLinks": []
+      },
+      {
+        "day": "Tuesday",
+        "time": "5:30 PM",
+        "place": "Autry Museum parking lot, Griffith Park, Los Angeles",
+        "route": "",
+        "source": "https://www.lafrontrunners.com/fun-runs-walks",
+        "routeLinks": []
+      },
+      {
+        "day": "Wednesday",
+        "time": "6:30 PM",
+        "place": "Palisades Park near Ocean and San Vicente, Santa Monica",
+        "route": "",
+        "source": "https://www.lafrontrunners.com/fun-runs-walks",
+        "routeLinks": []
+      },
+      {
+        "day": "Thursday",
+        "time": "6:30 PM",
+        "place": "Occidental College track, Eagle Rock",
+        "route": "Coached track workout",
+        "source": "https://www.lafrontrunners.com/fun-runs-walks",
+        "routeLinks": []
+      },
+      {
+        "day": "Saturday",
+        "time": "8:00 AM",
+        "place": "Jimmy Stewart Memorial flagpole, Griffith Park, Los Angeles",
+        "route": "",
+        "source": "https://www.lafrontrunners.com/fun-runs-walks",
+        "routeLinks": []
+      },
+      {
+        "day": "Sunday",
+        "time": "7:30 AM",
+        "place": "Pecan Grove picnic area, Griffith Park, Los Angeles",
+        "route": "",
+        "source": "https://www.lafrontrunners.com/fun-runs-walks",
+        "routeLinks": []
+      }
+    ],
+    "note": "Visitors from other Front Runners clubs may attend without membership. Sunday venue may vary.",
+    "schedule": "https://www.lafrontrunners.com/fun-runs-walks",
+    "checked": "2026-12-15",
+    "kind": "Front Runners"
+  },
+  {
+    "codes": [
+      "LAX"
+    ],
+    "name": "Shoreline Frontrunners of Long Beach",
+    "website": "https://www.sfrlb.com",
+    "directory": "https://www.frontrunners.org/EN/clubs/us_clubs.php",
+    "status": "Club schedule checked",
+    "sessions": [
+      {
+        "day": "Tuesday",
+        "time": "6:30 PM; 6:00 PM winter",
+        "place": "Rotating Long Beach venues; consult calendar",
+        "route": "3–6 mi",
+        "source": "https://sfrlb.com/weekly-runs/",
+        "routeLinks": []
+      },
+      {
+        "day": "Thursday",
+        "time": "6:30 PM; 6:00 PM winter",
+        "place": "Bluff at Redondo Ave and Ocean Blvd, Long Beach",
+        "route": "Beach path, 3–6 mi",
+        "source": "https://sfrlb.com/weekly-runs/",
+        "routeLinks": []
+      },
+      {
+        "day": "Saturday",
+        "time": "9:00 AM",
+        "place": "Bluff at Redondo Ave and Ocean Blvd, Long Beach",
+        "route": "3–5 mi",
+        "source": "https://sfrlb.com/weekly-runs/",
+        "routeLinks": []
+      }
+    ],
+    "note": "Club schedule page includes Strava routes for the various start locations.",
+    "checked": "2026-12-15",
+    "kind": "Front Runners",
+    "schedule": "https://sfrlb.com/weekly-runs/"
+  },
+  {
+    "codes": [
+      "PSP"
+    ],
+    "name": "Palm Springs Front Runners & Walkers",
+    "website": "https://psfr.org",
+    "directory": "https://www.frontrunners.org/EN/clubs/us_clubs.php",
+    "status": "Club schedule checked",
+    "sessions": [
+      {
+        "day": "Tuesday",
+        "time": "7:30 AM Oct–Apr / 6:30 AM May–Sep",
+        "place": "Behind Koffi North, 515 N Palm Canyon Dr, Palm Springs",
+        "route": "5 mi",
+        "source": "https://psfr.org/Running",
+        "routeLinks": []
+      },
+      {
+        "day": "Thursday",
+        "time": "7:30 AM Oct–Apr / 6:30 AM May–Sep",
+        "place": "Behind Koffi South, 1700 S Camino Real, Palm Springs",
+        "route": "5 mi",
+        "source": "https://psfr.org/Running",
+        "routeLinks": []
+      },
+      {
+        "day": "Saturday",
+        "time": "8:00 AM Oct–Apr / 6:30 AM May–Sep",
+        "place": "Parking east of Mizell Senior Center, Palm Springs",
+        "route": "5 mi out and back",
+        "source": "https://psfr.org/Running",
+        "routeLinks": []
+      },
+      {
+        "day": "Sunday",
+        "time": "7:30 AM Oct–Apr / 6:30 AM May–Sep",
+        "place": "Forever Marilyn statue, Museum Way and N Belardo Rd, Palm Springs",
+        "route": "7–8 mi",
+        "source": "https://psfr.org/Running",
+        "routeLinks": []
+      }
+    ],
+    "note": "",
+    "schedule": "https://psfr.org/Running",
+    "checked": "2026-12-15",
+    "kind": "Front Runners"
+  },
+  {
+    "codes": [
+      "ONT"
+    ],
+    "name": "Riverside Front Runners & Walkers",
+    "website": "https://runvibe.co/riverside-ca",
+    "directory": "https://www.frontrunners.org/EN/clubs/us_clubs.php",
+    "status": "Secondary schedule lead",
+    "sessions": [
+      {
+        "day": "Thursday",
+        "time": "6:30 PM",
+        "place": "VIP Nightclub, Riverside",
+        "route": "",
+        "source": "https://runvibe.co/riverside-ca",
+        "routeLinks": []
+      },
+      {
+        "day": "Saturday",
+        "time": "8:00 AM",
+        "place": "Back to the Grind coffeehouse, Riverside",
+        "route": "",
+        "source": "https://runvibe.co/riverside-ca",
+        "routeLinks": []
+      }
+    ],
+    "note": "Secondary directory; confirm with club.",
+    "checked": "2026-12-15",
+    "kind": "Front Runners",
+    "schedule": "https://runvibe.co/riverside-ca"
+  },
+  {
+    "codes": [
+      "SMF"
+    ],
+    "name": "Sacramento FrontRunners & FrontWalkers",
+    "website": "https://www.sacfr.org",
+    "directory": "https://www.frontrunners.org/EN/clubs/us_clubs.php",
+    "status": "Club schedule checked",
+    "sessions": [
+      {
+        "day": "Monday",
+        "time": "6:30 PM",
+        "place": "Sacramento Running Company, 2673 21st St",
+        "route": "Curtis Park, 3 mi",
+        "source": "https://www.sacfr.org/schedule",
+        "routeLinks": []
+      },
+      {
+        "day": "Wednesday",
+        "time": "6:30 PM",
+        "place": "McKinley Park tennis courts, Sacramento; fourth Wednesday rotates",
+        "route": "3 mi",
+        "source": "https://www.sacfr.org/schedule",
+        "routeLinks": []
+      },
+      {
+        "day": "Saturday",
+        "time": "9:00 AM",
+        "place": "Guy West Bridge northeast side, 945 University Ave, Sacramento",
+        "route": "5 mi loop",
+        "source": "https://www.sacfr.org/schedule",
+        "routeLinks": []
+      },
+      {
+        "day": "Sunday",
+        "time": "8:00 AM during race season",
+        "place": "Rotating; check club calendar",
+        "route": "Long runs",
+        "source": "https://www.sacfr.org/schedule",
+        "routeLinks": []
+      }
+    ],
+    "note": "Confirm the latest schedule with the club before traveling.",
+    "checked": "2026-12-15",
+    "kind": "Front Runners",
+    "schedule": "https://www.sacfr.org/schedule"
+  },
+  {
+    "codes": [
+      "SAN",
+      "CLD"
+    ],
+    "name": "Front Runners & Walkers San Diego",
+    "website": "https://frwsd.org",
+    "directory": "https://www.frontrunners.org/EN/clubs/us_clubs.php",
+    "status": "Club schedule checked",
+    "sessions": [
+      {
+        "day": "Tuesday",
+        "time": "6:00 PM",
+        "place": "6th Avenue & Laurel Street, Balboa Park, San Diego",
+        "route": "5 km–10 km options",
+        "source": "https://frwsd.org/schedule/",
+        "routeLinks": []
+      },
+      {
+        "day": "Thursday",
+        "time": "6:00 PM",
+        "place": "6th Avenue & Laurel Street, Balboa Park, San Diego",
+        "route": "Park or waterfront",
+        "source": "https://frwsd.org/schedule/",
+        "routeLinks": []
+      },
+      {
+        "day": "Saturday",
+        "time": "8:00 AM",
+        "place": "War Memorial Building, 3325 Park Boulevard, San Diego",
+        "route": "Varies",
+        "source": "https://frwsd.org/schedule/",
+        "routeLinks": []
+      },
+      {
+        "day": "Saturday",
+        "time": "9:00 AM",
+        "place": "Magee Park, 258 Beech Ave, Carlsbad",
+        "route": "North County group",
+        "source": "https://frwsd.org/schedule/",
+        "routeLinks": []
+      }
+    ],
+    "note": "Route maps on official schedule.",
+    "schedule": "https://frwsd.org/schedule/",
+    "checked": "2026-12-15",
+    "kind": "Front Runners"
+  },
+  {
+    "codes": [
+      "DEN"
+    ],
+    "name": "Colorado Front Runners",
+    "website": "https://www.coloradofrontrunners.org",
+    "directory": "https://www.frontrunners.org/EN/clubs/us_clubs.php",
+    "status": "Club schedule checked",
+    "sessions": [
+      {
+        "day": "Tuesday",
+        "time": "6:30 PM",
+        "place": "North Sloan’s Lake parking lot, Denver",
+        "route": "6 mi double loop; 3 mi walk",
+        "source": "https://www.coloradofrontrunners.org/runs-walks",
+        "routeLinks": []
+      },
+      {
+        "day": "Wednesday",
+        "time": "6:15–6:30 PM April–September",
+        "place": "Rotating regional trailheads; check weekly posts",
+        "route": "Trail run",
+        "source": "https://www.coloradofrontrunners.org/runs-walks",
+        "routeLinks": []
+      },
+      {
+        "day": "Saturday",
+        "time": "9:15 AM",
+        "place": "Dora Moore Elementary School, 9th Ave and Downing St, Denver",
+        "route": "3.2 or 6 mi",
+        "source": "https://www.coloradofrontrunners.org/runs-walks",
+        "routeLinks": []
+      },
+      {
+        "day": "Sunday",
+        "time": "9:15 AM",
+        "place": "Boulder Public Library, east end of lot, 1001 Arapahoe Ave, Boulder",
+        "route": "Boulder Creek, about 5 mi",
+        "source": "https://www.coloradofrontrunners.org/runs-walks",
+        "routeLinks": []
+      }
+    ],
+    "note": "Confirm the latest schedule with the club before traveling.",
+    "checked": "2026-12-15",
+    "kind": "Front Runners",
+    "schedule": "https://www.coloradofrontrunners.org/runs-walks"
+  },
+  {
+    "codes": [
+      "DCA",
+      "IAD"
+    ],
+    "name": "DC Front Runners",
+    "website": "https://dcfrontrunners.org",
+    "directory": "https://www.frontrunners.org/EN/clubs/us_clubs.php",
+    "status": "Club schedule checked",
+    "sessions": [
+      {
+        "day": "Tuesday",
+        "time": "7:00 PM",
+        "place": "23rd and P Streets NW (winter: Union Station), Washington DC",
+        "route": "3, 4 or 6 mi; confirm winter switch",
+        "source": "https://dcfrontrunners.org/run-walk/",
+        "routeLinks": []
+      },
+      {
+        "day": "Thursday",
+        "time": "7:00 PM",
+        "place": "23rd and P Streets NW, Washington DC",
+        "route": "3, 4 or 6 mi",
+        "source": "https://dcfrontrunners.org/run-walk/",
+        "routeLinks": []
+      },
+      {
+        "day": "Saturday",
+        "time": "10:00 AM (Jun–Aug 9:00 AM)",
+        "place": "23rd and P Streets NW, Washington DC",
+        "route": "3, 4 or 6 mi",
+        "source": "https://dcfrontrunners.org/run-walk/",
+        "routeLinks": []
+      }
+    ],
+    "note": "Guest waiver required; route library on schedule page.",
+    "schedule": "https://dcfrontrunners.org/run-walk/",
+    "checked": "2026-12-15",
+    "kind": "Front Runners"
+  },
+  {
+    "codes": [
+      "FLL"
+    ],
+    "name": "Front Runners & Walkers Fort Lauderdale",
+    "website": "https://www.frwfl.org",
+    "directory": "https://www.frontrunners.org/EN/clubs/us_clubs.php",
+    "status": "Club schedule checked",
+    "sessions": [
+      {
+        "day": "Wednesday",
+        "time": "7:00 PM",
+        "place": "Holiday Park gymnasium, 1200 G Martin Drive, Fort Lauderdale",
+        "route": "",
+        "source": "https://www.frwfl.org/run-or-walk",
+        "routeLinks": []
+      },
+      {
+        "day": "Saturday",
+        "time": "7:30 AM",
+        "place": "Galleria Mall lot behind Bank of America, 2544 E Sunrise Blvd, Fort Lauderdale",
+        "route": "",
+        "source": "https://www.frwfl.org/run-or-walk",
+        "routeLinks": []
+      },
+      {
+        "day": "Sunday",
+        "time": "7:00 PM",
+        "place": "Pride Center at Equality Park, 2040 N Dixie Hwy, Wilton Manors",
+        "route": "",
+        "source": "https://www.frwfl.org/run-or-walk",
+        "routeLinks": []
+      }
+    ],
+    "note": "Official route page provides RunGo maps; complete visitor waiver.",
+    "checked": "2026-12-15",
+    "kind": "Front Runners",
+    "schedule": "https://www.frwfl.org/run-or-walk"
+  },
+  {
+    "codes": [
+      "JAX"
+    ],
+    "name": "Jacksonville Frontrunners",
+    "website": "https://www.frontrunners.org/EN/clubs/us_clubs.php",
+    "directory": "https://www.frontrunners.org/EN/clubs/us_clubs.php",
+    "status": "Schedule not established",
+    "sessions": [],
+    "note": "No recurring day, time and meeting point established in this edition. Check the linked club or public contact before traveling.",
+    "checked": "2026-12-15",
+    "kind": "Front Runners"
+  },
+  {
+    "codes": [
+      "MCO"
+    ],
+    "name": "Orlando Front Runners and Walkers",
+    "website": "https://www.frontrunners.org/EN/clubs/index.php?club=Orlando",
+    "directory": "https://www.frontrunners.org/EN/clubs/us_clubs.php",
+    "status": "IFR chapter schedule",
+    "sessions": [
+      {
+        "day": "Saturday",
+        "time": "8:30 AM",
+        "place": "Red pagoda, northeast corner of Lake Eola Park, Orlando",
+        "route": "",
+        "source": "https://www.frontrunners.org/EN/clubs/index.php?club=Orlando",
+        "routeLinks": []
+      }
+    ],
+    "note": "Confirm the latest schedule with the club before traveling.",
+    "checked": "2026-12-15",
+    "kind": "Front Runners",
+    "schedule": "https://www.frontrunners.org/EN/clubs/index.php?club=Orlando"
+  },
+  {
+    "codes": [
+      "DJT"
+    ],
+    "name": "Night Runners WPB",
+    "website": "https://www.nightrunnerswpb.com",
+    "directory": "https://www.frontrunners.org/EN/clubs/us_clubs.php",
+    "status": "Club schedule checked",
+    "sessions": [
+      {
+        "day": "Monday",
+        "time": "8:00 PM",
+        "place": "Howard Park, 1302 Parker Ave, West Palm Beach",
+        "route": "2 mi, 3–3.5 mi or longer",
+        "source": "https://www.nightrunnerswpb.com/",
+        "routeLinks": []
+      },
+      {
+        "day": "Thursday",
+        "time": "8:00 PM",
+        "place": "Howard Park, 1302 Parker Ave, West Palm Beach",
+        "route": "2 mi, 3–3.5 mi or longer",
+        "source": "https://www.nightrunnerswpb.com/",
+        "routeLinks": []
+      }
+    ],
+    "note": "Confirm the latest schedule with the club before traveling.",
+    "checked": "2026-12-15",
+    "kind": "IFR-listed affiliated club",
+    "schedule": "https://www.nightrunnerswpb.com/"
+  },
+  {
+    "codes": [
+      "ATL"
+    ],
+    "name": "Front Runners Atlanta",
+    "website": "https://www.frontrunnersatlanta.org",
+    "directory": "https://www.frontrunners.org/EN/clubs/us_clubs.php",
+    "status": "Club schedule checked",
+    "sessions": [
+      {
+        "day": "Wednesday",
+        "time": "6:30 PM",
+        "place": "Cunard Memorial Playground, John Howell Park, Atlanta",
+        "route": "3–6 mi; last Wednesday brewery location changes",
+        "source": "https://www.frontrunnersatlanta.org/runswalks",
+        "routeLinks": []
+      },
+      {
+        "day": "Saturday",
+        "time": "9:00 AM",
+        "place": "Cunard Memorial Playground, John Howell Park, Atlanta",
+        "route": "3–6 mi",
+        "source": "https://www.frontrunnersatlanta.org/runswalks",
+        "routeLinks": []
+      }
+    ],
+    "note": "Official schedule includes recurring Strava routes.",
+    "schedule": "https://www.frontrunnersatlanta.org/runswalks",
+    "checked": "2026-12-15",
+    "kind": "Front Runners"
+  },
+  {
+    "codes": [
+      "HNL"
+    ],
+    "name": "Honolulu FrontRunners/FrontWalkers",
+    "website": "https://www.honolulufrontrunners.org",
+    "directory": "https://www.frontrunners.org/EN/clubs/us_clubs.php",
+    "status": "Club schedule checked",
+    "sessions": [
+      {
+        "day": "Saturday",
+        "time": "8:30 AM",
+        "place": "Kapiʻolani Park, bandstand and duck pond behind Honolulu Zoo",
+        "route": "1.8 mi park loop",
+        "source": "https://www.honolulufrontrunners.org/index.html",
+        "routeLinks": []
+      }
+    ],
+    "note": "",
+    "schedule": "https://www.honolulufrontrunners.org/index.html",
+    "checked": "2026-12-15",
+    "kind": "Front Runners"
+  },
+  {
+    "codes": [
+      "ORD"
+    ],
+    "name": "Frontrunners/Frontwalkers Chicago",
+    "website": "https://frontrunnerschicago.com",
+    "directory": "https://www.frontrunners.org/EN/clubs/us_clubs.php",
+    "status": "Club schedule checked",
+    "sessions": [
+      {
+        "day": "Tuesday",
+        "time": "6:30 PM",
+        "place": "Totem Pole, Lakefront Trail near Addison St and Lake Shore Dr, Chicago",
+        "route": "",
+        "source": "https://www.frontrunnerschicago.org/",
+        "routeLinks": []
+      },
+      {
+        "day": "Saturday",
+        "time": "9:00 AM",
+        "place": "Totem Pole, Lakefront Trail near Addison St and Lake Shore Dr, Chicago",
+        "route": "",
+        "source": "https://www.frontrunnerschicago.org/",
+        "routeLinks": []
+      }
+    ],
+    "note": "Club website links to course maps.",
+    "checked": "2026-12-15",
+    "kind": "Front Runners",
+    "schedule": "https://www.frontrunnerschicago.org/"
+  },
+  {
+    "codes": [
+      "LEX"
+    ],
+    "name": "Frontrunners Lexington",
+    "website": "https://www.frontrunnerslex.com",
+    "directory": "https://www.frontrunners.org/EN/clubs/us_clubs.php",
+    "status": "Club schedule checked",
+    "sessions": [
+      {
+        "day": "Wednesday",
+        "time": "7:00 PM",
+        "place": "Ecton Park, 956 Turkey Foot Rd, Lexington",
+        "route": "",
+        "source": "https://frontrunnerslex.com/",
+        "routeLinks": []
+      },
+      {
+        "day": "Saturday",
+        "time": "7:00 AM run; 8:00 AM run/walk",
+        "place": "Lussi Brown Coffee Bar, 114 Church St, Lexington",
+        "route": "",
+        "source": "https://frontrunnerslex.com/",
+        "routeLinks": []
+      }
+    ],
+    "note": "Confirm the latest schedule with the club before traveling.",
+    "checked": "2026-12-15",
+    "kind": "Front Runners",
+    "schedule": "https://frontrunnerslex.com/"
+  },
+  {
+    "codes": [
+      "MSY"
+    ],
+    "name": "Stonewall Sports New Orleans",
+    "website": "https://stonewallneworleans.org/",
+    "directory": "https://www.frontrunners.org/EN/clubs/us_clubs.php",
+    "status": "Schedule not established",
+    "sessions": [],
+    "note": "Season-based run club; upcoming recurring schedule not publicly established. See registration calendar.",
+    "checked": "2026-12-15",
+    "kind": "IFR-listed affiliated club",
+    "schedule": "https://stonewallneworleans.leagueapps.com/leagues/running"
+  },
+  {
+    "codes": [
+      "BOS"
+    ],
+    "name": "Frontrunners Boston",
+    "website": "https://www.frontrunnersboston.org",
+    "directory": "https://www.frontrunners.org/EN/clubs/us_clubs.php",
+    "status": "Club schedule checked",
+    "sessions": [
+      {
+        "day": "Monday",
+        "time": "6:30 PM",
+        "place": "Davis MBTA station near Bluebikes, Somerville",
+        "route": "Alewife Brook 4 mi",
+        "source": "https://www.frontrunnersboston.org/",
+        "routeLinks": []
+      },
+      {
+        "day": "Wednesday",
+        "time": "6:30 PM",
+        "place": "Stony Brook MBTA station park lawn, Jamaica Plain",
+        "route": "3.4 mi Jamaica Pond or 4.7 mi Arnold Arboretum; check current plan",
+        "source": "https://www.frontrunnersboston.org/",
+        "routeLinks": []
+      },
+      {
+        "day": "Saturday",
+        "time": "10:00 AM",
+        "place": "Tall flagpole, Boston Public Garden",
+        "route": "Charles River bridges, 3.6 / 5.2 / 7.2 mi",
+        "source": "https://www.frontrunnersboston.org/",
+        "routeLinks": []
+      }
+    ],
+    "note": "Route maps on club website. Check winter Wednesday runs.",
+    "schedule": "https://www.frontrunnersboston.org/",
+    "checked": "2026-12-15",
+    "kind": "Front Runners"
+  },
+  {
+    "codes": [
+      "BWI"
+    ],
+    "name": "Baltimore Frontrunners",
+    "website": "https://www.baltimorefrontrunners.com",
+    "directory": "https://www.frontrunners.org/EN/clubs/us_clubs.php",
+    "status": "Club schedule checked",
+    "sessions": [
+      {
+        "day": "Wednesday",
+        "time": "6:30 PM; arrive 6:20–6:25",
+        "place": "Washington Monument, Mount Vernon, Baltimore",
+        "route": "5.2 mi summer; 6.2 mi winter",
+        "source": "https://www.baltimorefrontrunners.com/weekly-runs",
+        "routeLinks": []
+      },
+      {
+        "day": "Saturday",
+        "time": "9:00 AM; arrive 8:50–8:55",
+        "place": "Panera Bread, 3600 Boston St, Baltimore",
+        "route": "Waterfront, choose distance",
+        "source": "https://www.baltimorefrontrunners.com/weekly-runs",
+        "routeLinks": []
+      }
+    ],
+    "note": "Club schedule includes published Plotaroute maps.",
+    "checked": "2026-12-15",
+    "kind": "Front Runners",
+    "schedule": "https://www.baltimorefrontrunners.com/weekly-runs"
+  },
+  {
+    "codes": [
+      "DTW"
+    ],
+    "name": "Motown Frontrunners",
+    "website": "https://runvibe.co/metro/detroit-metro",
+    "directory": "https://www.frontrunners.org/EN/clubs/us_clubs.php",
+    "status": "Secondary schedule lead",
+    "sessions": [
+      {
+        "day": "Wednesday",
+        "time": "6:30 PM",
+        "place": "Pronto, downtown Royal Oak, Michigan",
+        "route": "2–6.2 mi, zoo area",
+        "source": "https://runvibe.co/metro/detroit-metro",
+        "routeLinks": []
+      },
+      {
+        "day": "Saturday",
+        "time": "9:30 AM",
+        "place": "Pronto, downtown Royal Oak, Michigan",
+        "route": "2–6.2 mi, zoo area",
+        "source": "https://runvibe.co/metro/detroit-metro",
+        "routeLinks": []
+      }
+    ],
+    "note": "Secondary directory; confirm with club before joining.",
+    "checked": "2026-12-15",
+    "kind": "Front Runners",
+    "schedule": "https://runvibe.co/metro/detroit-metro"
+  },
+  {
+    "codes": [
+      "MSP"
+    ],
+    "name": "Minneapolis-St. Paul Frontrunners",
+    "website": "https://www.mspfrontrunners.org/run-walk-details.html",
+    "directory": "https://www.frontrunners.org/EN/clubs/us_clubs.php",
+    "status": "Club schedule checked",
+    "sessions": [
+      {
+        "day": "Saturday",
+        "time": "9:00 AM",
+        "place": "Under Hennepin Avenue bridge, Nicollet Island, Minneapolis",
+        "route": "Mississippi River loop, 3–3.5 mi",
+        "source": "https://www.mspfrontrunners.org/run-walk-details.html",
+        "routeLinks": []
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00 AM",
+        "place": "Lakeside Center, 3033 Excelsior Blvd, Minneapolis",
+        "route": "Bde Maka Ska, 3–3.5 mi",
+        "source": "https://www.mspfrontrunners.org/run-walk-details.html",
+        "routeLinks": []
+      }
+    ],
+    "note": "Last weekend of each month changes; check club Facebook group.",
+    "checked": "2026-12-15",
+    "kind": "Front Runners",
+    "schedule": "https://www.mspfrontrunners.org/run-walk-details.html"
+  },
+  {
+    "codes": [
+      "MCI"
+    ],
+    "name": "Kansas City Frontrunners",
+    "website": "https://kcfrontrunners.org",
+    "directory": "https://www.frontrunners.org/EN/clubs/us_clubs.php",
+    "status": "Club schedule checked",
+    "sessions": [
+      {
+        "day": "Wednesday",
+        "time": "6:30 PM",
+        "place": "Loose Park tennis courts, 6200 Pennsylvania Ave, Kansas City (April–November)",
+        "route": "",
+        "source": "https://kcfrontrunners.org/schedule/",
+        "routeLinks": []
+      },
+      {
+        "day": "Wednesday",
+        "time": "6:30 PM",
+        "place": "Mill Creek Park, 43rd and Main, Kansas City (November–March)",
+        "route": "",
+        "source": "https://kcfrontrunners.org/schedule/",
+        "routeLinks": []
+      },
+      {
+        "day": "Sunday",
+        "time": "9:00 AM",
+        "place": "Rotating; check club event calendar",
+        "route": "",
+        "source": "https://kcfrontrunners.org/schedule/",
+        "routeLinks": []
+      }
+    ],
+    "note": "Confirm the latest schedule with the club before traveling.",
+    "checked": "2026-12-15",
+    "kind": "Front Runners",
+    "schedule": "https://kcfrontrunners.org/schedule/"
+  },
+  {
+    "codes": [
+      "OMA"
+    ],
+    "name": "Omaha Front Runners/Walkers",
+    "website": "https://www.frontrunners.org/EN/clubs/index.php?club=Omaha",
+    "directory": "https://www.frontrunners.org/EN/clubs/us_clubs.php",
+    "status": "IFR chapter schedule",
+    "sessions": [
+      {
+        "day": "Wednesday",
+        "time": "6:30 PM",
+        "place": "Rotating seasonal parks, Omaha; contact club",
+        "route": "",
+        "source": "https://www.frontrunners.org/EN/clubs/index.php?club=Omaha",
+        "routeLinks": []
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00 AM",
+        "place": "Rotating Omaha metro meeting locations",
+        "route": "",
+        "source": "https://www.frontrunners.org/EN/clubs/index.php?club=Omaha",
+        "routeLinks": []
+      }
+    ],
+    "note": "Confirm the latest schedule with the club before traveling.",
+    "checked": "2026-12-15",
+    "kind": "Front Runners",
+    "schedule": "https://www.frontrunners.org/EN/clubs/index.php?club=Omaha"
+  },
+  {
+    "codes": [
+      "ABQ"
+    ],
+    "name": "Albuquerque Frontrunners & Walkers",
+    "website": "https://www.frontrunners.org/EN/clubs/index.php?club=Albuquerque",
+    "directory": "https://www.frontrunners.org/EN/clubs/us_clubs.php",
+    "status": "IFR chapter schedule",
+    "sessions": [
+      {
+        "day": "Saturday",
+        "time": "9:00 AM",
+        "place": "Rio Grande Park parking lot, 1744 Kit Carson Ave SW, Albuquerque",
+        "route": "",
+        "source": "https://www.frontrunners.org/EN/clubs/index.php?club=Albuquerque",
+        "routeLinks": []
+      }
+    ],
+    "note": "Confirm the latest schedule with the club before traveling.",
+    "checked": "2026-12-15",
+    "kind": "Front Runners",
+    "schedule": "https://www.frontrunners.org/EN/clubs/index.php?club=Albuquerque"
+  },
+  {
+    "codes": [
+      "BUF"
+    ],
+    "name": "Buffalo Front Runners/Front Walkers",
+    "website": "https://frontrunnersbuffalo.org",
+    "directory": "https://www.frontrunners.org/EN/clubs/us_clubs.php",
+    "status": "Club schedule checked",
+    "sessions": [
+      {
+        "day": "Tuesday",
+        "time": "6:00 PM",
+        "place": "Delaware Park, Meadow Road entrance off Nottingham Terrace, Buffalo",
+        "route": "",
+        "source": "https://frontrunnersbuffalo.org/",
+        "routeLinks": []
+      },
+      {
+        "day": "Thursday",
+        "time": "11:00 AM",
+        "place": "Hoyt Lake opposite AKG Art Gallery, Buffalo",
+        "route": "",
+        "source": "https://frontrunnersbuffalo.org/",
+        "routeLinks": []
+      },
+      {
+        "day": "Sunday",
+        "time": "10:00 AM",
+        "place": "Delaware Park, Meadow Road entrance off Nottingham Terrace, Buffalo",
+        "route": "",
+        "source": "https://frontrunnersbuffalo.org/",
+        "routeLinks": []
+      }
+    ],
+    "note": "Confirm the latest schedule with the club before traveling.",
+    "checked": "2026-12-15",
+    "kind": "Front Runners",
+    "schedule": "https://frontrunnersbuffalo.org/"
+  },
+  {
+    "codes": [
+      "EWR",
+      "LGA"
+    ],
+    "name": "Front Runners New York",
+    "website": "https://frny.org",
+    "directory": "https://www.frontrunners.org/EN/clubs/us_clubs.php",
+    "status": "Club schedule checked",
+    "sessions": [
+      {
+        "day": "Tuesday",
+        "time": "7:00 PM; depart by 7:15",
+        "place": "Grand Army Plaza arch, fountain side, Brooklyn",
+        "route": "Prospect Park loop",
+        "source": "https://frny.org/fun-runs",
+        "routeLinks": []
+      },
+      {
+        "day": "Tuesday (second of month)",
+        "time": "7:00 PM",
+        "place": "Pier 6, Brooklyn Bridge Park",
+        "route": "NYRR Open Run",
+        "source": "https://frny.org/fun-runs",
+        "routeLinks": []
+      },
+      {
+        "day": "Wednesday",
+        "time": "7:00 PM",
+        "place": "Across from Daniel Webster statue, Central Park, Manhattan",
+        "route": "Central Park",
+        "source": "https://frny.org/fun-runs",
+        "routeLinks": []
+      },
+      {
+        "day": "Saturday",
+        "time": "10:00 AM",
+        "place": "Across from Daniel Webster statue, Central Park, Manhattan",
+        "route": "Central Park",
+        "source": "https://frny.org/fun-runs",
+        "routeLinks": []
+      }
+    ],
+    "note": "Visitors welcome. See club page for bag drop and holiday changes.",
+    "schedule": "https://frny.org/fun-runs",
+    "checked": "2026-12-15",
+    "kind": "Front Runners"
+  },
+  {
+    "codes": [
+      "CLT"
+    ],
+    "name": "Charlotte Front Runners and Walkers",
+    "website": "https://charlotterunningclub.org/run-clubs/",
+    "directory": "https://www.frontrunners.org/EN/clubs/us_clubs.php",
+    "status": "Secondary schedule lead",
+    "sessions": [
+      {
+        "day": "Saturday",
+        "time": "9:00 AM",
+        "place": "Common Market, South End, Charlotte",
+        "route": "",
+        "source": "https://charlotterunningclub.org/run-clubs/",
+        "routeLinks": []
+      }
+    ],
+    "note": "Local running club directory; confirm with Front Runners.",
+    "checked": "2026-12-15",
+    "kind": "Front Runners",
+    "schedule": "https://charlotterunningclub.org/run-clubs/"
+  },
+  {
+    "codes": [
+      "CVG"
+    ],
+    "name": "Frontrunners/Frontwalkers Cincinnati",
+    "website": "https://www.frontrunners.org/EN/clubs/index.php?club=Cincinnati",
+    "directory": "https://www.frontrunners.org/EN/clubs/us_clubs.php",
+    "status": "IFR chapter schedule",
+    "sessions": [
+      {
+        "day": "Saturday",
+        "time": "9:00 AM meet; 9:15 AM run",
+        "place": "Spring Grove Cemetery, main entrance at Spring Grove Ave and Winton Rd, Cincinnati",
+        "route": "",
+        "source": "https://www.frontrunners.org/EN/clubs/index.php?club=Cincinnati",
+        "routeLinks": []
+      }
+    ],
+    "note": "Confirm the latest schedule with the club before traveling.",
+    "checked": "2026-12-15",
+    "kind": "Front Runners",
+    "schedule": "https://www.frontrunners.org/EN/clubs/index.php?club=Cincinnati"
+  },
+  {
+    "codes": [
+      "CLE"
+    ],
+    "name": "Cleveland Front Runners",
+    "website": "https://www.clevelandfrontrunners.org",
+    "directory": "https://www.frontrunners.org/EN/clubs/us_clubs.php",
+    "status": "Club schedule checked",
+    "sessions": [
+      {
+        "day": "Saturday",
+        "time": "9:00 AM",
+        "place": "Edgewater Park Beach House, Cleveland",
+        "route": "",
+        "source": "https://www.clevelandfrontrunners.org/schedule",
+        "routeLinks": []
+      }
+    ],
+    "note": "Official page has route details; verify latest updates.",
+    "checked": "2026-12-15",
+    "kind": "Front Runners",
+    "schedule": "https://www.clevelandfrontrunners.org/schedule"
+  },
+  {
+    "codes": [
+      "CMH"
+    ],
+    "name": "OutRunners Columbus",
+    "website": "https://www.outrunners.org",
+    "directory": "https://www.frontrunners.org/EN/clubs/us_clubs.php",
+    "status": "Secondary schedule lead",
+    "sessions": [
+      {
+        "day": "Saturday",
+        "time": "8:30 AM",
+        "place": "Goodale Park, Columbus",
+        "route": "Long run",
+        "source": "https://runvibe.co/columbus/outrunners-columbus?fromMetro=columbus-metro",
+        "routeLinks": []
+      }
+    ],
+    "note": "Secondary schedule; Tuesday and Sunday runs also listed, check club for exact details.",
+    "checked": "2026-12-15",
+    "kind": "IFR-listed affiliated club",
+    "schedule": "https://runvibe.co/columbus/outrunners-columbus?fromMetro=columbus-metro"
+  },
+  {
+    "codes": [
+      "EUG"
+    ],
+    "name": "Eugene Front Runners & Walkers",
+    "website": "https://www.frontrunners.org/EN/clubs/index.php?club=Eugene",
+    "directory": "https://www.frontrunners.org/EN/clubs/us_clubs.php",
+    "status": "IFR chapter schedule",
+    "sessions": [
+      {
+        "day": "Monday",
+        "time": "6:00 PM",
+        "place": "East 24th Ave and Amazon Parkway, Eugene",
+        "route": "",
+        "source": "https://www.frontrunners.org/EN/clubs/index.php?club=Eugene",
+        "routeLinks": []
+      },
+      {
+        "day": "Saturday",
+        "time": "9:30 AM",
+        "place": "East 24th Ave and Amazon Parkway, Eugene",
+        "route": "",
+        "source": "https://www.frontrunners.org/EN/clubs/index.php?club=Eugene",
+        "routeLinks": []
+      }
+    ],
+    "note": "Confirm the latest schedule with the club before traveling.",
+    "checked": "2026-12-15",
+    "kind": "Front Runners",
+    "schedule": "https://www.frontrunners.org/EN/clubs/index.php?club=Eugene"
+  },
+  {
+    "codes": [
+      "PDX"
+    ],
+    "name": "Portland Frontrunners",
+    "website": "https://www.pdxfrontrunners.com",
+    "directory": "https://www.frontrunners.org/EN/clubs/us_clubs.php",
+    "status": "Club schedule checked",
+    "sessions": [
+      {
+        "day": "Tuesday",
+        "time": "6:00 PM",
+        "place": "Battleship Oregon Memorial, Portland",
+        "route": "Waterfront",
+        "source": "https://pdxfrontrunners.com/",
+        "routeLinks": []
+      },
+      {
+        "day": "Saturday",
+        "time": "9:00 AM",
+        "place": "Eastbank Esplanade, Vera Katz statue, Portland",
+        "route": "4 mi run, 2.5 mi walk",
+        "source": "https://pdxfrontrunners.com/",
+        "routeLinks": []
+      },
+      {
+        "day": "Sunday",
+        "time": "9:00 AM",
+        "place": "Portland Running Company / The Run Pub, Portland",
+        "route": "Forest Park or waterfront",
+        "source": "https://pdxfrontrunners.com/",
+        "routeLinks": []
+      }
+    ],
+    "note": "Nonmembers should complete club waiver before joining.",
+    "checked": "2026-12-15",
+    "kind": "Front Runners",
+    "schedule": "https://pdxfrontrunners.com/"
+  },
+  {
+    "codes": [
+      "PHL"
+    ],
+    "name": "Philadelphia Front Runners",
+    "website": "https://www.frontrunners.org/EN/clubs/index.php?club=Philadelphia",
+    "directory": "https://www.frontrunners.org/EN/clubs/us_clubs.php",
+    "status": "IFR chapter schedule",
+    "sessions": [
+      {
+        "day": "Monday",
+        "time": "7:00 PM",
+        "place": "William Way Community Center, 1315 Spruce St, Philadelphia",
+        "route": "5 mi to Delaware River and Old City",
+        "source": "https://www.frontrunners.org/EN/clubs/index.php?club=Philadelphia",
+        "routeLinks": []
+      },
+      {
+        "day": "Saturday",
+        "time": "9:30–9:40 AM; confirm",
+        "place": "Lloyd Hall, 1 Boathouse Row, Philadelphia",
+        "route": "2.5 mi out and back",
+        "source": "https://www.frontrunners.org/EN/clubs/index.php?club=Philadelphia",
+        "routeLinks": []
+      }
+    ],
+    "note": "IFR profile lists two different Saturday start times; confirm before joining.",
+    "checked": "2026-12-15",
+    "kind": "Front Runners",
+    "schedule": "https://www.frontrunners.org/EN/clubs/index.php?club=Philadelphia"
+  },
+  {
+    "codes": [
+      "PHL"
+    ],
+    "name": "Lez Run- Running Club Philadelphia",
+    "website": "https://www.meetup.com/lez-run-philadelphia/",
+    "directory": "https://www.frontrunners.org/EN/clubs/us_clubs.php",
+    "status": "Secondary schedule lead",
+    "sessions": [
+      {
+        "day": "Saturday",
+        "time": "8:00 AM",
+        "place": "Lloyd Hall, Boathouse Row, Philadelphia",
+        "route": "",
+        "source": "https://outxout.com/sports/running?city=new-york-city",
+        "routeLinks": []
+      }
+    ],
+    "note": "Secondary source lists recent Saturday meetups; confirm current Meetup calendar.",
+    "checked": "2026-12-15",
+    "kind": "IFR-listed affiliated club",
+    "schedule": "https://outxout.com/sports/running?city=new-york-city"
+  },
+  {
+    "codes": [
+      "PIT"
+    ],
+    "name": "Pittsburgh Frontrunners",
+    "website": "https://www.pittsburgh-frontrunners.org",
+    "directory": "https://www.frontrunners.org/EN/clubs/us_clubs.php",
+    "status": "Club schedule checked",
+    "sessions": [
+      {
+        "day": "Thursday",
+        "time": "7:00 PM meet; 7:10 PM run",
+        "place": "Highland Park Entry Garden fountain, Pittsburgh",
+        "route": "",
+        "source": "https://pittsburgh-frontrunners.org/Runs",
+        "routeLinks": []
+      },
+      {
+        "day": "Saturday",
+        "time": "9:10 AM runners; 8:45 AM walkers",
+        "place": "Millvale Riverfront Park, near pavilion, Pittsburgh",
+        "route": "",
+        "source": "https://pittsburgh-frontrunners.org/Runs",
+        "routeLinks": []
+      }
+    ],
+    "note": "Confirm the latest schedule with the club before traveling.",
+    "checked": "2026-12-15",
+    "kind": "Front Runners",
+    "schedule": "https://pittsburgh-frontrunners.org/Runs"
+  },
+  {
+    "codes": [
+      "PVD"
+    ],
+    "name": "Frontrunners Rhode Island",
+    "website": "https://www.frontrunnersri.com",
+    "directory": "https://www.frontrunners.org/EN/clubs/us_clubs.php",
+    "status": "Club schedule checked",
+    "sessions": [
+      {
+        "day": "Monday",
+        "time": "6:00 PM",
+        "place": "Hope St and Blackstone Blvd, Providence",
+        "route": "3–5 mi",
+        "source": "https://www.frontrunnersri.com/about-us.html",
+        "routeLinks": []
+      },
+      {
+        "day": "Thursday",
+        "time": "6:00 PM",
+        "place": "Hope St and Blackstone Blvd, Providence",
+        "route": "3–5 mi",
+        "source": "https://www.frontrunnersri.com/about-us.html",
+        "routeLinks": []
+      }
+    ],
+    "note": "Confirm the latest schedule with the club before traveling.",
+    "checked": "2026-12-15",
+    "kind": "Front Runners",
+    "schedule": "https://www.frontrunnersri.com/about-us.html"
+  },
+  {
+    "codes": [
+      "BNA"
+    ],
+    "name": "Nashville Frontrunners",
+    "website": "https://www.frontrunners.org/EN/clubs/index.php?club=Nashville",
+    "directory": "https://www.frontrunners.org/EN/clubs/us_clubs.php",
+    "status": "IFR chapter schedule",
+    "sessions": [
+      {
+        "day": "Monday",
+        "time": "6:00 PM",
+        "place": "Bearded Iris Germantown, Nashville",
+        "route": "",
+        "source": "https://www.frontrunners.org/EN/clubs/index.php?club=Nashville",
+        "routeLinks": []
+      },
+      {
+        "day": "Thursday",
+        "time": "6:00 PM",
+        "place": "Lipstick Lounge, Nashville",
+        "route": "",
+        "source": "https://www.frontrunners.org/EN/clubs/index.php?club=Nashville",
+        "routeLinks": []
+      }
+    ],
+    "note": "Confirm the latest schedule with the club before traveling.",
+    "checked": "2026-12-15",
+    "kind": "Front Runners",
+    "schedule": "https://www.frontrunners.org/EN/clubs/index.php?club=Nashville"
+  },
+  {
+    "codes": [
+      "AUS"
+    ],
+    "name": "Austin Front Runners",
+    "website": "https://www.austinfrontrunners.org",
+    "directory": "https://www.frontrunners.org/EN/clubs/us_clubs.php",
+    "status": "Club schedule checked",
+    "sessions": [
+      {
+        "day": "Tuesday",
+        "time": "6:00 PM",
+        "place": "The Rock at Town Lake, north side of MoPac pedestrian bridge, Austin",
+        "route": "3, 4, 5, 7 or 10 mi lake loops",
+        "source": "https://www.austinfrontrunners.org/about/runs/",
+        "routeLinks": []
+      },
+      {
+        "day": "Thursday",
+        "time": "6:00 PM",
+        "place": "The Rock at Town Lake, north side of MoPac pedestrian bridge, Austin",
+        "route": "3, 4, 5, 7 or 10 mi lake loops",
+        "source": "https://www.austinfrontrunners.org/about/runs/",
+        "routeLinks": []
+      },
+      {
+        "day": "Saturday",
+        "time": "10:00 AM",
+        "place": "The Rock at Town Lake, north side of MoPac pedestrian bridge, Austin",
+        "route": "3, 4, 5, 7 or 10 mi lake loops",
+        "source": "https://www.austinfrontrunners.org/about/runs/",
+        "routeLinks": []
+      }
+    ],
+    "note": "Confirm the current calendar; route page has trail map.",
+    "schedule": "https://www.austinfrontrunners.org/calendar/",
+    "checked": "2026-12-15",
+    "kind": "Front Runners"
+  },
+  {
+    "codes": [
+      "DFW"
+    ],
+    "name": "Dallas FrontRunners",
+    "website": "https://www.frontrunners.org/EN/clubs/index.php?club=Dallas",
+    "directory": "https://www.frontrunners.org/EN/clubs/us_clubs.php",
+    "status": "IFR chapter schedule",
+    "sessions": [
+      {
+        "day": "Wednesday",
+        "time": "7:15 PM",
+        "place": "Arlington Hall, Dallas",
+        "route": "Katy Trail, 30–40 min",
+        "source": "https://www.frontrunners.org/EN/clubs/index.php?club=Dallas",
+        "routeLinks": []
+      },
+      {
+        "day": "Sunday",
+        "time": "6:30 AM long run; 8:00 AM short run/walk",
+        "place": "White Rock Lake, Dallas; contact club for exact start",
+        "route": "",
+        "source": "https://www.frontrunners.org/EN/clubs/index.php?club=Dallas",
+        "routeLinks": []
+      }
+    ],
+    "note": "Confirm the latest schedule with the club before traveling.",
+    "checked": "2026-12-15",
+    "kind": "Front Runners",
+    "schedule": "https://www.frontrunners.org/EN/clubs/index.php?club=Dallas"
+  },
+  {
+    "codes": [
+      "IAH"
+    ],
+    "name": "FrontRunners Houston",
+    "website": "https://frontrunnershousto.wixsite.com/frhou",
+    "directory": "https://www.frontrunners.org/EN/clubs/us_clubs.php",
+    "status": "Club schedule checked",
+    "sessions": [
+      {
+        "day": "Tuesday",
+        "time": "7:00 PM",
+        "place": "McGovern Centennial Gardens walkway by rocks, Hermann Park, Houston",
+        "route": "3 mi",
+        "source": "https://frontrunnershousto.wixsite.com/frhou/tuesday-run",
+        "routeLinks": []
+      },
+      {
+        "day": "Thursday",
+        "time": "7:00 PM",
+        "place": "Memorial Park restrooms, 1401 W Memorial Loop Dr, Houston",
+        "route": "3 mi loop",
+        "source": "https://frontrunnershousto.wixsite.com/frhou/thursday-run",
+        "routeLinks": []
+      },
+      {
+        "day": "Saturday",
+        "time": "8:30 AM",
+        "place": "Memorial Park restrooms, 1401 W Memorial Loop Dr, Houston",
+        "route": "3 mi loop",
+        "source": "https://frontrunnershousto.wixsite.com/frhou/saturday-run",
+        "routeLinks": []
+      }
+    ],
+    "note": "Free; visitors welcome.",
+    "schedule": "https://frontrunnershousto.wixsite.com/frhou/",
+    "checked": "2026-12-15",
+    "kind": "Front Runners"
+  },
+  {
+    "codes": [
+      "ROA"
+    ],
+    "name": "Blue Ridge Front Runners",
+    "website": "https://www.frontrunners.org/EN/clubs/us_clubs.php",
+    "directory": "https://www.frontrunners.org/EN/clubs/us_clubs.php",
+    "status": "Schedule not established",
+    "sessions": [],
+    "note": "No recurring day, time and meeting point established in this edition. Check the linked club or public contact before traveling.",
+    "checked": "2026-12-15",
+    "kind": "Front Runners"
+  },
+  {
+    "codes": [
+      "SEA"
+    ],
+    "name": "Seattle Frontrunners",
+    "website": "https://www.seattlefrontrunners.org",
+    "directory": "https://www.frontrunners.org/EN/clubs/us_clubs.php",
+    "status": "Club schedule checked",
+    "sessions": [
+      {
+        "day": "Monday",
+        "time": "6:30 PM",
+        "place": "Cal Anderson Park shelterhouse, Seattle",
+        "route": "Shorter, slower mini-run",
+        "source": "https://www.seattlefrontrunners.org/monday-night-mini-runs",
+        "routeLinks": []
+      },
+      {
+        "day": "Wednesday",
+        "time": "6:30 PM",
+        "place": "Asian Art Museum, Volunteer Park, Seattle",
+        "route": "4 mi Capitol Hill",
+        "source": "https://www.seattlefrontrunners.org/wednesday-night",
+        "routeLinks": []
+      },
+      {
+        "day": "Saturday",
+        "time": "9:15 AM",
+        "place": "Lifeguard station west of Green Lake Community Center, Seattle",
+        "route": "3, 4, 5 or 6 mi",
+        "source": "https://www.seattlefrontrunners.org/saturday-morning",
+        "routeLinks": [
+          {
+            "title": "3 mi club route",
+            "url": "https://www.strava.com/routes/3408186454174381102"
+          },
+          {
+            "title": "4 mi club route",
+            "url": "https://www.strava.com/routes/3408189702360017118"
+          },
+          {
+            "title": "6 mi club route",
+            "url": "https://www.strava.com/routes/3408184853971662700"
+          }
+        ]
+      }
+    ],
+    "note": "",
+    "schedule": "https://www.seattlefrontrunners.org/runs-walks",
+    "checked": "2026-12-15",
+    "kind": "Front Runners"
+  },
+  {
+    "codes": [
+      "GEG"
+    ],
+    "name": "Spokane Front Runners",
+    "website": "https://www.frontrunners.org/EN/clubs/index.php?club=Spokane",
+    "directory": "https://www.frontrunners.org/EN/clubs/us_clubs.php",
+    "status": "IFR chapter schedule",
+    "sessions": [
+      {
+        "day": "Saturday",
+        "time": "9:00 AM",
+        "place": "1030 W Summit Pkwy, Spokane",
+        "route": "",
+        "source": "https://www.frontrunners.org/EN/clubs/index.php?club=Spokane",
+        "routeLinks": []
+      }
+    ],
+    "note": "Official season March–October; unofficial winter meetups, confirm first.",
+    "checked": "2026-12-15",
+    "kind": "Front Runners",
+    "schedule": "https://www.frontrunners.org/EN/clubs/index.php?club=Spokane"
+  },
+  {
+    "codes": [
+      "MKE"
+    ],
+    "name": "Milwaukee FrontRunners and FrontWalkers",
+    "website": "https://www.frontrunners.org/EN/clubs/index.php?club=Milwaukee",
+    "directory": "https://www.frontrunners.org/EN/clubs/us_clubs.php",
+    "status": "IFR chapter schedule",
+    "sessions": [
+      {
+        "day": "Saturday",
+        "time": "9:00 AM",
+        "place": "Water tower at E North Ave and N Terrace Ave, Milwaukee",
+        "route": "35 minute lakefront run/walk",
+        "source": "https://www.frontrunners.org/EN/clubs/index.php?club=Milwaukee",
+        "routeLinks": []
+      }
+    ],
+    "note": "Confirm the latest schedule with the club before traveling.",
+    "checked": "2026-12-15",
+    "kind": "Front Runners",
+    "schedule": "https://www.frontrunners.org/EN/clubs/index.php?club=Milwaukee"
+  },
+  {
+    "codes": [
+      "EZE"
+    ],
+    "name": "Dogos Running",
+    "website": "https://www.frontrunners.org/EN/clubs/index.php?club=Dogos",
+    "directory": "https://www.frontrunners.org/EN/clubs/intl_clubs.php",
+    "status": "IFR chapter schedule",
+    "sessions": [
+      {
+        "day": "Wednesday",
+        "time": "7:00 PM",
+        "place": "Lago del Rosedal, Palermo, Buenos Aires",
+        "route": "",
+        "source": "https://www.frontrunners.org/EN/clubs/index.php?club=Dogos",
+        "routeLinks": []
+      },
+      {
+        "day": "Friday",
+        "time": "7:00 PM",
+        "place": "Lago del Rosedal, Palermo, Buenos Aires",
+        "route": "",
+        "source": "https://www.frontrunners.org/EN/clubs/index.php?club=Dogos",
+        "routeLinks": []
+      }
+    ],
+    "note": "Confirm the latest schedule with the club before traveling.",
+    "checked": "2026-12-15",
+    "kind": "IFR-listed affiliated club",
+    "schedule": "https://www.frontrunners.org/EN/clubs/index.php?club=Dogos"
+  },
+  {
+    "codes": [
+      "SYD"
+    ],
+    "name": "Sydney Frontrunners",
+    "website": "https://www.sydneyfrontrunners.org",
+    "directory": "https://www.frontrunners.org/EN/clubs/intl_clubs.php",
+    "status": "Club schedule checked",
+    "sessions": [
+      {
+        "day": "Saturday",
+        "time": "8:00 AM summer / 8:30 AM winter",
+        "place": "Duck Pond opposite Spruce Goose coffee cart, Centennial Park, Sydney",
+        "route": "5 or 8 km",
+        "source": "https://www.sydneyfrontrunners.org/saturday-8km-run-2/",
+        "routeLinks": []
+      },
+      {
+        "day": "Saturday",
+        "time": "7:30 AM summer / 8:00 AM winter",
+        "place": "Duck Pond, Centennial Park, Sydney",
+        "route": "12 km to Bronte Beach and back",
+        "source": "https://www.sydneyfrontrunners.org/classes/28508",
+        "routeLinks": []
+      }
+    ],
+    "note": "",
+    "schedule": "https://www.sydneyfrontrunners.org/our-runs-2",
+    "checked": "2026-12-15",
+    "kind": "Front Runners"
+  },
+  {
+    "codes": [
+      "BNE"
+    ],
+    "name": "Brisbane Frontrunners",
+    "website": "https://www.brisbanefrontrunners.org.au",
+    "directory": "https://www.frontrunners.org/EN/clubs/intl_clubs.php",
+    "status": "Secondary schedule lead",
+    "sessions": [
+      {
+        "day": "Monday",
+        "time": "5:45 PM meet; 6:00 PM run",
+        "place": "Captain Burke Park, 117 Holman St, Kangaroo Point, Brisbane",
+        "route": "",
+        "source": "https://www.before6.com.au/run-clubs/brisbane/brisbane-frontrunners/",
+        "routeLinks": []
+      },
+      {
+        "day": "Thursday",
+        "time": "5:45 PM meet; 6:00 PM run",
+        "place": "Captain Burke Park, 117 Holman St, Kangaroo Point, Brisbane",
+        "route": "",
+        "source": "https://www.before6.com.au/run-clubs/brisbane/brisbane-frontrunners/",
+        "routeLinks": []
+      }
+    ],
+    "note": "Club schedule corroborated by secondary source; official website linked.",
+    "checked": "2026-12-15",
+    "kind": "Front Runners",
+    "schedule": "https://www.before6.com.au/run-clubs/brisbane/brisbane-frontrunners/"
+  },
+  {
+    "codes": [
+      "ADL"
+    ],
+    "name": "Adelaide Frontrunners",
+    "website": "https://www.runningsa.com.au/find-a-running-group-here",
+    "directory": "https://www.frontrunners.org/EN/clubs/intl_clubs.php",
+    "status": "Secondary schedule lead",
+    "sessions": [
+      {
+        "day": "Wednesday",
+        "time": "6:00 AM",
+        "place": "Rotating: Loxley, 20 The Parade W, Kent Town; The RUNHÔUSE, 38 Charles St, Norwood, Adelaide",
+        "route": "",
+        "source": "https://www.runningsa.com.au/find-a-running-group-here",
+        "routeLinks": []
+      },
+      {
+        "day": "Saturday",
+        "time": "8:00 AM",
+        "place": "Check club for exact Saturday meeting point, Adelaide",
+        "route": "",
+        "source": "https://www.runningsa.com.au/find-a-running-group-here",
+        "routeLinks": []
+      }
+    ],
+    "note": "Running SA directory; Saturday meeting point not established.",
+    "checked": "2026-12-15",
+    "kind": "Front Runners",
+    "schedule": "https://www.runningsa.com.au/find-a-running-group-here"
+  },
+  {
+    "codes": [
+      "MEL"
+    ],
+    "name": "Melbourne Frontrunners",
+    "website": "https://melbournefrontrunners.com.au",
+    "directory": "https://www.frontrunners.org/EN/clubs/intl_clubs.php",
+    "status": "Club schedule checked",
+    "sessions": [
+      {
+        "day": "Tuesday",
+        "time": "06:30",
+        "place": "Pillars of Wisdom, The Tan, Melbourne",
+        "route": "",
+        "source": "https://melbournefrontrunners.com.au/",
+        "routeLinks": []
+      },
+      {
+        "day": "Tuesday",
+        "time": "18:30",
+        "place": "Princes Park Fitness Station 3, Melbourne",
+        "route": "",
+        "source": "https://melbournefrontrunners.com.au/",
+        "routeLinks": []
+      },
+      {
+        "day": "Wednesday",
+        "time": "18:30",
+        "place": "Pillars of Wisdom, The Tan, Melbourne",
+        "route": "",
+        "source": "https://melbournefrontrunners.com.au/",
+        "routeLinks": []
+      },
+      {
+        "day": "Thursday",
+        "time": "19:00",
+        "place": "Footscray Wharf, Melbourne",
+        "route": "",
+        "source": "https://melbournefrontrunners.com.au/",
+        "routeLinks": []
+      },
+      {
+        "day": "Saturday",
+        "time": "08:30",
+        "place": "Observatory Gate Lodge, The Tan, Melbourne",
+        "route": "",
+        "source": "https://melbournefrontrunners.com.au/",
+        "routeLinks": []
+      },
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "place": "Footscray Wharf, Melbourne",
+        "route": "",
+        "source": "https://melbournefrontrunners.com.au/",
+        "routeLinks": []
+      },
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "place": "Princes Park, Melbourne",
+        "route": "",
+        "source": "https://melbournefrontrunners.com.au/",
+        "routeLinks": []
+      },
+      {
+        "day": "Sunday",
+        "time": "08:30",
+        "place": "Coot Picnic Area, Albert Park, Melbourne",
+        "route": "",
+        "source": "https://melbournefrontrunners.com.au/",
+        "routeLinks": []
+      }
+    ],
+    "note": "",
+    "schedule": "https://melbournefrontrunners.com.au/",
+    "checked": "2026-12-15",
+    "kind": "Front Runners"
+  },
+  {
+    "codes": [
+      "BRU"
+    ],
+    "name": "Brussels Gay Sports",
+    "website": "https://www.bgs.org",
+    "directory": "https://www.frontrunners.org/EN/clubs/intl_clubs.php",
+    "status": "Club schedule checked",
+    "sessions": [
+      {
+        "day": "Wednesday",
+        "time": "7:30 PM",
+        "place": "Parc de Bruxelles gate opposite Royal Palace, Brussels",
+        "route": "",
+        "source": "https://www.bgs.org/en/activities/running/",
+        "routeLinks": []
+      },
+      {
+        "day": "Saturday",
+        "time": "9:30 AM",
+        "place": "Sonian Forest entrance below Centre Adeps viaduct, Brussels",
+        "route": "",
+        "source": "https://www.bgs.org/en/activities/running/",
+        "routeLinks": []
+      }
+    ],
+    "note": "Contact coordinator before joining; locations sometimes rotate.",
+    "checked": "2026-12-15",
+    "kind": "IFR-listed affiliated club",
+    "schedule": "https://www.bgs.org/en/activities/running/"
+  },
+  {
+    "codes": [
+      "YYC"
+    ],
+    "name": "Calgary Frontrunners Club",
+    "website": "https://calgaryfrontrunners.wordpress.com",
+    "directory": "https://www.frontrunners.org/EN/clubs/intl_clubs.php",
+    "status": "Club schedule checked",
+    "sessions": [
+      {
+        "day": "Wednesday",
+        "time": "5:30 PM",
+        "place": "Brooklynn’s Cafe, Eau Claire Athletic Club, Calgary",
+        "route": "River pathways, route varies",
+        "source": "https://calgaryfrontrunners.wordpress.com/saturday-runs/",
+        "routeLinks": []
+      },
+      {
+        "day": "Saturday",
+        "time": "9:00 AM",
+        "place": "Brooklynn’s Cafe, Eau Claire Athletic Club, Calgary",
+        "route": "River pathways, route varies",
+        "source": "https://calgaryfrontrunners.wordpress.com/saturday-runs/",
+        "routeLinks": []
+      }
+    ],
+    "note": "Confirm the latest schedule with the club before traveling.",
+    "checked": "2026-12-15",
+    "kind": "Front Runners",
+    "schedule": "https://calgaryfrontrunners.wordpress.com/saturday-runs/"
+  },
+  {
+    "codes": [
+      "YVR"
+    ],
+    "name": "Vancouver Frontrunners",
+    "website": "https://www.vancouverfrontrunners.org",
+    "directory": "https://www.frontrunners.org/EN/clubs/intl_clubs.php",
+    "status": "Club schedule checked",
+    "sessions": [
+      {
+        "day": "Wednesday",
+        "time": "6:30 PM",
+        "place": "Rear courtyard, Roundhouse Community Centre, Vancouver",
+        "route": "False Creek seawall, 6 or 8–9 km",
+        "source": "https://www.vancouverfrontrunners.org/check-us-out",
+        "routeLinks": []
+      },
+      {
+        "day": "Saturday",
+        "time": "9:00 AM",
+        "place": "Brockton Oval Fieldhouse, Stanley Park, Vancouver",
+        "route": "6 or 8 km park trails and seawall",
+        "source": "https://www.vancouverfrontrunners.org/check-us-out",
+        "routeLinks": []
+      }
+    ],
+    "note": "Visitors welcome; maps on club schedule.",
+    "schedule": "https://www.vancouverfrontrunners.org/check-us-out",
+    "checked": "2026-12-15",
+    "kind": "Front Runners"
+  },
+  {
+    "codes": [
+      "YHZ"
+    ],
+    "name": "Halifax Frontrunners",
+    "website": "https://frontrunners.org/FR/clubs/index.php?club=Halifax",
+    "directory": "https://www.frontrunners.org/EN/clubs/intl_clubs.php",
+    "status": "IFR chapter schedule",
+    "sessions": [
+      {
+        "day": "Saturday",
+        "time": "9:30 AM",
+        "place": "Halifax Public Gardens main gate, Spring Garden Rd and South Park St",
+        "route": "7–10 km",
+        "source": "https://frontrunners.org/FR/clubs/index.php?club=Halifax",
+        "routeLinks": []
+      }
+    ],
+    "note": "Confirm the latest schedule with the club before traveling.",
+    "checked": "2026-12-15",
+    "kind": "Front Runners",
+    "schedule": "https://frontrunners.org/FR/clubs/index.php?club=Halifax"
+  },
+  {
+    "codes": [
+      "YWG"
+    ],
+    "name": "Winnipeg Frontrunners",
+    "website": "https://outtherewinnipeg.squarespace.com",
+    "directory": "https://www.frontrunners.org/EN/clubs/intl_clubs.php",
+    "status": "Secondary schedule lead",
+    "sessions": [
+      {
+        "day": "Saturday",
+        "time": "9:00 AM",
+        "place": "The Forks Market near Neon Cone, 1 Forks Market Rd, Winnipeg",
+        "route": "",
+        "source": "https://therunningdirectory.ca/runclubs/winnipeg-frontrunners",
+        "routeLinks": []
+      }
+    ],
+    "note": "Secondary directory; confirm with Out There Winnipeg.",
+    "checked": "2026-12-15",
+    "kind": "Front Runners",
+    "schedule": "https://therunningdirectory.ca/runclubs/winnipeg-frontrunners"
+  },
+  {
+    "codes": [
+      "YYT"
+    ],
+    "name": "Newfoundland and Labrador Frontrunners",
+    "website": "https://www.frontrunners.org/EN/clubs/index.php?club=NewfoundlandLabrador",
+    "directory": "https://www.frontrunners.org/EN/clubs/intl_clubs.php",
+    "status": "Dormant / no recurring runs",
+    "sessions": [],
+    "note": "IFR chapter profile updated November 2026: dormant, recruiting, no regular runs.",
+    "checked": "2026-12-15",
+    "kind": "Front Runners",
+    "schedule": "https://www.frontrunners.org/EN/clubs/index.php?club=NewfoundlandLabrador"
+  },
+  {
+    "codes": [
+      "YOW"
+    ],
+    "name": "Ottawa Frontrunners",
+    "website": "https://www.ottawafrontrunners.org",
+    "directory": "https://www.frontrunners.org/EN/clubs/intl_clubs.php",
+    "status": "Club schedule checked",
+    "sessions": [
+      {
+        "day": "Tuesday",
+        "time": "6:30 PM",
+        "place": "Ottawa City Hall rear entrance, 111 Lisgar St",
+        "route": "5, 7 or 9 km",
+        "source": "https://www.ottawafrontrunners.org/en/runs/",
+        "routeLinks": []
+      },
+      {
+        "day": "Saturday",
+        "time": "9:00 AM; 9:30 AM December–April",
+        "place": "Ottawa City Hall rear entrance, 111 Lisgar St",
+        "route": "5, 7 or 9 km",
+        "source": "https://www.ottawafrontrunners.org/en/runs/",
+        "routeLinks": []
+      }
+    ],
+    "note": "Women’s Friday session may require separate confirmation; see club schedule.",
+    "checked": "2026-12-15",
+    "kind": "Front Runners",
+    "schedule": "https://www.ottawafrontrunners.org/en/runs/"
+  },
+  {
+    "codes": [
+      "YYZ"
+    ],
+    "name": "Frontrunners Toronto",
+    "website": "https://www.frontrunnerstoronto.ca",
+    "directory": "https://www.frontrunners.org/EN/clubs/intl_clubs.php",
+    "status": "Club schedule checked",
+    "sessions": [
+      {
+        "day": "Tuesday",
+        "time": "6:15 PM meet; 6:30 PM depart",
+        "place": "Barbara Hall Park, Church Street side, Toronto",
+        "route": "5, 6, 8 or 10 km",
+        "source": "https://www.frontrunnerstoronto.ca/regular-meetups",
+        "routeLinks": []
+      },
+      {
+        "day": "Wednesday",
+        "time": "6:15 PM meet; 6:30 PM depart",
+        "place": "Barbara Hall Park, Church Street side, Toronto",
+        "route": "Hill or tempo training",
+        "source": "https://www.frontrunnerstoronto.ca/regular-meetups",
+        "routeLinks": []
+      },
+      {
+        "day": "Thursday",
+        "time": "6:15 PM meet; 6:30 PM depart",
+        "place": "Barbara Hall Park, Church Street side, Toronto",
+        "route": "Rosedale / ravines",
+        "source": "https://www.frontrunnerstoronto.ca/regular-meetups",
+        "routeLinks": []
+      },
+      {
+        "day": "Saturday",
+        "time": "9:00 AM meet; 9:15 AM depart",
+        "place": "Barbara Hall Park, Church Street side, Toronto",
+        "route": "5–10 km; longer options sometimes",
+        "source": "https://www.frontrunnerstoronto.ca/regular-meetups",
+        "routeLinks": []
+      }
+    ],
+    "note": "Winter/bad weather routes avoid ravines.",
+    "schedule": "https://www.frontrunnerstoronto.ca/regular-meetups",
+    "checked": "2026-12-15",
+    "kind": "Front Runners"
+  },
+  {
+    "codes": [
+      "YUL"
+    ],
+    "name": "Les Galopins / Front Runners Montreal",
+    "website": "https://www.frontrunners.org/EN/clubs/index.php?club=Montreal",
+    "directory": "https://www.frontrunners.org/EN/clubs/intl_clubs.php",
+    "status": "IFR chapter schedule",
+    "sessions": [
+      {
+        "day": "Monday",
+        "time": "6:00 PM",
+        "place": "Mount Royal Park, start of Olmsted path beside George-Étienne Cartier monument, Montréal",
+        "route": "",
+        "source": "https://www.frontrunners.org/EN/clubs/index.php?club=Montreal",
+        "routeLinks": []
+      },
+      {
+        "day": "Saturday",
+        "time": "9:30 AM",
+        "place": "Mount Royal Park, start of Olmsted path beside George-Étienne Cartier monument, Montréal",
+        "route": "",
+        "source": "https://www.frontrunners.org/EN/clubs/index.php?club=Montreal",
+        "routeLinks": []
+      }
+    ],
+    "note": "Confirm the latest schedule with the club before traveling.",
+    "checked": "2026-12-15",
+    "kind": "Front Runners",
+    "schedule": "https://www.frontrunners.org/EN/clubs/index.php?club=Montreal"
+  },
+  {
+    "codes": [
+      "YQB"
+    ],
+    "name": "Galopins Québec (Frontrunners)",
+    "website": "https://www.frontrunners.org/EN/clubs/intl_clubs.php",
+    "directory": "https://www.frontrunners.org/EN/clubs/intl_clubs.php",
+    "status": "Schedule not established",
+    "sessions": [],
+    "note": "No recurring day, time and meeting point established in this edition. Check the linked club or public contact before traveling.",
+    "checked": "2026-12-15",
+    "kind": "Front Runners"
+  },
+  {
+    "codes": [
+      "HKG"
+    ],
+    "name": "OutRunners HK",
+    "website": "https://www.frontrunners.org/EN/clubs/index.php?club=HongKong",
+    "directory": "https://www.frontrunners.org/EN/clubs/intl_clubs.php",
+    "status": "IFR chapter schedule",
+    "sessions": [
+      {
+        "day": "Saturday",
+        "time": "Usually 9:00 AM; earlier in summer",
+        "place": "5 Bowen Road, Mid-Levels, Hong Kong",
+        "route": "Bowen Road Fitness Trail",
+        "source": "https://www.frontrunners.org/EN/clubs/index.php?club=HongKong",
+        "routeLinks": []
+      }
+    ],
+    "note": "Confirm the latest schedule with the club before traveling.",
+    "checked": "2026-12-15",
+    "kind": "IFR-listed affiliated club",
+    "schedule": "https://www.frontrunners.org/EN/clubs/index.php?club=HongKong"
+  },
+  {
+    "codes": [
+      "MRS"
+    ],
+    "name": "FrontRunners Marseille",
+    "website": "https://www.frontrunnersmarseille.org",
+    "directory": "https://www.frontrunners.org/EN/clubs/intl_clubs.php",
+    "status": "Club schedule checked",
+    "sessions": [
+      {
+        "day": "Tuesday",
+        "time": "7:30 PM",
+        "place": "City Run, Marseille; confirm meeting point",
+        "route": "",
+        "source": "https://www.frontrunnersmarseille.org/",
+        "routeLinks": []
+      },
+      {
+        "day": "Thursday",
+        "time": "7:00 PM",
+        "place": "Stade Delort, Marseille",
+        "route": "Intervals",
+        "source": "https://www.frontrunnersmarseille.org/",
+        "routeLinks": []
+      }
+    ],
+    "note": "2026–27 club timetable; Tuesday start not specified.",
+    "checked": "2026-12-15",
+    "kind": "Front Runners",
+    "schedule": "https://www.frontrunnersmarseille.org/"
+  },
+  {
+    "codes": [
+      "NCE"
+    ],
+    "name": "Front Runners de Nice",
+    "website": "https://www.frontrunnersnice.org",
+    "directory": "https://www.frontrunners.org/EN/clubs/intl_clubs.php",
+    "status": "Partial schedule",
+    "sessions": [
+      {
+        "day": "Tuesday",
+        "time": "7:30 PM",
+        "place": "Promenade des Anglais, Nice; contact club for exact meeting point",
+        "route": "",
+        "source": "https://www.sports-lgbt.fr/associations/front-runners-de-nice/",
+        "routeLinks": []
+      }
+    ],
+    "note": "French LGBT+ sports federation lists Tuesday runs; exact start not published.",
+    "checked": "2026-12-15",
+    "kind": "Front Runners",
+    "schedule": "https://www.sports-lgbt.fr/associations/front-runners-de-nice/"
+  },
+  {
+    "codes": [
+      "CDG"
+    ],
+    "name": "Front Runners de Paris",
+    "website": "https://frontrunnersparis.org",
+    "directory": "https://www.frontrunners.org/EN/clubs/intl_clubs.php",
+    "status": "Club schedule checked",
+    "sessions": [
+      {
+        "day": "Tuesday",
+        "time": "19:25",
+        "place": "Stade Élisabeth, Pailleron or Hautpoul, Paris",
+        "route": "Training; consult club for group/location",
+        "source": "https://frontrunnersparis.org/en/training-locations/",
+        "routeLinks": []
+      },
+      {
+        "day": "Thursday",
+        "time": "19:25; some groups 20:25",
+        "place": "Stade Alain-Mimoun or Stade Léo-Lagrange, Paris",
+        "route": "Training",
+        "source": "https://frontrunnersparis.org/en/training-locations/",
+        "routeLinks": []
+      },
+      {
+        "day": "Saturday / Sunday",
+        "time": "10:10",
+        "place": "Rotating Paris parks; consult current week on club site",
+        "route": "Buttes-Chaumont, Vincennes, Boulogne or Luxembourg",
+        "source": "https://frontrunnersparis.org/en/training-locations/",
+        "routeLinks": []
+      }
+    ],
+    "note": "",
+    "schedule": "https://frontrunnersparis.org/en/training-locations/",
+    "checked": "2026-12-15",
+    "kind": "Front Runners"
+  },
+  {
+    "codes": [
+      "BER"
+    ],
+    "name": "Berlin Frontrunners",
+    "website": "https://www.berlinfrontrunners.com",
+    "directory": "https://www.frontrunners.org/EN/clubs/intl_clubs.php",
+    "status": "Secondary schedule lead",
+    "sessions": [
+      {
+        "day": "Saturday",
+        "time": "14:00",
+        "place": "S-Bahn station Grunewald, Berlin",
+        "route": "Grunewald forest run",
+        "source": "https://www.runningclubsberlin.de/clubs/berlin-frontrunners",
+        "routeLinks": []
+      }
+    ],
+    "note": "Secondary directory reports this schedule; contact the club before joining. Official website schedule could not be read.",
+    "schedule": "https://www.runningclubsberlin.de/clubs/berlin-frontrunners",
+    "checked": "2026-12-15",
+    "kind": "Front Runners"
+  },
+  {
+    "codes": [
+      "FRA"
+    ],
+    "name": "Frankfurter Volleyball Verein e.V.",
+    "website": "https://www.fvv.org",
+    "directory": "https://www.frontrunners.org/EN/clubs/intl_clubs.php",
+    "status": "Club schedule checked",
+    "sessions": [
+      {
+        "day": "Wednesday",
+        "time": "6:30 PM",
+        "place": "Ignatz-Bubis-Brücke (Alter Portikus), Schöne Aussicht, Frankfurt",
+        "route": "10–11 km along the Main; east in spring/summer, west in autumn/winter",
+        "source": "https://www.fvv.org/sport/laufen/",
+        "routeLinks": []
+      },
+      {
+        "day": "Thursday",
+        "time": "6:30 PM",
+        "place": "REWE parking lot, Rüdesheimerstr 123b, Darmstadt (winter)",
+        "route": "5–10 km",
+        "source": "https://www.fvv.org/sport/laufen/",
+        "routeLinks": []
+      },
+      {
+        "day": "Thursday",
+        "time": "6:30 PM",
+        "place": "Baseball field, Mahatma-Gandhi-Strasse, Darmstadt (summer)",
+        "route": "5–10 km",
+        "source": "https://www.fvv.org/sport/laufen/",
+        "routeLinks": []
+      }
+    ],
+    "note": "Advance registration requested. Official page includes seasonal Komoot maps.",
+    "checked": "2026-12-15",
+    "kind": "IFR-listed affiliated club",
+    "schedule": "https://www.fvv.org/sport/laufen/"
+  },
+  {
+    "codes": [
+      "MUC"
+    ],
+    "name": "Team Muenchen",
+    "website": "https://www.frontrunners.org/EN/clubs/index.php?club=Munich",
+    "directory": "https://www.frontrunners.org/EN/clubs/intl_clubs.php",
+    "status": "Partial schedule",
+    "sessions": [
+      {
+        "day": "Tuesday",
+        "time": "Evening; exact time not published",
+        "place": "Isar, Munich; confirm meeting point",
+        "route": "",
+        "source": "https://www.frontrunners.org/EN/clubs/index.php?club=Munich",
+        "routeLinks": []
+      }
+    ],
+    "note": "IFR profile only gives broad time and area.",
+    "checked": "2026-12-15",
+    "kind": "IFR-listed affiliated club",
+    "schedule": "https://www.frontrunners.org/EN/clubs/index.php?club=Munich"
+  },
+  {
+    "codes": [
+      "DUB"
+    ],
+    "name": "Dublin Front Runners AC",
+    "website": "https://dublinfrontrunners.ie",
+    "directory": "https://www.frontrunners.org/EN/clubs/intl_clubs.php",
+    "status": "Club schedule checked",
+    "sessions": [
+      {
+        "day": "Monday",
+        "time": "18:45",
+        "place": "Irishtown Stadium, Dublin",
+        "route": "Track, year-round",
+        "source": "https://dublinfrontrunners.ie/home-1-2",
+        "routeLinks": []
+      },
+      {
+        "day": "Monday (spring/summer)",
+        "time": "19:00",
+        "place": "Phoenix Cricket Club, Dublin",
+        "route": "",
+        "source": "https://dublinfrontrunners.ie/home-1-2",
+        "routeLinks": []
+      },
+      {
+        "day": "Wednesday (spring/summer)",
+        "time": "19:00",
+        "place": "Magazine Fort, Dublin",
+        "route": "Intervals",
+        "source": "https://dublinfrontrunners.ie/home-1-2",
+        "routeLinks": []
+      },
+      {
+        "day": "Wednesday (autumn/winter)",
+        "time": "19:00",
+        "place": "An Garda Síochána Headquarters, Dublin",
+        "route": "",
+        "source": "https://dublinfrontrunners.ie/home-1-2",
+        "routeLinks": []
+      },
+      {
+        "day": "Saturday",
+        "time": "09:45",
+        "place": "Papal Cross car park, Phoenix Park, Dublin",
+        "route": "5, 8 or 10 km options",
+        "source": "https://dublinfrontrunners.ie/home-1-2",
+        "routeLinks": []
+      }
+    ],
+    "note": "Winter routes require hi-vis and lights.",
+    "schedule": "https://dublinfrontrunners.ie/home-1-2",
+    "checked": "2026-12-15",
+    "kind": "Front Runners"
+  },
+  {
+    "codes": [
+      "TLV"
+    ],
+    "name": "The Pink Panthers",
+    "website": "https://www.frontrunners.org/EN/clubs/index.php?club=TelAviv",
+    "directory": "https://www.frontrunners.org/EN/clubs/intl_clubs.php",
+    "status": "IFR chapter schedule",
+    "sessions": [
+      {
+        "day": "Monday",
+        "time": "8:00 PM",
+        "place": "Tel Aviv University sports club stadium",
+        "route": "Technique",
+        "source": "https://www.frontrunners.org/EN/clubs/index.php?club=TelAviv",
+        "routeLinks": []
+      },
+      {
+        "day": "Wednesday",
+        "time": "8:00 PM",
+        "place": "Tel Aviv University sports club stadium",
+        "route": "Fartlek",
+        "source": "https://www.frontrunners.org/EN/clubs/index.php?club=TelAviv",
+        "routeLinks": []
+      },
+      {
+        "day": "Saturday",
+        "time": "8:00 AM",
+        "place": "Rotating trail location; contact club",
+        "route": "",
+        "source": "https://www.frontrunners.org/EN/clubs/index.php?club=TelAviv",
+        "routeLinks": []
+      }
+    ],
+    "note": "Confirm the latest schedule with the club before traveling.",
+    "checked": "2026-12-15",
+    "kind": "IFR-listed affiliated club",
+    "schedule": "https://www.frontrunners.org/EN/clubs/index.php?club=TelAviv"
+  },
+  {
+    "codes": [
+      "MXP"
+    ],
+    "name": "Front Runners Milano",
+    "website": "https://www.frontrunners.org/EN/clubs/index.php?club=Milano",
+    "directory": "https://www.frontrunners.org/EN/clubs/intl_clubs.php",
+    "status": "IFR chapter schedule",
+    "sessions": [
+      {
+        "day": "Wednesday",
+        "time": "7:15 or 7:45 PM; confirm",
+        "place": "Giuriati Sports Center, Milan",
+        "route": "",
+        "source": "https://www.frontrunners.org/EN/clubs/index.php?club=Milano",
+        "routeLinks": []
+      }
+    ],
+    "note": "IFR profile has conflicting start times; email club to confirm the run is happening.",
+    "checked": "2026-12-15",
+    "kind": "Front Runners",
+    "schedule": "https://www.frontrunners.org/EN/clubs/index.php?club=Milano"
+  },
+  {
+    "codes": [
+      "HND",
+      "NRT"
+    ],
+    "name": "Tokyo Front Runners",
+    "website": "https://www.tokyofrontrunners.org/home",
+    "directory": "https://www.frontrunners.org/EN/clubs/intl_clubs.php",
+    "status": "Club schedule checked",
+    "sessions": [
+      {
+        "day": "Saturday (first and third of month)",
+        "time": "9:00 AM",
+        "place": "Clock tower at Harajuku entrance, Yoyogi Park, Tokyo",
+        "route": "3–4 laps of about 1.6 km each",
+        "source": "https://www.tokyofrontrunners.org/home",
+        "routeLinks": []
+      }
+    ],
+    "note": "Check Instagram or LINE for weather changes.",
+    "schedule": "https://www.tokyofrontrunners.org/home",
+    "checked": "2026-12-15",
+    "kind": "Front Runners"
+  },
+  {
+    "codes": [
+      "GDL"
+    ],
+    "name": "Unicornios GDL Running Team",
+    "website": "https://www.frontrunners.org/EN/clubs/index.php?club=Guadalajara",
+    "directory": "https://www.frontrunners.org/EN/clubs/intl_clubs.php",
+    "status": "IFR chapter schedule",
+    "sessions": [
+      {
+        "day": "Thursday",
+        "time": "7:30 PM",
+        "place": "Polideportivo López Mateos, Av. Cristóbal Colón 2189, Guadalajara",
+        "route": "",
+        "source": "https://www.frontrunners.org/EN/clubs/index.php?club=Guadalajara",
+        "routeLinks": []
+      }
+    ],
+    "note": "Confirm the latest schedule with the club before traveling.",
+    "checked": "2026-12-15",
+    "kind": "IFR-listed affiliated club",
+    "schedule": "https://www.frontrunners.org/EN/clubs/index.php?club=Guadalajara"
+  },
+  {
+    "codes": [
+      "MEX"
+    ],
+    "name": "G·Running",
+    "website": "https://www.frontrunners.org/EN/clubs/index.php?club=MexicoCity",
+    "directory": "https://www.frontrunners.org/EN/clubs/intl_clubs.php",
+    "status": "IFR chapter schedule",
+    "sessions": [
+      {
+        "day": "Sunday",
+        "time": "8:00 AM",
+        "place": "Paseo de la Reforma, Mexico City; confirm exact start",
+        "route": "",
+        "source": "https://www.frontrunners.org/EN/clubs/index.php?club=MexicoCity",
+        "routeLinks": []
+      }
+    ],
+    "note": "Monthly alternate routes.",
+    "checked": "2026-12-15",
+    "kind": "IFR-listed affiliated club",
+    "schedule": "https://www.frontrunners.org/EN/clubs/index.php?club=MexicoCity"
+  },
+  {
+    "codes": [
+      "QRO"
+    ],
+    "name": "Querétaro Frontrunners",
+    "website": "https://www.frontrunners.org/EN/clubs/index.php?club=PridePacers",
+    "directory": "https://www.frontrunners.org/EN/clubs/intl_clubs.php",
+    "status": "IFR chapter schedule",
+    "sessions": [
+      {
+        "day": "Thursday",
+        "time": "7:00 PM",
+        "place": "Parque Carretas, Querétaro",
+        "route": "",
+        "source": "https://www.frontrunners.org/EN/clubs/index.php?club=PridePacers",
+        "routeLinks": []
+      },
+      {
+        "day": "Saturday",
+        "time": "7:00 AM",
+        "place": "Parque Querétaro 2000, Querétaro",
+        "route": "",
+        "source": "https://www.frontrunners.org/EN/clubs/index.php?club=PridePacers",
+        "routeLinks": []
+      }
+    ],
+    "note": "Confirm the latest schedule with the club before traveling.",
+    "checked": "2026-12-15",
+    "kind": "Front Runners",
+    "schedule": "https://www.frontrunners.org/EN/clubs/index.php?club=PridePacers"
+  },
+  {
+    "codes": [
+      "PVR"
+    ],
+    "name": "Puerto Vallarta Frontrunners",
+    "website": "https://www.frontrunners.org/EN/clubs/index.php?club=PuertoVallarta",
+    "directory": "https://www.frontrunners.org/EN/clubs/intl_clubs.php",
+    "status": "IFR chapter schedule",
+    "sessions": [
+      {
+        "day": "Saturday",
+        "time": "9:00 AM January–May",
+        "place": "Los Arcos on Malecón, in front of Museo Naval, Puerto Vallarta",
+        "route": "5 km",
+        "source": "https://www.frontrunners.org/EN/clubs/index.php?club=PuertoVallarta",
+        "routeLinks": []
+      }
+    ],
+    "note": "High season January through Pride week in May.",
+    "checked": "2026-12-15",
+    "kind": "Front Runners",
+    "schedule": "https://www.frontrunners.org/EN/clubs/index.php?club=PuertoVallarta"
+  },
+  {
+    "codes": [
+      "AMS"
+    ],
+    "name": "Rainbow Athletics - Frontrunners Amsterdam",
+    "website": "https://www.rainbowathletics.amsterdam",
+    "directory": "https://www.frontrunners.org/EN/clubs/intl_clubs.php",
+    "status": "Club schedule checked",
+    "sessions": [
+      {
+        "day": "Wednesday",
+        "time": "19:15",
+        "place": "Sportpark de Meer, Amsterdam East",
+        "route": "Coached middle-distance intervals and endurance",
+        "source": "https://www.rainbowathletics.amsterdam/faq.html",
+        "routeLinks": []
+      },
+      {
+        "day": "Friday",
+        "time": "19:00",
+        "place": "Olympic Stadium, Amsterdam",
+        "route": "Technique and strength training",
+        "source": "https://www.rainbowathletics.amsterdam/faq.html",
+        "routeLinks": []
+      }
+    ],
+    "note": "Contact club about joining; expects ability to run 5 km.",
+    "schedule": "https://www.rainbowathletics.amsterdam/faq.html",
+    "checked": "2026-12-15",
+    "kind": "Front Runners"
+  },
+  {
+    "codes": [
+      "CEB"
+    ],
+    "name": "Cebu Frontrunners",
+    "website": "https://www.frontrunners.org/EN/clubs/index.php?club=Cebu",
+    "directory": "https://www.frontrunners.org/EN/clubs/intl_clubs.php",
+    "status": "IFR chapter schedule",
+    "sessions": [
+      {
+        "day": "Sunday",
+        "time": "5:30 PM",
+        "place": "Cap Daily Cafe, Cebu Business Park, Cebu",
+        "route": "",
+        "source": "https://www.frontrunners.org/EN/clubs/index.php?club=Cebu",
+        "routeLinks": []
+      }
+    ],
+    "note": "Confirm the latest schedule with the club before traveling.",
+    "checked": "2026-12-15",
+    "kind": "Front Runners",
+    "schedule": "https://www.frontrunners.org/EN/clubs/index.php?club=Cebu"
+  },
+  {
+    "codes": [
+      "MNL"
+    ],
+    "name": "Manila Frontrunners",
+    "website": "https://www.frontrunners.org/EN/clubs/index.php?club=Manila",
+    "directory": "https://www.frontrunners.org/EN/clubs/intl_clubs.php",
+    "status": "IFR chapter schedule",
+    "sessions": [
+      {
+        "day": "Sunday",
+        "time": "5:30 PM",
+        "place": "Rotating: UP Diliman, Bridgetowne, Greenfield District or BGC, Metro Manila",
+        "route": "",
+        "source": "https://www.frontrunners.org/EN/clubs/index.php?club=Manila",
+        "routeLinks": []
+      }
+    ],
+    "note": "Weekly meeting point announced via club social channels.",
+    "checked": "2026-12-15",
+    "kind": "Front Runners",
+    "schedule": "https://www.frontrunners.org/EN/clubs/index.php?club=Manila"
+  },
+  {
+    "codes": [
+      "SIN"
+    ],
+    "name": "Singapore Frontrunners",
+    "website": "https://sgfrontrunners.blogspot.com",
+    "directory": "https://www.frontrunners.org/EN/clubs/intl_clubs.php",
+    "status": "Partial schedule",
+    "sessions": [
+      {
+        "day": "Thursday",
+        "time": "Evening; check weekly calendar",
+        "place": "Singapore Sports Hub vicinity",
+        "route": "",
+        "source": "https://sgfrontrunners.blogspot.com/",
+        "routeLinks": []
+      },
+      {
+        "day": "Saturday",
+        "time": "Morning; check weekly calendar",
+        "place": "Rotating locations across Singapore",
+        "route": "",
+        "source": "https://sgfrontrunners.blogspot.com/",
+        "routeLinks": []
+      }
+    ],
+    "note": "Official club page links to weekly schedule.",
+    "checked": "2026-12-15",
+    "kind": "Front Runners",
+    "schedule": "https://sgfrontrunners.blogspot.com/"
+  },
+  {
+    "codes": [
+      "LJU"
+    ],
+    "name": "Frontrunners Slovenija",
+    "website": "https://frontrunnersslovenia.wixsite.com",
+    "directory": "https://www.frontrunners.org/EN/clubs/intl_clubs.php",
+    "status": "No fixed local schedule",
+    "sessions": [],
+    "note": "Club holds occasional Ljubljana events; regular activity is in Maribor. Check club event listings for dates and meeting points.",
+    "checked": "2026-12-15",
+    "kind": "Front Runners",
+    "schedule": "https://frontrunnersslovenia.wixsite.com/frslo/about"
+  },
+  {
+    "codes": [
+      "CPT"
+    ],
+    "name": "Cape Town Frontrunners",
+    "website": "https://www.frontrunners.org/EN/clubs/index.php?club=CapeTown",
+    "directory": "https://www.frontrunners.org/EN/clubs/intl_clubs.php",
+    "status": "IFR chapter schedule",
+    "sessions": [
+      {
+        "day": "Wednesday",
+        "time": "6:30 PM",
+        "place": "Mouille Point Lighthouse, Cape Town",
+        "route": "",
+        "source": "https://www.frontrunners.org/EN/clubs/index.php?club=CapeTown",
+        "routeLinks": []
+      }
+    ],
+    "note": "Confirm the latest schedule with the club before traveling.",
+    "checked": "2026-12-15",
+    "kind": "Front Runners",
+    "schedule": "https://www.frontrunners.org/EN/clubs/index.php?club=CapeTown"
+  },
+  {
+    "codes": [
+      "BCN"
+    ],
+    "name": "Panteres Grogues Running",
+    "website": "https://www.panteresgrogues.org",
+    "directory": "https://www.frontrunners.org/EN/clubs/intl_clubs.php",
+    "status": "Club schedule checked",
+    "sessions": [
+      {
+        "day": "Monday",
+        "time": "7:30 PM",
+        "place": "Arc de Triomf, Barcelona",
+        "route": "Beach route",
+        "source": "https://www.panteresgrogues.org/en/running-3/",
+        "routeLinks": []
+      },
+      {
+        "day": "Wednesday",
+        "time": "7:30 PM",
+        "place": "CaixaForum, Montjuïc, Barcelona",
+        "route": "Montjuïc route",
+        "source": "https://www.panteresgrogues.org/en/running-3/",
+        "routeLinks": []
+      }
+    ],
+    "note": "Reserve a trial with the running section. Dedicated running page lists 19:30; confirm as general homepage differs.",
+    "checked": "2026-12-15",
+    "kind": "IFR-listed affiliated club",
+    "schedule": "https://www.panteresgrogues.org/en/running-3/"
+  },
+  {
+    "codes": [
+      "MAD"
+    ],
+    "name": "GMadrid Sports",
+    "website": "https://www.gmadridsports.com",
+    "directory": "https://www.frontrunners.org/EN/clubs/intl_clubs.php",
+    "status": "Schedule not established",
+    "sessions": [],
+    "note": "No recurring day, time and meeting point established in this edition. Check the linked club or public contact before traveling.",
+    "checked": "2026-12-15",
+    "kind": "IFR-listed affiliated club"
+  },
+  {
+    "codes": [
+      "VLC"
+    ],
+    "name": "Club Deportivo LGTB + Samarucs Valencia",
+    "website": "https://www.samarucs.org",
+    "directory": "https://www.frontrunners.org/EN/clubs/intl_clubs.php",
+    "status": "Club schedule checked",
+    "sessions": [
+      {
+        "day": "Monday",
+        "time": "7:30–8:30 PM",
+        "place": "Palau de les Arts, Av. del Professor López Piñero 1, Valencia",
+        "route": "",
+        "source": "https://samarucs.org/es/horarios",
+        "routeLinks": []
+      },
+      {
+        "day": "Wednesday",
+        "time": "7:30–8:30 PM",
+        "place": "Palau de les Arts, Av. del Professor López Piñero 1, Valencia",
+        "route": "",
+        "source": "https://samarucs.org/es/horarios",
+        "routeLinks": []
+      }
+    ],
+    "note": "Venue: https://samarucs.org/es/deporte/running",
+    "checked": "2026-12-15",
+    "kind": "IFR-listed affiliated club",
+    "schedule": "https://samarucs.org/es/horarios"
+  },
+  {
+    "codes": [
+      "GVA"
+    ],
+    "name": "FrontRunners Geneva",
+    "website": "https://www.frontrunnersgeneva.com",
+    "directory": "https://www.frontrunners.org/EN/clubs/intl_clubs.php",
+    "status": "Club schedule checked",
+    "sessions": [
+      {
+        "day": "Tuesday",
+        "time": "6:55 PM meet; 7:00 PM run",
+        "place": "Parc des Bastions, Geneva",
+        "route": "5 km old town",
+        "source": "https://www.frontrunnersgeneva.com/",
+        "routeLinks": []
+      }
+    ],
+    "note": "Confirm the latest schedule with the club before traveling.",
+    "checked": "2026-12-15",
+    "kind": "Front Runners",
+    "schedule": "https://www.frontrunnersgeneva.com/"
+  },
+  {
+    "codes": [
+      "ZRH"
+    ],
+    "name": "Zurich Frontrunners",
+    "website": "https://www.rainbowsport.ch",
+    "directory": "https://www.frontrunners.org/EN/clubs/intl_clubs.php",
+    "status": "Club schedule checked",
+    "sessions": [
+      {
+        "day": "Tuesday",
+        "time": "7:00 PM October–April",
+        "place": "Sporthalle Bühl, Goldbrunnenstrasse 78, Zürich",
+        "route": "",
+        "source": "https://rainbowsport.ch/en/sports/running",
+        "routeLinks": []
+      },
+      {
+        "day": "Tuesday",
+        "time": "7:00 PM May–September",
+        "place": "Schule am Wasser, Am Wasser 55a, Zürich",
+        "route": "",
+        "source": "https://rainbowsport.ch/en/sports/running",
+        "routeLinks": []
+      },
+      {
+        "day": "Saturday",
+        "time": "10:00 AM; confirm weekly",
+        "place": "Sportanlage Sihlhölzli, Manessestrasse 19, Zürich",
+        "route": "",
+        "source": "https://rainbowsport.ch/en/sports/running",
+        "routeLinks": []
+      }
+    ],
+    "note": "Confirm the latest schedule with the club before traveling.",
+    "checked": "2026-12-15",
+    "kind": "Front Runners",
+    "schedule": "https://rainbowsport.ch/en/sports/running"
+  },
+  {
+    "codes": [
+      "TPE"
+    ],
+    "name": "Taipei Frontrunners / 跑跑台北",
+    "website": "https://www.frontrunners.org/EN/clubs/index.php?club=Taipei",
+    "directory": "https://www.frontrunners.org/EN/clubs/intl_clubs.php",
+    "status": "IFR chapter schedule",
+    "sessions": [
+      {
+        "day": "Wednesday",
+        "time": "7:30 PM",
+        "place": "Rotating: Rainbow Bridge, Dazhi Bridge, Chengde Bridge or Da’an Forest Park, Taipei",
+        "route": "",
+        "source": "https://www.frontrunners.org/EN/clubs/index.php?club=Taipei",
+        "routeLinks": []
+      },
+      {
+        "day": "Saturday",
+        "time": "8:00 AM May–September; 9:00 AM September–May",
+        "place": "Da’an Forest Park, Taipei",
+        "route": "",
+        "source": "https://www.frontrunners.org/EN/clubs/index.php?club=Taipei",
+        "routeLinks": []
+      }
+    ],
+    "note": "Check seasonal transition and weekly posts.",
+    "checked": "2026-12-15",
+    "kind": "Front Runners",
+    "schedule": "https://www.frontrunners.org/EN/clubs/index.php?club=Taipei"
+  },
+  {
+    "codes": [
+      "EDI"
+    ],
+    "name": "Edinburgh Frontrunners",
+    "website": "https://www.edinburghfrontrunners.org",
+    "directory": "https://www.frontrunners.org/EN/clubs/intl_clubs.php",
+    "status": "Club schedule checked",
+    "sessions": [
+      {
+        "day": "Wednesday",
+        "time": "6:30 PM",
+        "place": "Royal Commonwealth Pool, right of reception, Edinburgh",
+        "route": "6, 8 or 10 km, Holyrood area",
+        "source": "https://www.edinburghfrontrunners.org/walk-jog-run",
+        "routeLinks": []
+      },
+      {
+        "day": "Saturday",
+        "time": "10:00 AM",
+        "place": "Inverleith Park flagpole overlooking boating pond, Edinburgh",
+        "route": "6, 8 or 10 km, north Edinburgh paths",
+        "source": "https://www.edinburghfrontrunners.org/walk-jog-run",
+        "routeLinks": []
+      }
+    ],
+    "note": "Visitors must register before sessions.",
+    "checked": "2026-12-15",
+    "kind": "Front Runners",
+    "schedule": "https://www.edinburghfrontrunners.org/walk-jog-run"
+  },
+  {
+    "codes": [
+      "GLA"
+    ],
+    "name": "Glasgow FrontRunners",
+    "website": "https://glasgowfrontrunners.org",
+    "directory": "https://www.frontrunners.org/EN/clubs/intl_clubs.php",
+    "status": "Club schedule checked",
+    "sessions": [
+      {
+        "day": "Thursday",
+        "time": "6:15 PM meet; 6:30 PM run",
+        "place": "ARC, Glasgow Caledonian University",
+        "route": "5, 7.5 or 10 km",
+        "source": "https://glasgowfrontrunners.squarespace.com/weekly-runs",
+        "routeLinks": []
+      },
+      {
+        "day": "Sunday",
+        "time": "10:30 AM meet; 10:45 AM run",
+        "place": "ARC, Glasgow Caledonian University",
+        "route": "5–15 km; longer sessions may start 9:30 AM",
+        "source": "https://glasgowfrontrunners.squarespace.com/weekly-runs",
+        "routeLinks": []
+      }
+    ],
+    "note": "Confirm the latest schedule with the club before traveling.",
+    "checked": "2026-12-15",
+    "kind": "Front Runners",
+    "schedule": "https://glasgowfrontrunners.squarespace.com/weekly-runs"
+  },
+  {
+    "codes": [
+      "LHR"
+    ],
+    "name": "London Frontrunners",
+    "website": "https://londonfrontrunners.org",
+    "directory": "https://www.frontrunners.org/EN/clubs/intl_clubs.php",
+    "status": "Club schedule checked",
+    "sessions": [
+      {
+        "day": "Saturday",
+        "time": "9:50 AM meet; 10:00 AM run",
+        "place": "Little Venice Sports Centre, London",
+        "route": "Hyde Park and Kensington Gardens, 8 or 10 km",
+        "source": "https://londonfrontrunners.org/saturday/",
+        "routeLinks": []
+      },
+      {
+        "day": "Monday",
+        "time": "See club page",
+        "place": "Elephant & Castle, London",
+        "route": "8–13 km",
+        "source": "https://londonfrontrunners.org/run/",
+        "routeLinks": []
+      },
+      {
+        "day": "Wednesday",
+        "time": "See club page",
+        "place": "Regent’s Park, London",
+        "route": "8 km",
+        "source": "https://londonfrontrunners.org/run/",
+        "routeLinks": []
+      },
+      {
+        "day": "Wednesday",
+        "time": "See club page",
+        "place": "Greenwich, London",
+        "route": "5–10 km",
+        "source": "https://londonfrontrunners.org/run/",
+        "routeLinks": []
+      },
+      {
+        "day": "Thursday",
+        "time": "See club page",
+        "place": "Clapham, London",
+        "route": "5–10 km",
+        "source": "https://londonfrontrunners.org/run/",
+        "routeLinks": []
+      },
+      {
+        "day": "Saturday",
+        "time": "See club page",
+        "place": "Victoria Park, London",
+        "route": "5–10 km",
+        "source": "https://londonfrontrunners.org/run/",
+        "routeLinks": []
+      },
+      {
+        "day": "Saturday",
+        "time": "See club page",
+        "place": "Long run; check current start",
+        "route": "16+ km",
+        "source": "https://londonfrontrunners.org/run/",
+        "routeLinks": []
+      }
+    ],
+    "note": "Holiday pause announced; activities resume January 4, 2027. Confirm meeting site.",
+    "schedule": "https://londonfrontrunners.org/run/",
+    "checked": "2026-12-15",
+    "kind": "Front Runners"
+  }
+]
