@@ -1,0 +1,500 @@
+{
+  "version": 1,
+  "records": {
+    "FCO": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rom_(IT),_Kolosseum_--_2024_--_0610.jpg",
+      "author": "Anil Öztas",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "caption": "Rome — destination reference",
+      "city": "Rome",
+      "country": "Italy",
+      "airports": [
+        "FCO"
+      ],
+      "status": "ready",
+      "hero_path": "photos/fco/hero.jpg",
+      "thumb_path": "photos/fco/thumb.jpg"
+    },
+    "IAH": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Texas_medical_center.jpg",
+      "author": "Katie Haugland Brown",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "caption": "Houston — destination reference",
+      "city": "Houston",
+      "country": "United States",
+      "airports": [
+        "IAH"
+      ],
+      "status": "ready",
+      "hero_path": "photos/iah/hero.jpg",
+      "thumb_path": "photos/iah/thumb.jpg"
+    },
+    "AMS": {
+      "airports": [
+        "AMS"
+      ],
+      "status": "review",
+      "attempts": 1,
+      "error": "File exceeds size limit"
+    },
+    "SFO": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_as_seen_from_Battery_East.jpg",
+      "author": "Frank Schulenburg",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "San Francisco — destination reference",
+      "city": "San Francisco",
+      "country": "United States",
+      "airports": [
+        "SFO"
+      ],
+      "status": "ready",
+      "hero_path": "photos/sfo/hero.jpg",
+      "thumb_path": "photos/sfo/thumb.jpg"
+    },
+    "HNL": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:2022_Views_from_Diamond_Head_02.jpg",
+      "author": "Farragutful",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "Honolulu — destination reference",
+      "city": "Honolulu",
+      "country": "United States",
+      "airports": [
+        "HNL"
+      ],
+      "status": "ready",
+      "hero_path": "photos/hnl/hero.jpg",
+      "thumb_path": "photos/hnl/thumb.jpg"
+    },
+    "BER": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Museumsinsel_Berlin_Juli_2021_1_(cropped)_b.jpg",
+      "author": "File:Museumsinsel Berlin Juli 2021 1 (cropped).jpg : Kasa Fue derivative work: Georgfotoart",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "Berlin — destination reference",
+      "city": "Berlin",
+      "country": "Germany",
+      "airports": [
+        "BER"
+      ],
+      "status": "ready",
+      "hero_path": "photos/ber/hero.jpg",
+      "thumb_path": "photos/ber/thumb.jpg"
+    },
+    "CDG": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques,_Paris_ao%C3%BBt_2014_(2).jpg",
+      "author": "Yann Caradec from Paris, France",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "caption": "Paris — destination reference",
+      "city": "Paris",
+      "country": "France",
+      "airports": [
+        "CDG"
+      ],
+      "status": "ready",
+      "hero_path": "photos/cdg/hero.jpg",
+      "thumb_path": "photos/cdg/thumb.jpg"
+    },
+    "LHR": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:London_Skyline_(125508655).jpeg",
+      "author": "Ilya Grigorik",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "caption": "London — destination reference",
+      "city": "London Heathrow",
+      "country": "United Kingdom",
+      "airports": [
+        "LHR"
+      ],
+      "status": "ready",
+      "hero_path": "photos/lhr/hero.jpg",
+      "thumb_path": "photos/lhr/thumb.jpg"
+    },
+    "NRT": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Skyscrapers_of_Shinjuku_2009_January.jpg",
+      "author": "Morio",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "caption": "Tokyo — destination reference",
+      "city": "Tokyo Narita",
+      "country": "Japan",
+      "airports": [
+        "NRT"
+      ],
+      "status": "ready",
+      "hero_path": "photos/nrt/hero.jpg",
+      "thumb_path": "photos/nrt/thumb.jpg"
+    },
+    "EWR": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:2025-09-12_12_24_59_Aerial_view_of_downtown_in_Newark,_Essex_County,_New_Jersey_from_an_aircraft_which_just_departed_from_Newark_Liberty_International_Airport.jpg",
+      "author": "Famartin",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "Newark, New Jersey — destination reference",
+      "city": "Newark",
+      "country": "United States",
+      "airports": [
+        "EWR"
+      ],
+      "status": "ready",
+      "hero_path": "photos/ewr/hero.jpg",
+      "thumb_path": "photos/ewr/thumb.jpg"
+    },
+    "ORD": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chicago_River_ferry_b.jpg",
+      "author": "File:Chicago River ferry.jpg : John Picken derivative work: Georgfotoart",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "caption": "Chicago — destination reference",
+      "city": "Chicago",
+      "country": "United States",
+      "airports": [
+        "ORD"
+      ],
+      "status": "ready",
+      "hero_path": "photos/ord/hero.jpg",
+      "thumb_path": "photos/ord/thumb.jpg"
+    },
+    "LAX": {
+      "airports": [
+        "LAX"
+      ],
+      "status": "review",
+      "attempts": 1,
+      "error": "Additional restrictions; review"
+    },
+    "DEN": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Denver,_Colorado_skyline_(cropped_3x5).jpg",
+      "author": "Quintin Soloviev",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "caption": "Denver — destination reference",
+      "city": "Denver",
+      "country": "United States",
+      "airports": [
+        "DEN"
+      ],
+      "status": "ready",
+      "hero_path": "photos/den/hero.jpg",
+      "thumb_path": "photos/den/thumb.jpg"
+    },
+    "IAD": {
+      "airports": [
+        "IAD"
+      ],
+      "status": "review",
+      "attempts": 1,
+      "error": "Unsuitable aspect ratio"
+    },
+    "GUM": {
+      "airports": [
+        "GUM"
+      ],
+      "status": "review",
+      "attempts": 1,
+      "error": "Additional restrictions; review"
+    },
+    "SYD": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_and_Harbour_Bridge_Dusk_(2)_2019-06-21.jpg",
+      "author": "Benh LIEU SONG ( Flickr )",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "Sydney — destination reference",
+      "city": "Sydney",
+      "country": "Australia",
+      "airports": [
+        "SYD"
+      ],
+      "status": "ready",
+      "hero_path": "photos/syd/hero.jpg",
+      "thumb_path": "photos/syd/thumb.jpg"
+    },
+    "AKL": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Auckland_skyline_-_May_2024_(2).jpg",
+      "author": "elpinto007",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "caption": "Auckland — destination reference",
+      "city": "Auckland",
+      "country": "New Zealand",
+      "airports": [
+        "AKL"
+      ],
+      "status": "ready",
+      "hero_path": "photos/akl/hero.jpg",
+      "thumb_path": "photos/akl/thumb.jpg"
+    },
+    "MEX": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sobrevuelos_CDMX_HJ2A4913_(25514321687)_(cropped).jpg",
+      "author": "Gobierno CDMX",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "caption": "Mexico City — destination reference",
+      "city": "Mexico City",
+      "country": "Mexico",
+      "airports": [
+        "MEX"
+      ],
+      "status": "ready",
+      "hero_path": "photos/mex/hero.jpg",
+      "thumb_path": "photos/mex/thumb.jpg"
+    },
+    "SIN": {
+      "airports": [
+        "SIN"
+      ],
+      "status": "review",
+      "attempts": 1,
+      "error": "Additional restrictions; review"
+    },
+    "HKG": {
+      "airports": [
+        "HKG"
+      ],
+      "status": "review",
+      "attempts": 1,
+      "error": "Additional restrictions; review"
+    },
+    "BCN": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Evening_light_over_Barcelona.jpg",
+      "author": "M McBey",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "caption": "Barcelona — destination reference",
+      "city": "Barcelona",
+      "country": "Spain",
+      "airports": [
+        "BCN"
+      ],
+      "status": "ready",
+      "hero_path": "photos/bcn/hero.jpg",
+      "thumb_path": "photos/bcn/thumb.jpg"
+    },
+    "DUB": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dublin_-_aerial_-_2025-07-07_01.jpg",
+      "author": "瑞丽江的河水",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "Dublin — destination reference",
+      "city": "Dublin",
+      "country": "Ireland",
+      "airports": [
+        "DUB"
+      ],
+      "status": "ready",
+      "hero_path": "photos/dub/hero.jpg",
+      "thumb_path": "photos/dub/thumb.jpg"
+    },
+    "LIS": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lisbon_(36831596786)_(cropped).jpg",
+      "author": "Deensel",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "caption": "Lisbon — destination reference",
+      "city": "Lisbon",
+      "country": "Portugal",
+      "airports": [
+        "LIS"
+      ],
+      "status": "ready",
+      "hero_path": "photos/lis/hero.jpg",
+      "thumb_path": "photos/lis/thumb.jpg"
+    },
+    "YVR": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Skyline_of_Vancouver,_Canada.jpg",
+      "author": "Quintin Soloviev",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "caption": "Vancouver — destination reference",
+      "city": "Vancouver",
+      "country": "Canada",
+      "airports": [
+        "YVR"
+      ],
+      "status": "ready",
+      "hero_path": "photos/yvr/hero.jpg",
+      "thumb_path": "photos/yvr/thumb.jpg"
+    },
+    "ABE": {
+      "airports": [
+        "ABE"
+      ],
+      "status": "review",
+      "attempts": 1,
+      "error": "No matching freely illustrated city article; review"
+    },
+    "ABI": {
+      "airports": [
+        "ABI"
+      ],
+      "status": "review",
+      "attempts": 1,
+      "error": "No matching freely illustrated city article; review"
+    },
+    "ABQ": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Albuquerque,_New_Mexico_skyline.jpg",
+      "author": "Quintin Soloviev",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "caption": "Albuquerque, New Mexico — destination reference",
+      "city": "Albuquerque",
+      "country": "United States",
+      "airports": [
+        "ABQ"
+      ],
+      "status": "ready",
+      "hero_path": "photos/abq/hero.jpg",
+      "thumb_path": "photos/abq/thumb.jpg"
+    },
+    "ACA": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Skyscrapers_in_Acapulco_Diamante.jpg",
+      "author": "Mitrush",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "caption": "Acapulco — destination reference",
+      "city": "Acapulco",
+      "country": "Mexico",
+      "airports": [
+        "ACA"
+      ],
+      "status": "ready",
+      "hero_path": "photos/aca/hero.jpg",
+      "thumb_path": "photos/aca/thumb.jpg"
+    },
+    "ACC": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Acca.jpg",
+      "author": "Amoat7",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "Accra — destination reference",
+      "city": "Accra",
+      "country": "Ghana",
+      "airports": [
+        "ACC"
+      ],
+      "status": "ready",
+      "hero_path": "photos/acc/hero.jpg",
+      "thumb_path": "photos/acc/thumb.jpg"
+    },
+    "ACK": {
+      "airports": [
+        "ACK"
+      ],
+      "status": "review",
+      "attempts": 1,
+      "error": "Unsupported or incomplete license metadata"
+    },
+    "ACV": {
+      "airports": [
+        "ACV"
+      ],
+      "status": "review",
+      "attempts": 1,
+      "error": "No matching freely illustrated city article; review"
+    },
+    "ADL": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Adelaide_skyline,_December_2022_b.jpg",
+      "author": "File:Adelaide skyline, December 2022.jpg : Ardash Muradian from Australia derivative work: Georgfotoart",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "caption": "Adelaide — destination reference",
+      "city": "Adelaide",
+      "country": "Australia",
+      "airports": [
+        "ADL"
+      ],
+      "status": "ready",
+      "hero_path": "photos/adl/hero.jpg",
+      "thumb_path": "photos/adl/thumb.jpg"
+    },
+    "AEX": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Old_Town_Alexandria_from_George_Washington_Masonic_National_Memorial.jpg",
+      "author": "Ben Schumin",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "caption": "Alexandria, Virginia — destination reference",
+      "city": "Alexandria",
+      "country": "United States",
+      "airports": [
+        "AEX"
+      ],
+      "status": "ready",
+      "hero_path": "photos/aex/hero.jpg",
+      "thumb_path": "photos/aex/thumb.jpg"
+    },
+    "AGP": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Da_Gibralfaro_(cropped)2.jpg",
+      "author": "Kiban",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "caption": "Málaga — destination reference",
+      "city": "Málaga",
+      "country": "Spain",
+      "airports": [
+        "AGP"
+      ],
+      "status": "ready",
+      "hero_path": "photos/agp/hero.jpg",
+      "thumb_path": "photos/agp/thumb.jpg"
+    },
+    "AGU": {
+      "airports": [
+        "AGU"
+      ],
+      "status": "review",
+      "attempts": 1,
+      "error": "No matching freely illustrated city article; review"
+    },
+    "ALB": {
+      "airports": [
+        "ALB"
+      ],
+      "status": "review",
+      "attempts": 1,
+      "error": "No matching freely illustrated city article; review"
+    },
+    "AMA": {
+      "airports": [
+        "AMA"
+      ],
+      "status": "review",
+      "attempts": 1,
+      "error": "No matching freely illustrated city article; review"
+    },
+    "ANC": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Anchorage_on_an_April_evening.jpg",
+      "author": "Frank K. from Anchorage, Alaska, USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "caption": "Anchorage, Alaska — destination reference",
+      "city": "Anchorage",
+      "country": "United States",
+      "airports": [
+        "ANC"
+      ],
+      "status": "ready",
+      "hero_path": "photos/anc/hero.jpg",
+      "thumb_path": "photos/anc/thumb.jpg"
+    },
+    "ANU": {
+      "airports": [
+        "ANU"
+      ],
+      "status": "review",
+      "attempts": 1,
+      "error": "No matching freely illustrated city article; review"
+    },
+    "ASE": {
+      "airports": [
+        "ASE"
+      ],
+      "status": "review",
+      "attempts": 1,
+      "error": "No matching freely illustrated city article; review"
+    }
+  }
+}
