@@ -23,11 +23,11 @@ window.AtlasHome=(function homeModule(){
     if(!node.isConnected||node.dataset.loaded)return;
     const row=photoMap.get(node.dataset.cityPhoto),thumb=node.dataset.photoSize==="thumb";
     const path=thumb?row?.thumb_path:row?.hero_path;if(!safePath(path))return;
-    const base=String(window.ATLAS_CONFIG?.supabaseUrl||"").replace(/\/$/,"");if(!base)return;
+    const base=String(window.ATLAS_CONFIG?.supabaseUrl||"").replace(/\/$/,"");if(!base&&!row.repository)return;
     node.dataset.loaded="1";const img=document.createElement("img");img.alt=row.caption||`${row.city}, ${row.country}`;img.decoding="async";img.loading="eager";
     img.addEventListener("load",()=>{if(!node.isConnected)return;node.classList.add("photo-ready");if(safeSource(row.source_url)){const a=document.createElement("a");a.href=row.source_url;a.target="_blank";a.rel="noopener noreferrer";a.className="discovery-credit";a.textContent=`${row.author} · ${row.license}`;a.title=`${row.caption||row.city} — ${row.author} · ${row.license}; resized from Wikimedia Commons`;const card=node.closest(".discovery-airport");if(card)card.appendChild(a);else node.appendChild(a)}},{once:true});
     img.addEventListener("error",()=>{img.remove();delete node.dataset.loaded;node.classList.remove("photo-ready")},{once:true});
-    node.appendChild(img);img.src=base+"/storage/v1/object/public/atlas-destination-photos/"+path;
+    node.appendChild(img);img.src=row.repository?"https://raw.githubusercontent.com/sfotxl/tanner-atlas/master/"+path:base+"/storage/v1/object/public/atlas-destination-photos/"+path;
   }
   function hydrate(root=document){
     if(!ctx)return;
@@ -35,8 +35,13 @@ window.AtlasHome=(function homeModule(){
     for(const node of root.querySelectorAll("[data-city-photo]")){if(node.closest(".hidden")||node.dataset.loaded||!photoMap.has(node.dataset.cityPhoto))continue;if(observer)observer.observe(node);else attach(node)}
   }
   async function loadPhotos(){
-    const cfg=window.ATLAS_CONFIG||{};if(!cfg.supabaseUrl||!cfg.publishableKey)return;
-    try{const res=await fetch(cfg.supabaseUrl.replace(/\/$/,"")+"/rest/v1/atlas_destination_photos?select=airports,city,country,hero_path,thumb_path,source_url,author,license,caption&status=eq.ready&limit=1000",{headers:{apikey:cfg.publishableKey},signal:AbortSignal.timeout(8000)});if(!res.ok)throw Error("Photo catalog "+res.status);const rows=await res.json();if(!Array.isArray(rows))return;photoMap=new Map(rows.flatMap(r=>(r.airports||[]).map(code=>[code,r])));hydrate()}catch(e){console.warn("Destination photos unavailable",e)}
+    const cfg=window.ATLAS_CONFIG||{};
+    const read=async(url,options={})=>{const res=await fetch(url,{...options,signal:AbortSignal.timeout(8000)});if(!res.ok)throw Error("Photo catalog "+res.status);return res.json()};
+    const apply=rows=>{for(const r of rows)for(const code of r.airports||[])if(!photoMap.has(code))photoMap.set(code,r);hydrate()};
+    // Catalog stored in Supabase when available; the repository archive requires no secret key.
+    const database=async()=>{if(!cfg.supabaseUrl||!cfg.publishableKey)return;try{const rows=await read(cfg.supabaseUrl.replace(/\/$/,"")+"/rest/v1/atlas_destination_photos?select=airports,city,country,hero_path,thumb_path,source_url,author,license,license_url,caption&status=eq.ready&limit=1000",{headers:{apikey:cfg.publishableKey}});if(Array.isArray(rows))apply(rows)}catch(e){console.warn("Supabase photo catalog unavailable",e)}};
+    const archive=async()=>{for(const url of ["https://raw.githubusercontent.com/sfotxl/tanner-atlas/master/photos/manifest.json","photos/manifest.json"]){try{const data=await read(url,{cache:"no-cache"});const rows=Object.values(data.records||{}).filter(r=>r.status==="ready"&&safePath(r.hero_path)&&safePath(r.thumb_path)&&r.hero_path.startsWith("photos/")&&r.thumb_path.startsWith("photos/")&&safeSource(r.source_url));apply(rows.map(r=>({...r,repository:true})));return}catch(e){}}};
+    await Promise.all([database(),archive()]);
   }
   function mount(data){ctx=data;selected=nextAirport(ctx.airports,null);draw();document.getElementById("discovery-random").addEventListener("click",()=>{selected=nextAirport(ctx.airports,selected?.code);draw()});loadPhotos()}
   return {mount,card,photo,hydrate,nextAirport,esc};
