@@ -495,6 +495,494 @@
       "status": "review",
       "attempts": 1,
       "error": "No matching freely illustrated city article; review"
+    },
+    "ATH": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Athens_Acropolis_at_Daybreak.jpg",
+      "author": "Andrew Parlette",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "caption": "Athens — destination reference",
+      "city": "Athens",
+      "country": "Greece",
+      "airports": [
+        "ATH"
+      ],
+      "status": "ready",
+      "hero_path": "photos/ath/hero.jpg",
+      "thumb_path": "photos/ath/thumb.jpg"
+    },
+    "ATL": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:A2ATL20250614-0721_(cropped).jpg",
+      "author": "AtlChampion",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "Atlanta — destination reference",
+      "city": "Atlanta",
+      "country": "United States",
+      "airports": [
+        "ATL"
+      ],
+      "status": "ready",
+      "hero_path": "photos/atl/hero.jpg",
+      "thumb_path": "photos/atl/thumb.jpg"
+    },
+    "ATW": {
+      "airports": [
+        "ATW"
+      ],
+      "status": "review",
+      "attempts": 1,
+      "error": "No matching freely illustrated city article; review"
+    },
+    "ATY": {
+      "airports": [
+        "ATY"
+      ],
+      "status": "review",
+      "attempts": 1,
+      "error": "No matching freely illustrated city article; review"
+    },
+    "AUA": {
+      "airports": [
+        "AUA"
+      ],
+      "status": "review",
+      "attempts": 1,
+      "error": "Additional restrictions; review"
+    },
+    "AUS": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Skyline_of_Austin,_Texas_(cropped).jpg",
+      "author": "Quintin Soloviev",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "caption": "Austin, Texas — destination reference",
+      "city": "Austin",
+      "country": "United States",
+      "airports": [
+        "AUS"
+      ],
+      "status": "ready",
+      "hero_path": "photos/aus/hero.jpg",
+      "thumb_path": "photos/aus/thumb.jpg"
+    },
+    "AVL": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Asheville,_North_Carolina.jpg",
+      "author": "Quintin Soloviev",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "caption": "Asheville, North Carolina — destination reference",
+      "city": "Asheville",
+      "country": "United States",
+      "airports": [
+        "AVL"
+      ],
+      "status": "ready",
+      "hero_path": "photos/avl/hero.jpg",
+      "thumb_path": "photos/avl/thumb.jpg"
+    },
+    "AVP": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Downtown_Wilkes_Barre_along_the_Susquehanna_River.jpg",
+      "author": "Umrok",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "Wilkes-Barre, Pennsylvania — destination reference",
+      "city": "Wilkes-Barre",
+      "country": "United States",
+      "airports": [
+        "AVP"
+      ],
+      "status": "ready",
+      "hero_path": "photos/avp/hero.jpg",
+      "thumb_path": "photos/avp/thumb.jpg"
+    },
+    "BDA": {
+      "airports": [
+        "BDA"
+      ],
+      "status": "review",
+      "attempts": 1,
+      "error": "Additional restrictions; review"
+    },
+    "BDL": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hartford,_Connecticut_skyline_2026.jpg",
+      "author": "Quintin Soloviev",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "caption": "Hartford, Connecticut — destination reference",
+      "city": "Hartford",
+      "country": "United States",
+      "airports": [
+        "BDL"
+      ],
+      "status": "ready",
+      "hero_path": "photos/bdl/hero.jpg",
+      "thumb_path": "photos/bdl/thumb.jpg"
+    },
+    "BFD": {
+      "airports": [
+        "BFD"
+      ],
+      "status": "review",
+      "attempts": 1,
+      "error": "No matching freely illustrated city article; review"
+    },
+    "BFF": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Downtown_Scottsbluff,_NE.jpg",
+      "author": "Jared Winkler",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "Scottsbluff, Nebraska — destination reference",
+      "city": "Scottsbluff",
+      "country": "United States",
+      "airports": [
+        "BFF"
+      ],
+      "status": "ready",
+      "hero_path": "photos/bff/hero.jpg",
+      "thumb_path": "photos/bff/thumb.jpg"
+    },
+    "BFL": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:2009-0726-CA-Bakersfield-FoxTheater_(cropped).jpg",
+      "author": "Bobak Ha'Eri",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "caption": "Bakersfield, California — destination reference",
+      "city": "Bakersfield",
+      "country": "United States",
+      "airports": [
+        "BFL"
+      ],
+      "status": "ready",
+      "hero_path": "photos/bfl/hero.jpg",
+      "thumb_path": "photos/bfl/thumb.jpg"
+    },
+    "BGI": {
+      "airports": [
+        "BGI"
+      ],
+      "status": "review",
+      "attempts": 1,
+      "error": "Unsuitable aspect ratio"
+    },
+    "BGR": {
+      "airports": [
+        "BGR"
+      ],
+      "status": "review",
+      "attempts": 1,
+      "error": "No matching freely illustrated city article; review"
+    },
+    "BHM": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Birmingham,_Alabama.jpg",
+      "author": "Quintin Soloviev",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "caption": "Birmingham, Alabama — destination reference",
+      "city": "Birmingham",
+      "country": "United States",
+      "airports": [
+        "BHM"
+      ],
+      "status": "ready",
+      "hero_path": "photos/bhm/hero.jpg",
+      "thumb_path": "photos/bhm/thumb.jpg"
+    },
+    "BIH": {
+      "airports": [
+        "BIH"
+      ],
+      "status": "review",
+      "attempts": 1,
+      "error": "No matching freely illustrated city article; review"
+    },
+    "BIL": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Billings,_Montana_skyline_in_2024.jpg",
+      "author": "Quintin Soloviev",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "caption": "Billings, Montana — destination reference",
+      "city": "Billings",
+      "country": "United States",
+      "airports": [
+        "BIL"
+      ],
+      "status": "ready",
+      "hero_path": "photos/bil/hero.jpg",
+      "thumb_path": "photos/bil/thumb.jpg"
+    },
+    "BIO": {
+      "airports": [
+        "BIO"
+      ],
+      "status": "review",
+      "attempts": 1,
+      "error": "Unsuitable aspect ratio"
+    },
+    "BIS": {
+      "airports": [
+        "BIS"
+      ],
+      "status": "review",
+      "attempts": 1,
+      "error": "No matching freely illustrated city article; review"
+    },
+    "BJX": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Arquitectura_de_Le%C3%B3n,_Guanajuato,_M%C3%A9xico_07.jpg",
+      "author": "Juan Carlos Fonseca Mata",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "León, Guanajuato — destination reference",
+      "city": "León",
+      "country": "Mexico",
+      "airports": [
+        "BJX"
+      ],
+      "status": "ready",
+      "hero_path": "photos/bjx/hero.jpg",
+      "thumb_path": "photos/bjx/thumb.jpg"
+    },
+    "BKK": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:4Y1A1159_Bangkok_(33536795515).jpg",
+      "author": "Ninara from Helsinki, Finland",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "caption": "Bangkok — destination reference",
+      "city": "Bangkok",
+      "country": "Thailand",
+      "airports": [
+        "BKK"
+      ],
+      "status": "ready",
+      "hero_path": "photos/bkk/hero.jpg",
+      "thumb_path": "photos/bkk/thumb.jpg"
+    },
+    "BNA": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Nashville_from_Cumberland_River_September_2026_005.jpg",
+      "author": "King of Hearts",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "Nashville, Tennessee — destination reference",
+      "city": "Nashville",
+      "country": "United States",
+      "airports": [
+        "BNA"
+      ],
+      "status": "ready",
+      "hero_path": "photos/bna/hero.jpg",
+      "thumb_path": "photos/bna/thumb.jpg"
+    },
+    "BNE": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Brisbane_CBD_seen_from_Kangaroo_Point,_2024,_01_(2).jpg",
+      "author": "Chris Olszewski",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "Brisbane — destination reference",
+      "city": "Brisbane",
+      "country": "Australia",
+      "airports": [
+        "BNE"
+      ],
+      "status": "ready",
+      "hero_path": "photos/bne/hero.jpg",
+      "thumb_path": "photos/bne/thumb.jpg"
+    },
+    "BOG": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bogota,_Colombia_(36668708290).jpg",
+      "author": "Pedro Szekely from Los Angeles, USA",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "caption": "Bogotá — destination reference",
+      "city": "Bogotá",
+      "country": "Colombia",
+      "airports": [
+        "BOG"
+      ],
+      "status": "ready",
+      "hero_path": "photos/bog/hero.jpg",
+      "thumb_path": "photos/bog/thumb.jpg"
+    },
+    "BOI": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Boise,_Idaho.jpg",
+      "author": "Jyoni Shuler",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "Boise, Idaho — destination reference",
+      "city": "Boise",
+      "country": "United States",
+      "airports": [
+        "BOI"
+      ],
+      "status": "ready",
+      "hero_path": "photos/boi/hero.jpg",
+      "thumb_path": "photos/boi/thumb.jpg"
+    },
+    "BON": {
+      "airports": [
+        "BON"
+      ],
+      "status": "review",
+      "attempts": 1,
+      "error": "No matching freely illustrated city article; review"
+    },
+    "BOS": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Boston_-Massachusetts_State_House_(48718911666).jpg",
+      "author": "Ajay Suresh from New York, NY, USA",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "caption": "Boston — destination reference",
+      "city": "Boston",
+      "country": "United States",
+      "airports": [
+        "BOS"
+      ],
+      "status": "ready",
+      "hero_path": "photos/bos/hero.jpg",
+      "thumb_path": "photos/bos/thumb.jpg"
+    },
+    "BQN": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Casa_Alcaldia_-_Aguadilla_Puerto_Rico.jpg",
+      "author": "Ian Poellet",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "Aguadilla, Puerto Rico — destination reference",
+      "city": "Aguadilla",
+      "country": "Puerto Rico",
+      "airports": [
+        "BQN"
+      ],
+      "status": "ready",
+      "hero_path": "photos/bqn/hero.jpg",
+      "thumb_path": "photos/bqn/thumb.jpg"
+    },
+    "BRI": {
+      "airports": [
+        "BRI"
+      ],
+      "status": "review",
+      "attempts": 1,
+      "error": "No matching freely illustrated city article; review"
+    },
+    "BRO": {
+      "airports": [
+        "BRO"
+      ],
+      "status": "review",
+      "attempts": 1,
+      "error": "No matching freely illustrated city article; review"
+    },
+    "BRU": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Grand_Place_Bruselas_2.jpg",
+      "author": "Francisco Conde Sánchez",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "caption": "Brussels — destination reference",
+      "city": "Brussels",
+      "country": "Belgium",
+      "airports": [
+        "BRU"
+      ],
+      "status": "ready",
+      "hero_path": "photos/bru/hero.jpg",
+      "thumb_path": "photos/bru/thumb.jpg"
+    },
+    "BTM": {
+      "airports": [
+        "BTM"
+      ],
+      "status": "review",
+      "attempts": 1,
+      "error": "No matching freely illustrated city article; review"
+    },
+    "BTR": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Downtown_Baton_Rouge,_Louisiana_from_Tiger_Stadium_(LSU).jpg",
+      "author": "Spatms",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "Baton Rouge, Louisiana — destination reference",
+      "city": "Baton Rouge",
+      "country": "United States",
+      "airports": [
+        "BTR"
+      ],
+      "status": "ready",
+      "hero_path": "photos/btr/hero.jpg",
+      "thumb_path": "photos/btr/thumb.jpg"
+    },
+    "BTV": {
+      "airports": [
+        "BTV"
+      ],
+      "status": "review",
+      "attempts": 1,
+      "error": "No matching freely illustrated city article; review"
+    },
+    "BUF": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Buffalo,_NY_skyline.jpg",
+      "author": "Quintin Soloviev",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "caption": "Buffalo, New York — destination reference",
+      "city": "Buffalo",
+      "country": "United States",
+      "airports": [
+        "BUF"
+      ],
+      "status": "ready",
+      "hero_path": "photos/buf/hero.jpg",
+      "thumb_path": "photos/buf/thumb.jpg"
+    },
+    "BUR": {
+      "airports": [
+        "BUR"
+      ],
+      "status": "review",
+      "attempts": 1,
+      "error": "No matching freely illustrated city article; review"
+    },
+    "BWI": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fell%27s_Point_Aerial_2022.jpg",
+      "author": "Matthew Binebrink",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "Baltimore — destination reference",
+      "city": "Baltimore",
+      "country": "United States",
+      "airports": [
+        "BWI"
+      ],
+      "status": "ready",
+      "hero_path": "photos/bwi/hero.jpg",
+      "thumb_path": "photos/bwi/thumb.jpg"
+    },
+    "BZE": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Belize_City_Montage.jpeg",
+      "author": "Pgbk1987",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "caption": "Belize City — destination reference",
+      "city": "Belize City",
+      "country": "Belize",
+      "airports": [
+        "BZE"
+      ],
+      "status": "ready",
+      "hero_path": "photos/bze/hero.jpg",
+      "thumb_path": "photos/bze/thumb.jpg"
+    },
+    "BZN": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Main_St,_Bozeman,_Montana_(1).JPG",
+      "author": "Chris06",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "caption": "Bozeman, Montana — destination reference",
+      "city": "Bozeman",
+      "country": "United States",
+      "airports": [
+        "BZN"
+      ],
+      "status": "ready",
+      "hero_path": "photos/bzn/hero.jpg",
+      "thumb_path": "photos/bzn/thumb.jpg"
     }
   }
 }
