@@ -983,6 +983,515 @@
       "status": "ready",
       "hero_path": "photos/bzn/hero.jpg",
       "thumb_path": "photos/bzn/thumb.jpg"
+    },
+    "CAE": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fall_skyline_of_Columbia_SC_from_Arsenal_Hill.jpg",
+      "author": "Akhenaton06",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "caption": "Columbia, South Carolina — destination reference",
+      "city": "Columbia, SC",
+      "country": "United States",
+      "airports": [
+        "CAE"
+      ],
+      "status": "ready",
+      "hero_path": "photos/cae/hero.jpg",
+      "thumb_path": "photos/cae/thumb.jpg"
+    },
+    "CAK": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Stan_Hywet_Hall_2.jpg",
+      "author": "Brandon Bisel",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "Akron, Ohio — destination reference",
+      "city": "Akron",
+      "country": "United States",
+      "airports": [
+        "CAK"
+      ],
+      "status": "ready",
+      "hero_path": "photos/cak/hero.jpg",
+      "thumb_path": "photos/cak/thumb.jpg"
+    },
+    "CCS": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Caracas_desde_el_%C3%A1vila.jpg",
+      "author": "Olga Berrios",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "caption": "Caracas — destination reference",
+      "city": "Caracas",
+      "country": "Venezuela",
+      "airports": [
+        "CCS"
+      ],
+      "status": "ready",
+      "hero_path": "photos/ccs/hero.jpg",
+      "thumb_path": "photos/ccs/thumb.jpg"
+    },
+    "CEB": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Osme%C3%B1a_Peak,_Cebu,_Philippines.jpg",
+      "author": "Tyrll Adolf Itong",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "Cebu — destination reference",
+      "city": "Cebu",
+      "country": "Philippines",
+      "airports": [
+        "CEB"
+      ],
+      "status": "ready",
+      "hero_path": "photos/ceb/hero.jpg",
+      "thumb_path": "photos/ceb/thumb.jpg"
+    },
+    "CHA": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chattanooga,_Tennessee_(2023).jpg",
+      "author": "WeaponizingArchitecture",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "Chattanooga, Tennessee — destination reference",
+      "city": "Chattanooga",
+      "country": "United States",
+      "airports": [
+        "CHA"
+      ],
+      "status": "ready",
+      "hero_path": "photos/cha/hero.jpg",
+      "thumb_path": "photos/cha/thumb.jpg"
+    },
+    "CHC": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_%22Brill%22_Tram_178.New_Regent_St_Christchurch._(11510530335).jpg",
+      "author": "Bernard Spragg. NZ from Christchurch, New Zealand",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "caption": "Christchurch — destination reference",
+      "city": "Christchurch",
+      "country": "New Zealand",
+      "airports": [
+        "CHC"
+      ],
+      "status": "ready",
+      "hero_path": "photos/chc/hero.jpg",
+      "thumb_path": "photos/chc/thumb.jpg"
+    },
+    "CHO": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Charlottesville,_Virginia.jpg",
+      "author": "Quintin Soloviev",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "caption": "Charlottesville, Virginia — destination reference",
+      "city": "Charlottesville",
+      "country": "United States",
+      "airports": [
+        "CHO"
+      ],
+      "status": "ready",
+      "hero_path": "photos/cho/hero.jpg",
+      "thumb_path": "photos/cho/thumb.jpg"
+    },
+    "CHS": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:East_Battery_Street_Charleston_Aug2010.jpg",
+      "author": "Chris Pruitt",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "caption": "Charleston, South Carolina — destination reference",
+      "city": "Charleston, SC",
+      "country": "United States",
+      "airports": [
+        "CHS"
+      ],
+      "status": "ready",
+      "hero_path": "photos/chs/hero.jpg",
+      "thumb_path": "photos/chs/thumb.jpg"
+    },
+    "CID": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:National-Czech-and-Slovak-Museum-Library_(cropped).jpg",
+      "author": "ArtisticAbode",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "caption": "Cedar Rapids, Iowa — destination reference",
+      "city": "Cedar Rapids",
+      "country": "United States",
+      "airports": [
+        "CID"
+      ],
+      "status": "ready",
+      "hero_path": "photos/cid/hero.jpg",
+      "thumb_path": "photos/cid/thumb.jpg"
+    },
+    "CKB": {
+      "airports": [
+        "CKB"
+      ],
+      "status": "review",
+      "attempts": 1,
+      "error": "No matching freely illustrated city article; review"
+    },
+    "CLD": {
+      "airports": [
+        "CLD"
+      ],
+      "status": "review",
+      "attempts": 1,
+      "error": "No matching freely illustrated city article; review"
+    },
+    "CLE": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cleveland_skyline_from_Lakewood_Park,_January_2026.jpg",
+      "author": "Erik Drost",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "caption": "Cleveland — destination reference",
+      "city": "Cleveland",
+      "country": "United States",
+      "airports": [
+        "CLE"
+      ],
+      "status": "ready",
+      "hero_path": "photos/cle/hero.jpg",
+      "thumb_path": "photos/cle/thumb.jpg"
+    },
+    "CLT": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Uptown_Charlotte_2018_taking_by_DJI_Phantom_4_pro.jpg",
+      "author": "Precisionviews",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "Charlotte, North Carolina — destination reference",
+      "city": "Charlotte",
+      "country": "United States",
+      "airports": [
+        "CLT"
+      ],
+      "status": "ready",
+      "hero_path": "photos/clt/hero.jpg",
+      "thumb_path": "photos/clt/thumb.jpg"
+    },
+    "CMH": {
+      "airports": [
+        "CMH"
+      ],
+      "status": "review",
+      "attempts": 1,
+      "error": "No matching freely illustrated city article; review"
+    },
+    "CMX": {
+      "airports": [
+        "CMX"
+      ],
+      "status": "review",
+      "attempts": 1,
+      "error": "No matching freely illustrated city article; review"
+    },
+    "CNY": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Moab,_Utah_downtown.jpg",
+      "author": "Quintin Soloviev",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "caption": "Moab, Utah — destination reference",
+      "city": "Moab",
+      "country": "United States",
+      "airports": [
+        "CNY"
+      ],
+      "status": "ready",
+      "hero_path": "photos/cny/hero.jpg",
+      "thumb_path": "photos/cny/thumb.jpg"
+    },
+    "COD": {
+      "airports": [
+        "COD"
+      ],
+      "status": "review",
+      "attempts": 1,
+      "error": "No matching freely illustrated city article; review"
+    },
+    "COS": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Colorado_Springs,_Colorado_(cropped).jpg",
+      "author": "Quintin Soloviev",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "caption": "Colorado Springs, Colorado — destination reference",
+      "city": "Colorado Springs",
+      "country": "United States",
+      "airports": [
+        "COS"
+      ],
+      "status": "ready",
+      "hero_path": "photos/cos/hero.jpg",
+      "thumb_path": "photos/cos/thumb.jpg"
+    },
+    "COU": {
+      "airports": [
+        "COU"
+      ],
+      "status": "review",
+      "attempts": 1,
+      "error": "Not a suitable image"
+    },
+    "CPR": {
+      "airports": [
+        "CPR"
+      ],
+      "status": "review",
+      "attempts": 1,
+      "error": "No matching freely illustrated city article; review"
+    },
+    "CPT": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Camps_bay_(53460319478)_(cropped).jpg",
+      "author": "Der Berzerker from Washington, DC, USA",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "caption": "Cape Town — destination reference",
+      "city": "Cape Town",
+      "country": "South Africa",
+      "airports": [
+        "CPT"
+      ],
+      "status": "ready",
+      "hero_path": "photos/cpt/hero.jpg",
+      "thumb_path": "photos/cpt/thumb.jpg"
+    },
+    "CRP": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Corpus_Christi_skyline.jpg",
+      "author": "Quintin Soloviev",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "caption": "Corpus Christi, Texas — destination reference",
+      "city": "Corpus Christi",
+      "country": "United States",
+      "airports": [
+        "CRP"
+      ],
+      "status": "ready",
+      "hero_path": "photos/crp/hero.jpg",
+      "thumb_path": "photos/crp/thumb.jpg"
+    },
+    "CRW": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_West_Virginia_State_Capitol_building_-_Image03.jpg",
+      "author": "Daniel G Rego",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "Charleston, West Virginia — destination reference",
+      "city": "Charleston, WV",
+      "country": "United States",
+      "airports": [
+        "CRW"
+      ],
+      "status": "ready",
+      "hero_path": "photos/crw/hero.jpg",
+      "thumb_path": "photos/crw/thumb.jpg"
+    },
+    "CTA": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Catania_vista_dall%27alto_e_il_vulcano_Etna_a_sovrastarla.jpg",
+      "author": "Dariolp83",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "Catania — destination reference",
+      "city": "Catania",
+      "country": "Italy",
+      "airports": [
+        "CTA"
+      ],
+      "status": "ready",
+      "hero_path": "photos/cta/hero.jpg",
+      "thumb_path": "photos/cta/thumb.jpg"
+    },
+    "CTG": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Museo_Naval_del_Caribe.JPG",
+      "author": "Sgonzalezb",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "caption": "Cartagena, Colombia — destination reference",
+      "city": "Cartagena",
+      "country": "Colombia",
+      "airports": [
+        "CTG"
+      ],
+      "status": "ready",
+      "hero_path": "photos/ctg/hero.jpg",
+      "thumb_path": "photos/ctg/thumb.jpg"
+    },
+    "CTS": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:SapporoCity_Skylines2020.jpg",
+      "author": "Nryate",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "Sapporo — destination reference",
+      "city": "Sapporo",
+      "country": "Japan",
+      "airports": [
+        "CTS"
+      ],
+      "status": "ready",
+      "hero_path": "photos/cts/hero.jpg",
+      "thumb_path": "photos/cts/thumb.jpg"
+    },
+    "CUN": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Cancun_Strand_Luftbild_(22143397586).jpg",
+      "author": "dronepicr",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "caption": "Cancún — destination reference",
+      "city": "Cancún",
+      "country": "Mexico",
+      "airports": [
+        "CUN"
+      ],
+      "status": "ready",
+      "hero_path": "photos/cun/hero.jpg",
+      "thumb_path": "photos/cun/thumb.jpg"
+    },
+    "CUR": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Handelskade_in_Willemstad.jpg",
+      "author": "Coolcaesar",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "caption": "Willemstad — destination reference",
+      "city": "Willemstad",
+      "country": "Curaçao",
+      "airports": [
+        "CUR"
+      ],
+      "status": "ready",
+      "hero_path": "photos/cur/hero.jpg",
+      "thumb_path": "photos/cur/thumb.jpg"
+    },
+    "CUU": {
+      "airports": [
+        "CUU"
+      ],
+      "status": "review",
+      "attempts": 1,
+      "error": "No matching freely illustrated city article; review"
+    },
+    "CVG": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Downtown_Cincinnati_viewed_from_Devou_Park_(cropped).jpg",
+      "author": "EEJCC",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "Cincinnati — destination reference",
+      "city": "Cincinnati",
+      "country": "United States",
+      "airports": [
+        "CVG"
+      ],
+      "status": "ready",
+      "hero_path": "photos/cvg/hero.jpg",
+      "thumb_path": "photos/cvg/thumb.jpg"
+    },
+    "CYS": {
+      "airports": [
+        "CYS"
+      ],
+      "status": "review",
+      "attempts": 1,
+      "error": "No matching freely illustrated city article; review"
+    },
+    "CZM": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Isla_cozumel_April17-2001-crop.jpg",
+      "author": "NASA",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Isla_cozumel_April17-2001-crop.jpg",
+      "caption": "Cozumel — destination reference",
+      "city": "Cozumel",
+      "country": "Mexico",
+      "airports": [
+        "CZM"
+      ],
+      "status": "ready",
+      "hero_path": "photos/czm/hero.jpg",
+      "thumb_path": "photos/czm/thumb.jpg"
+    },
+    "DAY": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dayton_Skyline_-_Sunset_September_2022_(cropped).jpg",
+      "author": "Blervis",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "caption": "Dayton, Ohio — destination reference",
+      "city": "Dayton",
+      "country": "United States",
+      "airports": [
+        "DAY"
+      ],
+      "status": "ready",
+      "hero_path": "photos/day/hero.jpg",
+      "thumb_path": "photos/day/thumb.jpg"
+    },
+    "DBV": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:The_walls_of_the_fortress_and_View_of_the_old_city._panorama.jpg",
+      "author": "Zysko serhii",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "Dubrovnik — destination reference",
+      "city": "Dubrovnik",
+      "country": "Croatia",
+      "airports": [
+        "DBV"
+      ],
+      "status": "ready",
+      "hero_path": "photos/dbv/hero.jpg",
+      "thumb_path": "photos/dbv/thumb.jpg"
+    },
+    "DCA": {
+      "airports": [
+        "DCA"
+      ],
+      "status": "review",
+      "attempts": 1,
+      "error": "Unsuitable aspect ratio"
+    },
+    "DDC": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dodge_City_Longhorn.jpg",
+      "author": "Gerald B. Keane",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Dodge_City_Longhorn.jpg",
+      "caption": "Dodge City, Kansas — destination reference",
+      "city": "Dodge City",
+      "country": "United States",
+      "airports": [
+        "DDC"
+      ],
+      "status": "ready",
+      "hero_path": "photos/ddc/hero.jpg",
+      "thumb_path": "photos/ddc/thumb.jpg"
+    },
+    "DEC": {
+      "airports": [
+        "DEC"
+      ],
+      "status": "review",
+      "attempts": 1,
+      "error": "No matching freely illustrated city article; review"
+    },
+    "DEL": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Jama_Masjid_2011.jpg",
+      "author": "Marcin Białek",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "Delhi — destination reference",
+      "city": "New Delhi",
+      "country": "India",
+      "airports": [
+        "DEL"
+      ],
+      "status": "ready",
+      "hero_path": "photos/del/hero.jpg",
+      "thumb_path": "photos/del/thumb.jpg"
+    },
+    "DFW": {
+      "airports": [
+        "DFW"
+      ],
+      "status": "review",
+      "attempts": 1,
+      "error": "No matching freely illustrated city article; review"
+    },
+    "DIK": {
+      "airports": [
+        "DIK"
+      ],
+      "status": "review",
+      "attempts": 1,
+      "error": "No matching freely illustrated city article; review"
     }
   }
 }
