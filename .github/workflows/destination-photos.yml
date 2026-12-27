@@ -7,7 +7,7 @@ on:
       - '.github/workflows/destination-photos.yml'
   workflow_dispatch:
   schedule:
-    - cron: '17 */6 * * *'
+    - cron: '17 */2 * * *'
 permissions:
   contents: write
 concurrency:
@@ -16,12 +16,14 @@ concurrency:
 jobs:
   acquire:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           ref: master
-      - run: python3 scripts/acquire_destination_photos.py --limit 40
+      - name: Validate importer syntax
+        run: python3 -m py_compile scripts/acquire_destination_photos.py
+      - run: python3 scripts/acquire_destination_photos.py --limit 80
       - name: Publish licensed images and metadata
         run: |
           git config user.name 'atlas-photos[bot]'
