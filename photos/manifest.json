@@ -4836,6 +4836,1358 @@
       "import_version": 2,
       "hero_path": "photos/roa/hero.jpg",
       "thumb_path": "photos/roa/thumb.jpg"
+    },
+    "ROC": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Downtown_Rochester,_NY_HDR_by_patrickashley.jpg",
+      "author": "Patrick Ashley",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "caption": "Rochester, New York — destination reference",
+      "city": "Rochester",
+      "country": "United States",
+      "airports": [
+        "ROC"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/roc/hero.jpg",
+      "thumb_path": "photos/roc/thumb.jpg"
+    },
+    "ROR": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Main_St,_Koror,_Palau_-_panoramio_(1).jpg",
+      "author": "ito1117",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "caption": "Koror — destination reference",
+      "city": "Koror",
+      "country": "Palau",
+      "airports": [
+        "ROR"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/ror/hero.jpg",
+      "thumb_path": "photos/ror/thumb.jpg"
+    },
+    "ROW": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Roswell,_New_Mexico.jpg",
+      "author": "Quintin Soloviev",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "caption": "Roswell, New Mexico — destination reference",
+      "city": "Roswell",
+      "country": "United States",
+      "airports": [
+        "ROW"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/row/hero.jpg",
+      "thumb_path": "photos/row/thumb.jpg"
+    },
+    "RSW": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fort_Myers_FL_Downtown_HD_1933_crths_pano01.jpg",
+      "author": "Ebyabe",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "caption": "Fort Myers, Florida — destination reference",
+      "city": "Fort Myers",
+      "country": "United States",
+      "airports": [
+        "RSW"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/rsw/hero.jpg",
+      "thumb_path": "photos/rsw/thumb.jpg"
+    },
+    "RTB": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Westbay2106.jpg",
+      "author": "Westbrowncanada",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "caption": "Roatán — destination reference",
+      "city": "Roatán",
+      "country": "Honduras",
+      "airports": [
+        "RTB"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/rtb/hero.jpg",
+      "thumb_path": "photos/rtb/thumb.jpg"
+    },
+    "SAF": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Palace_of_the_Governors.jpg",
+      "author": "Tony Hisgett from Birmingham, UK",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "caption": "Santa Fe, New Mexico — destination reference",
+      "city": "Santa Fe",
+      "country": "United States",
+      "airports": [
+        "SAF"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/saf/hero.jpg",
+      "thumb_path": "photos/saf/thumb.jpg"
+    },
+    "SAL": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Monumento_al_Salvador_del_Mundo_1.jpg",
+      "author": "Frankjh",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "caption": "San Salvador — destination reference",
+      "city": "San Salvador",
+      "country": "El Salvador",
+      "airports": [
+        "SAL"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/sal/hero.jpg",
+      "thumb_path": "photos/sal/thumb.jpg"
+    },
+    "SAN": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:La_Jolla_Shores_view_(cropped).jpg",
+      "author": "Dirk Hansen",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "caption": "San Diego — destination reference",
+      "city": "San Diego",
+      "country": "United States",
+      "airports": [
+        "SAN"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/san/hero.jpg",
+      "thumb_path": "photos/san/thumb.jpg"
+    },
+    "SAP": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Palaciomunicipal_San_Pedro_Sula.JPG",
+      "author": "Steven Craig User:sbc916",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "caption": "San Pedro Sula — destination reference",
+      "city": "San Pedro Sula",
+      "country": "Honduras",
+      "airports": [
+        "SAP"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/sap/hero.jpg",
+      "thumb_path": "photos/sap/thumb.jpg"
+    },
+    "SAT": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:San_Antonio_Botanical_Garden_Overlook_View.jpg",
+      "author": "Jouaienttoi",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "San Antonio — destination reference",
+      "city": "San Antonio",
+      "country": "United States",
+      "airports": [
+        "SAT"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/sat/hero.jpg",
+      "thumb_path": "photos/sat/thumb.jpg"
+    },
+    "SAV": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Christ_Church_Episcopal,_Savannah,_West_view_20160705_1.jpg",
+      "author": "DXR",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "Savannah, Georgia — destination reference",
+      "city": "Savannah",
+      "country": "United States",
+      "airports": [
+        "SAV"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/sav/hero.jpg",
+      "thumb_path": "photos/sav/thumb.jpg"
+    },
+    "SBA": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Santa_Barbara_Downtown_(may_2012)_(2)_(cropped).jpg",
+      "author": "Pierre André",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "Santa Barbara, California — destination reference",
+      "city": "Santa Barbara",
+      "country": "United States",
+      "airports": [
+        "SBA"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/sba/hero.jpg",
+      "thumb_path": "photos/sba/thumb.jpg"
+    },
+    "SBN": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Downtown_South_Bend.jpg",
+      "author": "Scott Palmer",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "South Bend, Indiana — destination reference",
+      "city": "South Bend",
+      "country": "United States",
+      "airports": [
+        "SBN"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/sbn/hero.jpg",
+      "thumb_path": "photos/sbn/thumb.jpg"
+    },
+    "SBP": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mission_San_Luis_Obispo_(cropped).jpg",
+      "author": "Rennett Stowe",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "caption": "San Luis Obispo, California — destination reference",
+      "city": "San Luis Obispo",
+      "country": "United States",
+      "airports": [
+        "SBP"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/sbp/hero.jpg",
+      "thumb_path": "photos/sbp/thumb.jpg"
+    },
+    "SCE": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Downtown_sc.jpg",
+      "author": "Goonsnick",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "caption": "State College, Pennsylvania — destination reference",
+      "city": "State College",
+      "country": "United States",
+      "airports": [
+        "SCE"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/sce/hero.jpg",
+      "thumb_path": "photos/sce/thumb.jpg"
+    },
+    "SCL": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Palacio_de_La_Moneda_-_miguelreflex.jpg",
+      "author": "Miguel hernandez",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "caption": "Santiago — destination reference",
+      "city": "Santiago",
+      "country": "Chile",
+      "airports": [
+        "SCL"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/scl/hero.jpg",
+      "thumb_path": "photos/scl/thumb.jpg"
+    },
+    "SCQ": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Santiago_Cathedral_2021_-_west_panorama.jpg",
+      "author": "Fernando Pascullo",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "Santiago de Compostela — destination reference",
+      "city": "Santiago de Compostela",
+      "country": "Spain",
+      "airports": [
+        "SCQ"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/scq/hero.jpg",
+      "thumb_path": "photos/scq/thumb.jpg"
+    },
+    "SDF": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Louisville_Skyline_2021_(3).jpg",
+      "author": "Charles Delano of LouisvilleUSACE - Louisville District of the US Army Corp of Engineers",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "caption": "Louisville, Kentucky — destination reference",
+      "city": "Louisville",
+      "country": "United States",
+      "airports": [
+        "SDF"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/sdf/hero.jpg",
+      "thumb_path": "photos/sdf/thumb.jpg"
+    },
+    "SDQ": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fortaleza_Ozama_CCSD_11_2017_7145.jpg",
+      "author": "Mariordo (Mario Roberto Durán Ortiz)",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "Santo Domingo — destination reference",
+      "city": "Santo Domingo",
+      "country": "Dominican Republic",
+      "airports": [
+        "SDQ"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/sdq/hero.jpg",
+      "thumb_path": "photos/sdq/thumb.jpg"
+    },
+    "SEA": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Seattle_Center_as_night_falls.jpg",
+      "author": "Jeffery Hayes",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "caption": "Seattle — destination reference",
+      "city": "Seattle",
+      "country": "United States",
+      "airports": [
+        "SEA"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/sea/hero.jpg",
+      "thumb_path": "photos/sea/thumb.jpg"
+    },
+    "SGF": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Downtown_Springfield,_MO_and_Hammons_Field.jpg",
+      "author": "Raschmidt87",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "Springfield, Missouri — destination reference",
+      "city": "Springfield",
+      "country": "United States",
+      "airports": [
+        "SGF"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/sgf/hero.jpg",
+      "thumb_path": "photos/sgf/thumb.jpg"
+    },
+    "SGN": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City,_City_Hall,_2020-01_CN-03.jpg",
+      "author": "© Steffen Schmitz ( Carschten ) / Wikimedia Commons / CC BY-SA 4.0",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "Ho Chi Minh City — destination reference",
+      "city": "Ho Chi Minh City",
+      "country": "Vietnam",
+      "airports": [
+        "SGN"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/sgn/hero.jpg",
+      "thumb_path": "photos/sgn/thumb.jpg"
+    },
+    "SGU": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:EM_ST._GEORGE,_UTAH_(2624012794).jpg",
+      "author": "Eddie Maloney from North Las Vegas, USA",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "caption": "St. George, Utah — destination reference",
+      "city": "St. George",
+      "country": "United States",
+      "airports": [
+        "SGU"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/sgu/hero.jpg",
+      "thumb_path": "photos/sgu/thumb.jpg"
+    },
+    "SHR": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Main_Street_HD_NRHP_82001837_Sheridan_County,_WY.jpg",
+      "author": "Jon Roanhaus",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "caption": "Sheridan, Wyoming — destination reference",
+      "city": "Sheridan",
+      "country": "United States",
+      "airports": [
+        "SHR"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/shr/hero.jpg",
+      "thumb_path": "photos/shr/thumb.jpg"
+    },
+    "SHV": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Shreveport_LA,_USA_-_panoramio_(6).jpg",
+      "author": "Roman Eugeniusz",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "caption": "Shreveport, Louisiana — destination reference",
+      "city": "Shreveport",
+      "country": "United States",
+      "airports": [
+        "SHV"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/shv/hero.jpg",
+      "thumb_path": "photos/shv/thumb.jpg"
+    },
+    "SJC": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Valencia_Hotel,_Santana_Row_(cropped).jpg",
+      "author": "Payton Chung",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "caption": "San Jose, California — destination reference",
+      "city": "San Jose",
+      "country": "United States",
+      "airports": [
+        "SJC"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/sjc/hero.jpg",
+      "thumb_path": "photos/sjc/thumb.jpg"
+    },
+    "SJD": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:SJCmunicipalhall01.JPG",
+      "author": "Thelmadatter",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "San José del Cabo — destination reference",
+      "city": "San José del Cabo",
+      "country": "Mexico",
+      "airports": [
+        "SJD"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/sjd/hero.jpg",
+      "thumb_path": "photos/sjd/thumb.jpg"
+    },
+    "SJO": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Downtown_San_Jos%C3%A9_City_(Costa_Rica).jpg",
+      "author": "Unknown author Unknown author",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "caption": "San José, Costa Rica — destination reference",
+      "city": "San José",
+      "country": "Costa Rica",
+      "airports": [
+        "SJO"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/sjo/hero.jpg",
+      "thumb_path": "photos/sjo/thumb.jpg"
+    },
+    "SJU": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:2013_Old_San_Juan_01.JPG",
+      "author": "Farragutful",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "caption": "San Juan, Puerto Rico — destination reference",
+      "city": "San Juan",
+      "country": "Puerto Rico",
+      "airports": [
+        "SJU"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/sju/hero.jpg",
+      "thumb_path": "photos/sju/thumb.jpg"
+    },
+    "SKB": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bataille_de_Saint_Kitts_janvier_1782.jpg",
+      "author": "Thomas Maynard",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Bataille_de_Saint_Kitts_janvier_1782.jpg",
+      "caption": "Saint Kitts — destination reference",
+      "city": "Saint Kitts",
+      "country": "St. Kitts & Nevis",
+      "airports": [
+        "SKB"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/skb/hero.jpg",
+      "thumb_path": "photos/skb/thumb.jpg"
+    },
+    "SLC": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:SLC_Skyline_2024.jpg",
+      "author": "Invictus323",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "caption": "Salt Lake City — destination reference",
+      "city": "Salt Lake City",
+      "country": "United States",
+      "airports": [
+        "SLC"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/slc/hero.jpg",
+      "thumb_path": "photos/slc/thumb.jpg"
+    },
+    "SLN": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Salina_water_tower.jpg",
+      "author": "User:Smuckola",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "caption": "Salina, Kansas — destination reference",
+      "city": "Salina",
+      "country": "United States",
+      "airports": [
+        "SLN"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/sln/hero.jpg",
+      "thumb_path": "photos/sln/thumb.jpg"
+    },
+    "SLP": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Catedral_SLP_cielo.jpg",
+      "author": "JaviQuistiano",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "San Luis Potosí (city) — destination reference",
+      "city": "San Luis Potosí",
+      "country": "Mexico",
+      "airports": [
+        "SLP"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/slp/hero.jpg",
+      "thumb_path": "photos/slp/thumb.jpg"
+    },
+    "SMF": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sacramento,_CA_skyline_(cropped).jpg",
+      "author": "Quintin Soloviev",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "caption": "Sacramento, California — destination reference",
+      "city": "Sacramento",
+      "country": "United States",
+      "airports": [
+        "SMF"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/smf/hero.jpg",
+      "thumb_path": "photos/smf/thumb.jpg"
+    },
+    "SNA": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:North_Laguna_Aerial_photo_by_Don_Ramey_Logan.jpg_alt.jpg",
+      "author": "Photograph by Don Ramey Logan",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "Orange County, California — destination reference",
+      "city": "Orange County",
+      "country": "United States",
+      "airports": [
+        "SNA"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/sna/hero.jpg",
+      "thumb_path": "photos/sna/thumb.jpg"
+    },
+    "SNN": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rth_Shannon_Town_02.10.12R_edited-2.jpg",
+      "author": "RuthAS",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "caption": "Shannon, County Clare — destination reference",
+      "city": "Shannon",
+      "country": "Ireland",
+      "airports": [
+        "SNN"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/snn/hero.jpg",
+      "thumb_path": "photos/snn/thumb.jpg"
+    },
+    "SPN": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saipan_at_Night.jpg",
+      "author": "MICHAELeDILLEY",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "Saipan, Northern Mariana Islands — destination reference",
+      "city": "Saipan",
+      "country": "Northern Mariana Islands",
+      "airports": [
+        "SPN"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/spn/hero.jpg",
+      "thumb_path": "photos/spn/thumb.jpg"
+    },
+    "SPU": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Split_080620-133710-IMG_0968x.jpg",
+      "author": "Tatyana Peshkova",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "Split, Croatia — destination reference",
+      "city": "Split",
+      "country": "Croatia",
+      "airports": [
+        "SPU"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/spu/hero.jpg",
+      "thumb_path": "photos/spu/thumb.jpg"
+    },
+    "SRQ": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sarasota_Skyline.jpeg",
+      "author": "Cullen Morgan",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "caption": "Sarasota, Florida — destination reference",
+      "city": "Sarasota",
+      "country": "United States",
+      "airports": [
+        "SRQ"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/srq/hero.jpg",
+      "thumb_path": "photos/srq/thumb.jpg"
+    },
+    "STI": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:SantiagoCitySkyline2.jpg",
+      "author": "derivative work: Fogster ( talk ) [2] : ChezSant",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "caption": "Santiago de los Caballeros — destination reference",
+      "city": "Santiago",
+      "country": "Dominican Republic",
+      "airports": [
+        "STI"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/sti/hero.jpg",
+      "thumb_path": "photos/sti/thumb.jpg"
+    },
+    "STL": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gateway_Arch_-_St._Louis_-_Missouri_(17275578342).jpg",
+      "author": "Sam valadi",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "caption": "St. Louis — destination reference",
+      "city": "St. Louis",
+      "country": "United States",
+      "airports": [
+        "STL"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/stl/hero.jpg",
+      "thumb_path": "photos/stl/thumb.jpg"
+    },
+    "STT": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:View_of_St._Thomas.jpg",
+      "author": "Sunil Pereira",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "caption": "Saint Thomas, U.S. Virgin Islands — destination reference",
+      "city": "Saint Thomas",
+      "country": "U.S. Virgin Islands",
+      "airports": [
+        "STT"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/stt/hero.jpg",
+      "thumb_path": "photos/stt/thumb.jpg"
+    },
+    "STX": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Christiansted,_Saint_Croix,_Virgin_Islands_1a33961v.jpg",
+      "author": "Jack Delano",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Christiansted,_Saint_Croix,_Virgin_Islands_1a33961v.jpg",
+      "caption": "Saint Croix — destination reference",
+      "city": "Saint Croix",
+      "country": "U.S. Virgin Islands",
+      "airports": [
+        "STX"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/stx/hero.jpg",
+      "thumb_path": "photos/stx/thumb.jpg"
+    },
+    "SUN": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Baldmountainid.jpg",
+      "author": "Greg L. Wright - SnapJag",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "caption": "Sun Valley, Idaho — destination reference",
+      "city": "Sun Valley",
+      "country": "United States",
+      "airports": [
+        "SUN"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/sun/hero.jpg",
+      "thumb_path": "photos/sun/thumb.jpg"
+    },
+    "SUX": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Woodbury_County_Courthouse,_Douglas_Street_and_7th_Street,_Sioux_City,_IA_-_53712470546.jpg",
+      "author": "w_lemay",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "caption": "Sioux City, Iowa — destination reference",
+      "city": "Sioux City",
+      "country": "United States",
+      "airports": [
+        "SUX"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/sux/hero.jpg",
+      "thumb_path": "photos/sux/thumb.jpg"
+    },
+    "SXM": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hurricane_Irma_on_Sint_Maarten_(NL)_05.jpg",
+      "author": "Ministry of Defense, Netherlands",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "Sint Maarten — destination reference",
+      "city": "Sint Maarten",
+      "country": "Sint Maarten",
+      "airports": [
+        "SXM"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/sxm/hero.jpg",
+      "thumb_path": "photos/sxm/thumb.jpg"
+    },
+    "SYR": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Syracuse,_New_York_skyline_(cropped).jpg",
+      "author": "Quintin Soloviev",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "caption": "Syracuse, New York — destination reference",
+      "city": "Syracuse",
+      "country": "United States",
+      "airports": [
+        "SYR"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/syr/hero.jpg",
+      "thumb_path": "photos/syr/thumb.jpg"
+    },
+    "TAM": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tampico,_Centro_Historico_(12059306706).jpg",
+      "author": "Comisión Mexicana de Filmaciones from México D. F., México",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "caption": "Tampico — destination reference",
+      "city": "Tampico",
+      "country": "Mexico",
+      "airports": [
+        "TAM"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/tam/hero.jpg",
+      "thumb_path": "photos/tam/thumb.jpg"
+    },
+    "TER": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Terceira_from_space_2020.jpg",
+      "author": "NASA Earth Observatory",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Terceira_from_space_2020.jpg",
+      "caption": "Terceira Island — destination reference",
+      "city": "Terceira",
+      "country": "Portugal",
+      "airports": [
+        "TER"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/ter/hero.jpg",
+      "thumb_path": "photos/ter/thumb.jpg"
+    },
+    "TGZ": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tuxtla_Gutierrez_vista_de_Noche.jpg",
+      "author": "Baquides",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "caption": "Tuxtla Gutiérrez — destination reference",
+      "city": "Tuxtla Gutiérrez",
+      "country": "Mexico",
+      "airports": [
+        "TGZ"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/tgz/hero.jpg",
+      "thumb_path": "photos/tgz/thumb.jpg"
+    },
+    "TKK": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Chuuk.png",
+      "author": "Aotearoa at Polish Wikipedia",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Chuuk.png",
+      "caption": "Chuuk State — destination reference",
+      "city": "Chuuk",
+      "country": "Micronesia",
+      "airports": [
+        "TKK"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/tkk/hero.png",
+      "thumb_path": "photos/tkk/thumb.png"
+    },
+    "TLS": {
+      "airports": [
+        "TLS"
+      ],
+      "status": "review",
+      "attempts": 1,
+      "import_version": 2,
+      "error": "No suitable licensed city or airport photo; Unsupported or incomplete license metadata"
+    },
+    "TLV": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sarona_CBD_01_(cropped).jpg",
+      "author": "Ynhockey",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "Tel Aviv — destination reference",
+      "city": "Tel Aviv",
+      "country": "Israel",
+      "airports": [
+        "TLV"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/tlv/hero.jpg",
+      "thumb_path": "photos/tlv/thumb.jpg"
+    },
+    "TPA": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Downtown_Tampa,_Florida.jpg",
+      "author": "Clément Bardot",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "Tampa, Florida — destination reference",
+      "city": "Tampa",
+      "country": "United States",
+      "airports": [
+        "TPA"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/tpa/hero.jpg",
+      "thumb_path": "photos/tpa/thumb.jpg"
+    },
+    "TPE": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Taipei_Skyline_2022.06.29.jpg",
+      "author": "毛貓大少爺",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "caption": "Taipei — destination reference",
+      "city": "Taipei",
+      "country": "Taiwan",
+      "airports": [
+        "TPE"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/tpe/hero.jpg",
+      "thumb_path": "photos/tpe/thumb.jpg"
+    },
+    "TPQ": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Catedral_de_Tepic,_Nayarit,_MEXICO.jpg",
+      "author": "Christian Frausto Bernal",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "caption": "Tepic — destination reference",
+      "city": "Tepic",
+      "country": "Mexico",
+      "airports": [
+        "TPQ"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/tpq/hero.jpg",
+      "thumb_path": "photos/tpq/thumb.jpg"
+    },
+    "TQO": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tulum_2.jpg",
+      "author": "Popo le Chien",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "caption": "Tulum — destination reference",
+      "city": "Tulum",
+      "country": "Mexico",
+      "airports": [
+        "TQO"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/tqo/hero.jpg",
+      "thumb_path": "photos/tqo/thumb.jpg"
+    },
+    "TUL": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tulsa_skyline_aerial,_April_2023.jpg",
+      "author": "Nils Huenerfuerst",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "Tulsa, Oklahoma — destination reference",
+      "city": "Tulsa",
+      "country": "United States",
+      "airports": [
+        "TUL"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/tul/hero.jpg",
+      "thumb_path": "photos/tul/thumb.jpg"
+    },
+    "TUS": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:View_of_Tucson_from_Sentinel_Peak_2.jpg",
+      "author": "John Diebolt",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:View_of_Tucson_from_Sentinel_Peak_2.jpg",
+      "caption": "Tucson, Arizona — destination reference",
+      "city": "Tucson",
+      "country": "United States",
+      "airports": [
+        "TUS"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/tus/hero.jpg",
+      "thumb_path": "photos/tus/thumb.jpg"
+    },
+    "TVC": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:View_of_Downtown_Traverse_City.jpg",
+      "author": "Phoenix-Five",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "caption": "Traverse City, Michigan — destination reference",
+      "city": "Traverse City",
+      "country": "United States",
+      "airports": [
+        "TVC"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/tvc/hero.jpg",
+      "thumb_path": "photos/tvc/thumb.jpg"
+    },
+    "TYS": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Four-market-square-tn1.jpg",
+      "author": "Brian Stansberry",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "caption": "Knoxville, Tennessee — destination reference",
+      "city": "Knoxville",
+      "country": "United States",
+      "airports": [
+        "TYS"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/tys/hero.jpg",
+      "thumb_path": "photos/tys/thumb.jpg"
+    },
+    "UBN": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:UB_downtown.jpg",
+      "author": "Zazaa Mongolia",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "Ulaanbaatar — destination reference",
+      "city": "Ulaanbaatar",
+      "country": "Mongolia",
+      "airports": [
+        "UBN"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/ubn/hero.jpg",
+      "thumb_path": "photos/ubn/thumb.jpg"
+    },
+    "UIO": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:FACHADA_ASAMBLEA_NACIONAL._QUITO,_20_DE_FEBRERO_2020._01.jpg",
+      "author": "Asamblea Nacional del Ecuador",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "caption": "Quito — destination reference",
+      "city": "Quito",
+      "country": "Ecuador",
+      "airports": [
+        "UIO"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/uio/hero.jpg",
+      "thumb_path": "photos/uio/thumb.jpg"
+    },
+    "UVF": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:At_the_top_of_Pigeon_Island.jpg",
+      "author": "Lii",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:At_the_top_of_Pigeon_Island.jpg",
+      "caption": "Saint Lucia — destination reference",
+      "city": "Saint Lucia",
+      "country": "St. Lucia",
+      "airports": [
+        "UVF"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/uvf/hero.jpg",
+      "thumb_path": "photos/uvf/thumb.jpg"
+    },
+    "VCE": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Venezia_aerial_view.jpg",
+      "author": "kallerna",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "Venice — destination reference",
+      "city": "Venice",
+      "country": "Italy",
+      "airports": [
+        "VCE"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/vce/hero.jpg",
+      "thumb_path": "photos/vce/thumb.jpg"
+    },
+    "VCT": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Goingtovic.jpg",
+      "author": "Justin65656 at English Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "caption": "Victoria, Texas — destination reference",
+      "city": "Victoria",
+      "country": "United States",
+      "airports": [
+        "VCT"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/vct/hero.jpg",
+      "thumb_path": "photos/vct/thumb.jpg"
+    },
+    "VER": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Teatro_Francisco_Javier_Clavijero.jpg",
+      "author": "Alejandro borbolla",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "caption": "Veracruz (city) — destination reference",
+      "city": "Veracruz",
+      "country": "Mexico",
+      "airports": [
+        "VER"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/ver/hero.jpg",
+      "thumb_path": "photos/ver/thumb.jpg"
+    },
+    "VLC": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Malvarrosa_Beach,_Valencia,_Spain_(29812271043).jpg",
+      "author": "Boris Dzhingarov",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "caption": "Valencia — destination reference",
+      "city": "Valencia",
+      "country": "Spain",
+      "airports": [
+        "VLC"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/vlc/hero.jpg",
+      "thumb_path": "photos/vlc/thumb.jpg"
+    },
+    "XNA": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dickson_Street_(Fayetteville,_Arkansas_-_2006).jpg",
+      "author": "Rmcclen at en.wikipedia",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Dickson_Street_(Fayetteville,_Arkansas_-_2006).jpg",
+      "caption": "Northwest Arkansas — destination reference",
+      "city": "Northwest Arkansas",
+      "country": "United States",
+      "airports": [
+        "XNA"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/xna/hero.jpg",
+      "thumb_path": "photos/xna/thumb.jpg"
+    },
+    "XPL": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ciudad_de_Comayagua_collague.jpg",
+      "author": "Luis Alfredo Romero",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "Comayagua — destination reference",
+      "city": "Comayagua",
+      "country": "Honduras",
+      "airports": [
+        "XPL"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/xpl/hero.jpg",
+      "thumb_path": "photos/xpl/thumb.jpg"
+    },
+    "XWA": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Williston,_North_Dakota_10-18-2008.jpg",
+      "author": "Andrew Filer from Seattle (ex-Minneapolis)",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "caption": "Williston, North Dakota — destination reference",
+      "city": "Williston",
+      "country": "United States",
+      "airports": [
+        "XWA"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/xwa/hero.jpg",
+      "thumb_path": "photos/xwa/thumb.jpg"
+    },
+    "YAP": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Community_house_of_Yorlap_(Yap_Islands)_with_stone_money_made_in_Palau_NOAA.jpg",
+      "author": "Dr. James P. McVey, NOAA Sea Grant Program",
+      "license": "Public domain",
+      "license_url": "https://commons.wikimedia.org/wiki/File:Community_house_of_Yorlap_(Yap_Islands)_with_stone_money_made_in_Palau_NOAA.jpg",
+      "caption": "Yap — destination reference",
+      "city": "Yap",
+      "country": "Micronesia",
+      "airports": [
+        "YAP"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/yap/hero.jpg",
+      "thumb_path": "photos/yap/thumb.jpg"
+    },
+    "YEG": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Alberta_Legislature_Building_at_night.jpg",
+      "author": "Hugh Lee",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "caption": "Edmonton — destination reference",
+      "city": "Edmonton",
+      "country": "Canada",
+      "airports": [
+        "YEG"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/yeg/hero.jpg",
+      "thumb_path": "photos/yeg/thumb.jpg"
+    },
+    "YHZ": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Halifax_Harbour_Sunset_Skyline,_Nova_Scotia_(24237034620).jpg",
+      "author": "Tony Webster from Minneapolis, Minnesota",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "caption": "Halifax, Nova Scotia — destination reference",
+      "city": "Halifax",
+      "country": "Canada",
+      "airports": [
+        "YHZ"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/yhz/hero.jpg",
+      "thumb_path": "photos/yhz/thumb.jpg"
+    },
+    "YOW": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Downtown_Ottawa_2022.jpg",
+      "author": "Harleyd613",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "Ottawa — destination reference",
+      "city": "Ottawa",
+      "country": "Canada",
+      "airports": [
+        "YOW"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/yow/hero.jpg",
+      "thumb_path": "photos/yow/thumb.jpg"
+    },
+    "YQB": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Quebec_City_in_September_2026.jpg",
+      "author": "Hayden Soloviev",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "caption": "Quebec City — destination reference",
+      "city": "Québec City",
+      "country": "Canada",
+      "airports": [
+        "YQB"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/yqb/hero.jpg",
+      "thumb_path": "photos/yqb/thumb.jpg"
+    },
+    "YQR": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Regina,_Saskatchewan.jpg",
+      "author": "Quintin Soloviev",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "caption": "Regina, Saskatchewan — destination reference",
+      "city": "Regina",
+      "country": "Canada",
+      "airports": [
+        "YQR"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/yqr/hero.jpg",
+      "thumb_path": "photos/yqr/thumb.jpg"
+    },
+    "YUL": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Montreal,_Quebec_skyline.jpg",
+      "author": "Quintin Soloviev",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "caption": "Montreal — destination reference",
+      "city": "Montréal",
+      "country": "Canada",
+      "airports": [
+        "YUL"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/yul/hero.jpg",
+      "thumb_path": "photos/yul/thumb.jpg"
+    },
+    "YWG": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Winnipeg,_Manitoba.jpg",
+      "author": "Quintin Soloviev",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "caption": "Winnipeg — destination reference",
+      "city": "Winnipeg",
+      "country": "Canada",
+      "airports": [
+        "YWG"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/ywg/hero.jpg",
+      "thumb_path": "photos/ywg/thumb.jpg"
+    },
+    "YYC": {
+      "source_url": "https://commons.wikimedia.org/wiki/File:Downtown_Calgary_2020-4.jpg",
+      "author": "AceYYC",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "caption": "Calgary — destination reference",
+      "city": "Calgary",
+      "country": "Canada",
+      "airports": [
+        "YYC"
+      ],
+      "status": "ready",
+      "photo_kind": "city",
+      "import_version": 2,
+      "hero_path": "photos/yyc/hero.jpg",
+      "thumb_path": "photos/yyc/thumb.jpg"
     }
   }
 }
