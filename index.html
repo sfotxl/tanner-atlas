@@ -338,7 +338,7 @@ function guidesDirectory(){
  $("guidesDirectory").innerHTML=`<a class="back" href="#/">← All departures</a><div class="fishhero"><div class="eyebrow">THE TANNER ATLAS / FIELD GUIDES</div><h1>${ai("explore","lead")} Field guides</h1><p>Find your adventure, wherever you land.</p></div><div class="atlas-guide-directory">${list.map(([key,label,desc])=>`<a href="#/${key}"><div class="atlas-guide-icon">${ai(key,"mark")}</div><h2>${label} ↗</h2><p>${desc}</p></a>`).join("")}</div>${plannedModuleMarkup()}`;
 }
 function updateWayfinding(){
- const key=location.hash.replace(/^#\\/?/,"").split("/")[0].toLowerCase();
+ const key=(location.hash.replace(/^#/,"").split("/").filter(Boolean)[0]||"").toLowerCase();
  const section=key==="saved"?"saved": ["guides","run","fish","play","listen","read"].includes(key)?"guides":key==="research"?"":"departures";
  for(const n of document.querySelectorAll("[data-wayfinding]")){if(n.dataset.wayfinding===section)n.setAttribute("aria-current","page");else n.removeAttribute("aria-current")}
  const menu=$("atlas-menu");if(menu)menu.open=false;
