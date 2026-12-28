@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "coverage": "Published route reference: September 2026 mainline and Express airport lists, with selected December 2026 published updates. Seasonal, future or changed service may appear. Not a live or exhaustive timetable. Routes modeled as bidirectional airport pairs.",
+  "coverage": "Route reference compiled from September 2026 published United and United Express airport-pair lists plus selected later published updates, reviewed December 28, 2026. May include seasonal or announced service; not live, not guaranteed exhaustive. Airport pairs are displayed in both directions for network planning; check the actual date and direction with United.",
   "sources": [
     {
       "name": "United Airlines route reference",
@@ -29,6 +29,18 @@
     {
       "name": "West Palm Beach code change",
       "url": "https://flydjt.org/about/name-change-faqs/"
+    },
+    {
+      "name": "Owensboro airport — United Express routes",
+      "url": "https://www.flyowb.com/"
+    },
+    {
+      "name": "USVI — announced St. Croix nonstop service",
+      "url": "https://www.visitusvi.com/press-release/united-airlines-announces-new-nonstop-service-linking-st-croix-us-virgin-islands-to-newark-new-york/"
+    },
+    {
+      "name": "United Island Hopper — December segment schedule",
+      "url": "https://www.flightstats.com/v2/flight-tracker/UA/154?date=18&flightId=1425519309&month=12&year=2026"
     }
   ],
   "aliases": {
@@ -596,6 +608,9 @@
       ],
       "YYZ": [
         "express"
+      ],
+      "STX": [
+        "published update"
       ]
     },
     "AGP": {
@@ -2591,6 +2606,9 @@
         "express"
       ],
       "YYZ": [
+        "express"
+      ],
+      "OWB": [
         "express"
       ]
     },
@@ -4678,6 +4696,9 @@
         "express"
       ],
       "XNA": [
+        "express"
+      ],
+      "OWB": [
         "express"
       ]
     },
@@ -8134,6 +8155,19 @@
     },
     "CNY": {
       "DEN": [
+        "published update"
+      ]
+    },
+    "OWB": {
+      "ORD": [
+        "express"
+      ],
+      "IAD": [
+        "express"
+      ]
+    },
+    "STX": {
+      "EWR": [
         "published update"
       ]
     }
