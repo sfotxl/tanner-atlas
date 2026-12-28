@@ -1,35 +1,8 @@
-/* Tanner Atlas world route map. Imported flight data remains in memory. */
-window.AtlasMap=(function atlasMapModule(){
-  let dataPromise, currentRoot, imported=[], importedStats=null, mode="airports", origin="IAH", destination="FCO", zoom=1, center=[500,250], chosen="";
+/* Tanner Atlas United nonstop route explorer */
+window.AtlasMap=(function networkModule(){
+  let dataPromise, currentRoot, selectedOrigin="IAH", zoom=1, center=[500,250];
   const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
-  function csvRows(text){
-    const out=[];let row=[],field="",quoted=false;
-    for(let i=0;i<text.length;i++){
-      const c=text[i];
-      if(c==='"'){if(quoted&&text[i+1]==='"'){field+='"';i++}else quoted=!quoted}
-      else if(c===","&&!quoted){row.push(field);field=""}
-      else if((c==="\n"||c==="\r")&&!quoted){if(c==="\r"&&text[i+1]==="\n")i++;row.push(field);if(row.some(Boolean))out.push(row);row=[];field=""}
-      else field+=c;
-    }
-    if(quoted)throw Error("Unclosed quotation in CSV");
-    if(field||row.length){row.push(field);out.push(row)}
-    return out;
-  }
-  function parseHistory(text,coords){
-    const rows=csvRows(text.replace(/^\uFEFF/,"")),headers=(rows.shift()||[]).map(x=>x.trim().toLowerCase());
-    const from=headers.indexOf("from"),to=headers.indexOf("to"),cancel=headers.indexOf("canceled"),divert=headers.indexOf("diverted to");
-    if(from<0||to<0)throw Error("FlightMemory CSV must contain From and To columns.");
-    const pairs=new Map(),airports=new Set(),missing=new Set();let flights=0,skipped=0;
-    for(const row of rows){
-      if(cancel>=0&&!["","0","false","no","n"].includes(String(row[cancel]||"").trim().toLowerCase())){skipped++;continue}
-      const a=String(row[from]||"").trim().toUpperCase(),b=String((divert>=0&&row[divert])||row[to]||"").trim().toUpperCase();
-      if(!/^[A-Z0-9]{3}$/.test(a)||!/^[A-Z0-9]{3}$/.test(b)||a===b){skipped++;continue}
-      if(!coords[a]||!coords[b]){if(!coords[a])missing.add(a);if(!coords[b])missing.add(b);skipped++;continue}
-      const key=[a,b].sort().join("|");const item=pairs.get(key)||{from:key.split("|")[0],to:key.split("|")[1],count:0};item.count++;pairs.set(key,item);airports.add(a);airports.add(b);flights++;
-    }
-    return {routes:[...pairs.values()],flights,airports:[...airports],skipped,missing:[...missing]};
-  }
-  const rad=x=>x*Math.PI/180,deg=x=>x*180/Math.PI;
+    const rad=x=>x*Math.PI/180,deg=x=>x*180/Math.PI;
   const xyz=p=>[Math.cos(rad(p[0]))*Math.cos(rad(p[1])),Math.cos(rad(p[0]))*Math.sin(rad(p[1])),Math.sin(rad(p[0]))];
   const project=p=>[(p[1]+180)*1000/360,(90-p[0])*500/180];
   function greatCircle(a,b){
@@ -50,50 +23,63 @@ window.AtlasMap=(function atlasMapModule(){
     }
     return {path,miles:angle*3958.76};
   }
-  function load(){if(!dataPromise)dataPromise=fetch("atlas-map-data.json").then(r=>{if(!r.ok)throw Error("Map data unavailable");return r.json()}).catch(e=>{dataPromise=null;throw e});return dataPromise}
-  function mount(root,airports,visited){
-    currentRoot=root;root.innerHTML=`<a class="back" href="#/">← All departures</a><div class="fishhero"><div class="eyebrow">THE TANNER ATLAS / CARTOGRAPHY</div><h1>World route map ↗</h1><p>Explore the atlas from above. Draw a route or import your flight history.</p></div><div class="route-map-loading" role="status">Loading world map…</div>`;
-    load().then(data=>{if(currentRoot!==root||root.classList.contains("hidden"))return;render(root,airports,visited,data)}).catch(()=>{if(currentRoot===root)root.querySelector(".route-map-loading").textContent="The map couldn't load. Return to Departures and try again."});
+
+  function routesFrom(network,coords,origin){
+    return Object.entries(network.routes[origin]||{}).filter(([code])=>code!==origin&&coords[code]).map(([code,kinds])=>({code,kinds,miles:greatCircle(coords[origin],coords[code]).miles}));
   }
-  function render(root,airports,visited,data){
-    const coords=data.coordinates,atlas=new Map(airports.map(a=>[a.code,a])),mapped=airports.filter(a=>coords[a.code]),opts=mapped.slice().sort((a,b)=>a.city.localeCompare(b.city)).map(a=>`<option value="${esc(a.code)}">${esc(a.code+" · "+a.city)}</option>`).join("");
-    root.innerHTML=`<a class="back" href="#/">← All departures</a><div class="fishhero"><div class="eyebrow">THE TANNER ATLAS / CARTOGRAPHY</div><h1>World route map ↗</h1><p>Explore the world one airport at a time.</p></div><div class="route-map-toolbar" role="group" aria-label="Map mode"><button type="button" data-map-mode="airports">Destinations</button><button type="button" data-map-mode="plot">Draw a route</button><button type="button" data-map-mode="history">Flight history</button></div><div class="route-map-plot" id="route-map-plot"><label>From<select id="map-origin">${opts}</select></label><label>To<select id="map-destination">${opts}</select></label><div id="map-distance" role="status"></div><small>Illustrative great-circle line, not a confirmed nonstop service or actual flight track.</small></div><div class="route-map-import" id="route-map-import"><label for="map-flight-file">Load FlightMemory CSV (private)</label><input id="map-flight-file" type="file" accept=".csv,text/csv"><button id="map-clear-history" type="button">Clear</button><p class="fishnote">Only airport pairs and counts are retained in this open tab. Your file, dates and flight details are not uploaded or saved.</p><p id="map-import-message" role="status"></p></div><div class="route-map-frame"><div class="route-map-tools" aria-label="Map zoom"><button type="button" id="map-zoom-in" aria-label="Zoom in">+</button><button type="button" id="map-zoom-out" aria-label="Zoom out">−</button><button type="button" id="map-reset">Reset</button></div><svg id="route-world" viewBox="0 0 1000 500" xmlns="http://www.w3.org/2000/svg" aria-label="World map of airport locations and route lines" role="group"><rect width="1000" height="500" fill="#0b3029"/><g stroke="#45685a" stroke-width=".5" opacity=".5">${Array.from({length:11},(_,i)=>`<path d="M${(i+1)*1000/12},0V500"/>`).join("")}${Array.from({length:5},(_,i)=>`<path d="M0,${(i+1)*500/6}H1000"/>`).join("")}</g><g fill="#285845" stroke="#719487" stroke-width=".45" fill-rule="evenodd">${data.land.map(p=>`<path d="${esc(p)}"/>`).join("")}</g><g id="route-lines"></g><g id="route-dots"></g></svg></div><div class="route-map-legend"><span>● Atlas airport</span><span class="route-map-gold">● Kalani's flight-history airport</span><span class="route-map-cyan">━ Drawn route</span></div><div id="route-map-summary" role="status"></div><div id="route-map-airport" aria-live="polite"></div><label class="route-map-find">Find an airport <select id="map-airport-find"><option value="">Select a destination</option>${opts}</select></label><p class="fishnote">${mapped.length} of ${airports.length} atlas entries have matching IATA airport coordinates. Unmatched codes are omitted rather than placed incorrectly. Historical airport codes may refer to closed airports. This is not a live schedule or navigation chart.</p><p class="fishnote">Map: <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener noreferrer">Natural Earth (public domain)</a> · Coordinates: <a href="https://openflights.org/data" target="_blank" rel="noopener noreferrer">OpenFlights / OurAirports</a>, <a href="https://opendatacommons.org/licenses/odbl/1-0/" target="_blank" rel="noopener noreferrer">ODbL 1.0</a>; contents DbCL 1.0. <a href="atlas-map-data.json">Download map data</a>.</p>`;
-    const $=id=>root.querySelector("#"+id),svg=$("route-world"),from=$("map-origin"),to=$("map-destination");from.value=origin;to.value=destination;
+  function load(){
+    if(!dataPromise)dataPromise=Promise.all(["atlas-map-data.json","atlas-united-routes.json"].map(url=>fetch(url).then(r=>{if(!r.ok)throw Error("Map data unavailable");return r.json()}))).then(([geo,network])=>{for(const [code,old] of Object.entries(network.aliases||{}))if(!geo.coordinates[code]&&geo.coordinates[old])geo.coordinates[code]=geo.coordinates[old];return {geo,network}}).catch(e=>{dataPromise=null;throw e});
+    return dataPromise;
+  }
+  function mount(root,airports,visited,initial){
+    if(initial&&/^[A-Z0-9]{3}$/.test(initial))selectedOrigin=initial;
+    currentRoot=root;
+    root.innerHTML='<a class="back" href="#/">← All departures</a><div class="fishhero"><div class="eyebrow">THE TANNER ATLAS / CARTOGRAPHY</div><h1>United route network</h1><p>Pick a departure airport and discover where United flies nonstop.</p></div><div class="route-map-loading" role="status">Loading world map…</div>';
+    load().then(data=>{if(currentRoot===root&&!root.classList.contains("hidden"))render(root,airports,visited,data)}).catch(()=>{const el=root.querySelector(".route-map-loading");if(currentRoot===root&&el)el.textContent="The route map couldn't load. Return to Departures and try again."});
+  }
+  function render(root,airports,visited,{geo,network}){
+    const coords=geo.coordinates,atlas=new Map(airports.map(a=>[a.code,a]));
+    const name=code=>atlas.get(code)?.city||coords[code]?.[2]||code;
+    const all=[...new Set([...airports.map(a=>a.code),...Object.keys(network.routes)])].filter(c=>coords[c]).sort((a,b)=>name(a).localeCompare(name(b))||a.localeCompare(b));
+    if(!all.includes(selectedOrigin))selectedOrigin=all.includes("IAH")?"IAH":all[0];
+    const opts=all.map(c=>`<option value="${esc(c)}">${esc(c+" · "+name(c))}</option>`).join("");
+    root.innerHTML=`<a class="back" href="#/">← All departures</a><div class="fishhero"><div class="eyebrow">THE TANNER ATLAS / CARTOGRAPHY</div><h1>United route network</h1><p>Pick an airport to see its published United and United Express nonstop connections.</p></div><div class="route-network-control"><label for="map-origin">Where are you departing from?</label><select id="map-origin">${opts}</select><div class="route-network-hubs" role="group" aria-label="United hubs">${["IAH","ORD","DEN","EWR","IAD","SFO","LAX","GUM","NRT"].filter(c=>all.includes(c)).map(c=>`<button type="button" data-origin="${c}">${c}</button>`).join("")}</div><div id="map-origin-summary" aria-live="polite"></div></div><div class="route-map-frame"><div class="route-map-tools" aria-label="Map zoom"><button type="button" id="map-zoom-in" aria-label="Zoom in">+</button><button type="button" id="map-zoom-out" aria-label="Zoom out">−</button><button type="button" id="map-reset">Reset</button></div><svg id="route-world" viewBox="0 0 1000 500" xmlns="http://www.w3.org/2000/svg" aria-label="World map of United route connections" role="group"><rect width="1000" height="500" fill="#0b3029"/><g stroke="#45685a" stroke-width=".5" opacity=".5">${Array.from({length:11},(_,i)=>`<path d="M${(i+1)*1000/12},0V500"/>`).join("")}${Array.from({length:5},(_,i)=>`<path d="M0,${(i+1)*500/6}H1000"/>`).join("")}</g><g fill="#285845" stroke="#719487" stroke-width=".45" fill-rule="evenodd">${geo.land.map(p=>`<path d="${esc(p)}"/>`).join("")}</g><g id="route-lines"></g><g id="route-dots"></g></svg></div><div class="route-map-legend"><span class="route-map-cyan">● Nonstop connection / route</span><span class="route-map-gold">● Kalani's flight-history airport</span><span>◉ Selected origin</span><span>● Other airport</span></div><p class="fishnote">Tap an airport dot to make it the new origin. Zoom and drag to explore. Lines illustrate great-circle routes, not actual flight tracks.</p><div class="route-network-list-heading"><h2 id="map-list-title">Nonstop destinations</h2><label><span class="route-network-sr">Filter destinations</span><input id="map-route-filter" type="search" placeholder="Filter destinations"></label></div><div id="map-route-list" class="route-network-list"></div><div class="route-network-source"><p class="fishnote">${esc(network.coverage)} <a href="https://www.united.com/en/us" target="_blank" rel="noopener noreferrer">Check dates with United ↗</a></p><details><summary>Route data sources and map attribution</summary><ul>${network.sources.map(s=>`<li><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.name)} ↗</a></li>`).join("")}</ul><p class="fishnote">Map: <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener noreferrer">Natural Earth (public domain)</a> · Coordinates: <a href="https://openflights.org/data" target="_blank" rel="noopener noreferrer">OpenFlights / OurAirports</a>, <a href="https://opendatacommons.org/licenses/odbl/1-0/" target="_blank" rel="noopener noreferrer">ODbL 1.0</a>; contents DbCL 1.0.</p><p class="fishnote"><a href="atlas-united-routes.json">Download route reference</a> · <a href="atlas-map-data.json">Download map data</a></p></details></div>`;
+    const $=id=>root.querySelector("#"+id),svg=$("route-world"),from=$("map-origin"),filter=$("map-route-filter");
     function viewport(){const w=1000/zoom,h=500/zoom;center[0]=Math.max(w/2,Math.min(1000-w/2,center[0]));center[1]=Math.max(h/2,Math.min(500-h/2,center[1]));svg.setAttribute("viewBox",`${center[0]-w/2} ${center[1]-h/2} ${w} ${h}`)}
-    function selectAirport(code,focus=false){
-      chosen=code;const a=atlas.get(code),p=coords[code];if(!p)return;
-      $("route-map-airport").innerHTML=`<div class="route-map-selection"><strong>${esc(code)} · ${esc(a?.city||p[2])}</strong><span>${esc(a?.country||"Flight-history airport")}</span>${a?`<a class="fishlink" href="#/${esc(code)}">Explore destination ↗</a>`:""}<button type="button" id="map-use-origin">Use as origin</button><button type="button" id="map-use-destination">Use as destination</button></div>`;
-      if(a){$("map-use-origin").onclick=()=>{origin=code;from.value=code;mode="plot";draw()};$("map-use-destination").onclick=()=>{destination=code;to.value=code;mode="plot";draw()}}else{$("map-use-origin").remove();$("map-use-destination").remove()}
-      if(focus){center=project(p);zoom=3;viewport()}drawDots();
-    }
-    function drawDots(){
-      const items=mode==="history"&&importedStats?importedStats.airports.map(code=>({code,city:atlas.get(code)?.city||coords[code][2]})):mapped;
-      const emph=new Set(mode==="plot"?[origin,destination]:[]),gold=code=>mode==="history"||visited.has(code);
-      $("route-dots").innerHTML=items.map(a=>{const [x,y]=project(coords[a.code]),selected=emph.has(a.code)||chosen===a.code;return `<circle cx="${x.toFixed(2)}" cy="${y.toFixed(2)}" r="${selected?4:gold(a.code)?2.4:1.55}" fill="${selected?"#9de9f2":gold(a.code)?"#ffe4a8":"#b9d1c4"}" opacity="${selected||gold(a.code)?1:.75}" stroke="${selected?"#082b22":"none"}" stroke-width=".8" data-map-code="${esc(a.code)}"><title>${esc(a.code+" · "+a.city)}</title></circle>`}).join("");
+    function select(code){if(!all.includes(code))return;selectedOrigin=code;filter.value="";zoom=1;center=[500,250];draw()}
+    function list(routes){
+      const q=filter.value.trim().toLowerCase();
+      const filtered=routes.filter(r=>`${r.code} ${name(r.code)} ${atlas.get(r.code)?.country||""}`.toLowerCase().includes(q));
+      $("map-list-title").textContent=`Nonstop destinations (${filtered.length})`;
+      $("map-route-list").innerHTML=filtered.length?filtered.map(r=>{
+        const a=atlas.get(r.code),kind=r.kinds.includes("mainline")&&r.kinds.includes("express")?"United / Express":r.kinds.includes("express")?"United Express":r.kinds.includes("mainline")?"United":"Published update";
+        return `<article class="route-network-row"><div class="route-network-code">${esc(r.code)}${visited.has(r.code)?'<span title="Kalani’s flight-history airport">✦</span>':""}</div><div class="route-network-name"><strong>${esc(name(r.code))}</strong><small>${esc(a?.country||"")} · ${Math.round(r.miles).toLocaleString()} mi · ${kind}</small></div><div class="route-network-actions"><button type="button" data-origin="${esc(r.code)}">Routes ↗</button>${a?`<a class="fishlink" href="#/${esc(r.code)}">Guide ↗</a>`:""}</div></article>`;
+      }).join(""):`<p class="fishnote">${q?"No matches for that filter.":"No published connections in the current reference. Check United for the latest service."}</p>`;
     }
     function draw(){
-      for(const b of root.querySelectorAll("[data-map-mode]"))b.setAttribute("aria-pressed",String(b.dataset.mapMode===mode));
-      $("route-map-plot").hidden=mode!=="plot";$("route-map-import").hidden=mode!=="history";
-      let routes=[],summary=`${mapped.length} mapped destinations`;
-      if(mode==="plot"&&coords[origin]&&coords[destination]&&origin!==destination){routes=[{from:origin,to:destination,count:1}];const miles=greatCircle(coords[origin],coords[destination]).miles;$("map-distance").textContent=`${origin} → ${destination} · ${Math.round(miles).toLocaleString()} mi / ${Math.round(miles*1.609344).toLocaleString()} km`;summary="Illustrative great-circle route"}
-      else if(mode==="plot"){$("map-distance").textContent="Choose two different airports."}
-      if(mode==="history"){
-        routes=imported;summary=importedStats?`${importedStats.flights} flights · ${routes.length} distinct routes · ${importedStats.airports.length} airports${importedStats.skipped?` · ${importedStats.skipped} skipped records`:""}`:"Import a CSV to display your flown routes.";
-        $("map-import-message").textContent=importedStats?.missing.length?`Unmapped airport codes: ${importedStats.missing.join(", ")}`:"";
-      }
-      $("route-lines").innerHTML=routes.map(r=>`<path d="${greatCircle(coords[r.from],coords[r.to]).path}" fill="none" stroke="${mode==="history"?"#ffe4a8":"#9de9f2"}" stroke-width="${mode==="history"?Math.min(2.8,.55+Math.sqrt(r.count)*.27):2.2}" opacity="${mode==="history"?.65:1}" stroke-linecap="round"><title>${esc(r.from+" ↔ "+r.to+(mode==="history"?` · ${r.count} flights`:""))}</title></path>`).join("");
-      $("route-map-summary").textContent=summary;drawDots();viewport();
+      const a=atlas.get(selectedOrigin),routes=routesFrom(network,coords,selectedOrigin).sort((x,y)=>name(x.code).localeCompare(name(y.code))||x.code.localeCompare(y.code));
+      const linked=new Set(routes.map(r=>r.code));from.value=selectedOrigin;
+      for(const b of root.querySelectorAll(".route-network-hubs [data-origin]"))b.setAttribute("aria-pressed",String(b.dataset.origin===selectedOrigin));
+      $("map-origin-summary").innerHTML=`<div class="route-network-origin"><strong>${esc(selectedOrigin)} · ${esc(name(selectedOrigin))}</strong><span>${routes.length} published nonstop connection${routes.length===1?"":"s"}</span>${a?`<a class="fishlink" href="#/${esc(selectedOrigin)}">Explore destination ↗</a>`:""}</div>`;
+      $("route-lines").innerHTML=routes.map(r=>`<path class="route-network-arc" d="${greatCircle(coords[selectedOrigin],coords[r.code]).path}" fill="none" stroke="#9de9f2" stroke-width="${routes.length>70?.9:1.65}" opacity="${routes.length>70?.46:.8}" stroke-linecap="round" pointer-events="none"><title>${esc(selectedOrigin+" ↔ "+r.code)}</title></path>`).join("");
+      const order=[...all.filter(c=>c!==selectedOrigin&&!linked.has(c)),...routes.map(r=>r.code),selectedOrigin];
+      $("route-dots").innerHTML=order.map(code=>{
+        const [x,y]=project(coords[code]),origin=code===selectedOrigin,connected=linked.has(code),gold=visited.has(code),fill=origin?"#ffffff":gold?"#ffe4a8":connected?"#9de9f2":"#b9d1c4";
+        return `<g data-map-code="${esc(code)}" class="route-airport-dot"><circle cx="${x.toFixed(2)}" cy="${y.toFixed(2)}" r="${origin?9:connected?5:3.8}" fill="transparent" pointer-events="all"/><circle cx="${x.toFixed(2)}" cy="${y.toFixed(2)}" r="${origin?4.5:connected?2.5:1.35}" fill="${fill}" stroke="${origin?"#ffe4a8":connected&&gold?"#9de9f2":"none"}" stroke-width="${origin?2:1}" opacity="${origin||connected||gold?1:.45}" pointer-events="none"/><title>${esc(code+" · "+name(code))}</title></g>`;
+      }).join("");
+      list(routes);viewport();
     }
-    for(const b of root.querySelectorAll("[data-map-mode]"))b.onclick=()=>{mode=b.dataset.mapMode;draw()};
-    from.onchange=()=>{origin=from.value;draw()};to.onchange=()=>{destination=to.value;draw()};
-    $("map-flight-file").onchange=async e=>{const file=e.target.files?.[0];if(!file)return;if(file.size>5000000){$("map-import-message").textContent="Please use a CSV smaller than 5 MB.";return}try{const result=parseHistory(await file.text(),coords);imported=result.routes;importedStats=result;mode="history";draw()}catch(error){$("map-import-message").textContent=error.message||"Unable to read CSV."}finally{e.target.value=""}};
-    $("map-clear-history").onclick=()=>{imported=[];importedStats=null;draw()};
-    $("map-airport-find").onchange=e=>{if(e.target.value)selectAirport(e.target.value,true)};
-    svg.addEventListener("click",e=>{const code=e.target.getAttribute("data-map-code");if(code)selectAirport(code)});
-    $("map-zoom-in").onclick=()=>{zoom=Math.min(8,zoom*1.5);viewport()};$("map-zoom-out").onclick=()=>{zoom=Math.max(1,zoom/1.5);viewport()};$("map-reset").onclick=()=>{zoom=1;center=[500,250];viewport()};
-    // Pointer drag for pan; a click still selects airport markers.
-    let drag=null;svg.addEventListener("pointerdown",e=>{if(e.target.hasAttribute("data-map-code"))return;drag={x:e.clientX,y:e.clientY,center:[...center]};svg.setPointerCapture?.(e.pointerId)});svg.addEventListener("pointermove",e=>{if(!drag)return;const b=svg.getBoundingClientRect();center=[drag.center[0]-(e.clientX-drag.x)*1000/zoom/b.width,drag.center[1]-(e.clientY-drag.y)*500/zoom/b.height];viewport()});for(const type of ["pointerup","pointercancel"])svg.addEventListener(type,()=>{drag=null});
+    from.onchange=()=>select(from.value);
+    filter.oninput=()=>list(routesFrom(network,coords,selectedOrigin).sort((x,y)=>name(x.code).localeCompare(name(y.code))||x.code.localeCompare(y.code)));
+    root.onclick=e=>{const b=e.target.closest("[data-origin]");if(b){select(b.dataset.origin);$("map-origin").focus({preventScroll:true})}};
+    svg.addEventListener("click",e=>{const mark=e.target.closest("[data-map-code]");if(mark)select(mark.dataset.mapCode)});
+    $("map-zoom-in").onclick=()=>{zoom=Math.min(8,zoom*1.5);viewport()};
+    $("map-zoom-out").onclick=()=>{zoom=Math.max(1,zoom/1.5);viewport()};
+    $("map-reset").onclick=()=>{zoom=1;center=[500,250];viewport()};
+    let drag=null;svg.addEventListener("pointerdown",e=>{if(e.target.closest("[data-map-code]"))return;drag={x:e.clientX,y:e.clientY,center:[...center]};svg.setPointerCapture?.(e.pointerId)});
+    svg.addEventListener("pointermove",e=>{if(!drag)return;const b=svg.getBoundingClientRect();center=[drag.center[0]-(e.clientX-drag.x)*1000/zoom/b.width,drag.center[1]-(e.clientY-drag.y)*500/zoom/b.height];viewport()});
+    for(const type of ["pointerup","pointercancel"])svg.addEventListener(type,()=>{drag=null});
     draw();
   }
-  return {mount,parseHistory,greatCircle};
+  return {mount,greatCircle,routesFrom};
 })();
