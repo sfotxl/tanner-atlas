@@ -1,0 +1,8141 @@
+{
+  "version": 1,
+  "coverage": "Published route reference: September 2026 mainline and Express airport lists, with selected December 2026 published updates. Seasonal, future or changed service may appear. Not a live or exhaustive timetable. Routes modeled as bidirectional airport pairs.",
+  "sources": [
+    {
+      "name": "United Airlines route reference",
+      "url": "https://directflightmap.com/airline/united-airlines/"
+    },
+    {
+      "name": "United Express route reference",
+      "url": "https://directflightmap.com/airline/united-express/"
+    },
+    {
+      "name": "December network cross-check",
+      "url": "https://flightatlas.io/airline/UA?month=2026-12"
+    },
+    {
+      "name": "Houston December routes",
+      "url": "https://flightatlas.io/IAH"
+    },
+    {
+      "name": "United Japan route announcement",
+      "url": "https://united.mediaroom.com/uniteds-award-winning-mobile-app-now-available-in-japanese-with-yen-currency-support"
+    },
+    {
+      "name": "United Guam schedules",
+      "url": "https://guam.united.com/"
+    },
+    {
+      "name": "West Palm Beach code change",
+      "url": "https://flydjt.org/about/name-change-faqs/"
+    }
+  ],
+  "aliases": {
+    "DJT": "PBI"
+  },
+  "routes": {
+    "EWR": {
+      "AGP": [
+        "mainline"
+      ],
+      "AMS": [
+        "mainline"
+      ],
+      "ANC": [
+        "mainline"
+      ],
+      "ANU": [
+        "mainline"
+      ],
+      "ATH": [
+        "mainline"
+      ],
+      "ATL": [
+        "mainline",
+        "express"
+      ],
+      "AUA": [
+        "mainline"
+      ],
+      "AUS": [
+        "mainline",
+        "express"
+      ],
+      "BCN": [
+        "mainline"
+      ],
+      "BDA": [
+        "mainline"
+      ],
+      "BER": [
+        "mainline"
+      ],
+      "BGI": [
+        "mainline"
+      ],
+      "BIO": [
+        "mainline"
+      ],
+      "BNA": [
+        "mainline",
+        "express"
+      ],
+      "BOG": [
+        "mainline"
+      ],
+      "BON": [
+        "mainline"
+      ],
+      "BOS": [
+        "mainline",
+        "express"
+      ],
+      "BQN": [
+        "mainline"
+      ],
+      "BRI": [
+        "mainline"
+      ],
+      "BRU": [
+        "mainline"
+      ],
+      "BTV": [
+        "mainline",
+        "express"
+      ],
+      "BUF": [
+        "mainline",
+        "express"
+      ],
+      "BZE": [
+        "mainline"
+      ],
+      "BZN": [
+        "mainline"
+      ],
+      "CDG": [
+        "mainline"
+      ],
+      "CHS": [
+        "mainline",
+        "express"
+      ],
+      "CLE": [
+        "mainline",
+        "express"
+      ],
+      "CLT": [
+        "mainline",
+        "express"
+      ],
+      "CMH": [
+        "mainline",
+        "express"
+      ],
+      "CPT": [
+        "mainline"
+      ],
+      "CTA": [
+        "mainline"
+      ],
+      "CUN": [
+        "mainline"
+      ],
+      "CUR": [
+        "mainline"
+      ],
+      "DBV": [
+        "mainline"
+      ],
+      "DEL": [
+        "mainline"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "DFW": [
+        "mainline",
+        "express"
+      ],
+      "DOM": [
+        "mainline"
+      ],
+      "DTW": [
+        "mainline",
+        "express"
+      ],
+      "DUB": [
+        "mainline"
+      ],
+      "DXB": [
+        "mainline"
+      ],
+      "EDI": [
+        "mainline"
+      ],
+      "EGE": [
+        "mainline"
+      ],
+      "EYW": [
+        "mainline",
+        "express"
+      ],
+      "FAO": [
+        "mainline"
+      ],
+      "FCA": [
+        "mainline"
+      ],
+      "FCO": [
+        "mainline"
+      ],
+      "FLL": [
+        "mainline"
+      ],
+      "FNC": [
+        "mainline"
+      ],
+      "FRA": [
+        "mainline"
+      ],
+      "GCM": [
+        "mainline"
+      ],
+      "GLA": [
+        "mainline"
+      ],
+      "GOH": [
+        "mainline"
+      ],
+      "GRU": [
+        "mainline"
+      ],
+      "GUA": [
+        "mainline"
+      ],
+      "GVA": [
+        "mainline"
+      ],
+      "HDN": [
+        "mainline"
+      ],
+      "HND": [
+        "mainline"
+      ],
+      "HNL": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline",
+        "express"
+      ],
+      "IAH": [
+        "mainline"
+      ],
+      "IBZ": [
+        "mainline"
+      ],
+      "ICN": [
+        "mainline"
+      ],
+      "JAC": [
+        "mainline"
+      ],
+      "JAX": [
+        "mainline",
+        "express"
+      ],
+      "JNB": [
+        "mainline"
+      ],
+      "KEF": [
+        "mainline"
+      ],
+      "LAS": [
+        "mainline"
+      ],
+      "LAX": [
+        "mainline"
+      ],
+      "LHR": [
+        "mainline"
+      ],
+      "LIM": [
+        "mainline"
+      ],
+      "LIR": [
+        "mainline"
+      ],
+      "LIS": [
+        "mainline"
+      ],
+      "LJU": [
+        "mainline"
+      ],
+      "LUX": [
+        "mainline"
+      ],
+      "MAD": [
+        "mainline"
+      ],
+      "MBJ": [
+        "mainline"
+      ],
+      "MCI": [
+        "mainline",
+        "express"
+      ],
+      "MCO": [
+        "mainline"
+      ],
+      "MEM": [
+        "mainline",
+        "express"
+      ],
+      "MEX": [
+        "mainline"
+      ],
+      "MIA": [
+        "mainline"
+      ],
+      "MRS": [
+        "mainline"
+      ],
+      "MSN": [
+        "mainline",
+        "express"
+      ],
+      "MSP": [
+        "mainline",
+        "express"
+      ],
+      "MSY": [
+        "mainline",
+        "express"
+      ],
+      "MTJ": [
+        "mainline"
+      ],
+      "MUC": [
+        "mainline"
+      ],
+      "MXP": [
+        "mainline"
+      ],
+      "MYR": [
+        "mainline",
+        "express"
+      ],
+      "NAP": [
+        "mainline"
+      ],
+      "NAS": [
+        "mainline"
+      ],
+      "NCE": [
+        "mainline"
+      ],
+      "NRT": [
+        "mainline"
+      ],
+      "OLB": [
+        "mainline"
+      ],
+      "OMA": [
+        "mainline",
+        "express"
+      ],
+      "OPO": [
+        "mainline"
+      ],
+      "ORD": [
+        "mainline"
+      ],
+      "ORF": [
+        "mainline",
+        "express"
+      ],
+      "DJT": [
+        "mainline"
+      ],
+      "PDL": [
+        "mainline"
+      ],
+      "PDX": [
+        "mainline"
+      ],
+      "PHX": [
+        "mainline"
+      ],
+      "PLS": [
+        "mainline"
+      ],
+      "PMI": [
+        "mainline"
+      ],
+      "PMO": [
+        "mainline"
+      ],
+      "POP": [
+        "mainline"
+      ],
+      "POS": [
+        "mainline"
+      ],
+      "PTY": [
+        "mainline"
+      ],
+      "PUJ": [
+        "mainline"
+      ],
+      "PVR": [
+        "mainline"
+      ],
+      "PWM": [
+        "mainline",
+        "express"
+      ],
+      "RAK": [
+        "mainline"
+      ],
+      "RDU": [
+        "mainline",
+        "express"
+      ],
+      "ROC": [
+        "mainline",
+        "express"
+      ],
+      "RSW": [
+        "mainline"
+      ],
+      "SAL": [
+        "mainline"
+      ],
+      "SAN": [
+        "mainline"
+      ],
+      "SAP": [
+        "mainline"
+      ],
+      "SAT": [
+        "mainline"
+      ],
+      "SAV": [
+        "mainline",
+        "express"
+      ],
+      "SBN": [
+        "mainline"
+      ],
+      "SCQ": [
+        "mainline"
+      ],
+      "SDQ": [
+        "mainline"
+      ],
+      "SEA": [
+        "mainline"
+      ],
+      "SFO": [
+        "mainline"
+      ],
+      "SJD": [
+        "mainline"
+      ],
+      "SJO": [
+        "mainline"
+      ],
+      "SJU": [
+        "mainline"
+      ],
+      "SKB": [
+        "mainline"
+      ],
+      "SLC": [
+        "mainline"
+      ],
+      "SMF": [
+        "mainline"
+      ],
+      "SNA": [
+        "mainline"
+      ],
+      "SNN": [
+        "mainline"
+      ],
+      "SPU": [
+        "mainline"
+      ],
+      "SRQ": [
+        "mainline",
+        "express"
+      ],
+      "STI": [
+        "mainline"
+      ],
+      "STL": [
+        "mainline",
+        "express"
+      ],
+      "STT": [
+        "mainline"
+      ],
+      "SXM": [
+        "mainline"
+      ],
+      "SYR": [
+        "mainline",
+        "express"
+      ],
+      "TER": [
+        "mainline"
+      ],
+      "TLV": [
+        "mainline"
+      ],
+      "TPA": [
+        "mainline"
+      ],
+      "TQO": [
+        "mainline"
+      ],
+      "UVF": [
+        "mainline"
+      ],
+      "VCE": [
+        "mainline"
+      ],
+      "VLC": [
+        "mainline"
+      ],
+      "YVR": [
+        "mainline"
+      ],
+      "ZRH": [
+        "mainline"
+      ],
+      "ACK": [
+        "express"
+      ],
+      "AVL": [
+        "express"
+      ],
+      "BGR": [
+        "express"
+      ],
+      "CAE": [
+        "express"
+      ],
+      "CHA": [
+        "express"
+      ],
+      "CHO": [
+        "express"
+      ],
+      "CVG": [
+        "express"
+      ],
+      "DCA": [
+        "express"
+      ],
+      "GRR": [
+        "express"
+      ],
+      "GSO": [
+        "express"
+      ],
+      "GSP": [
+        "express"
+      ],
+      "HHH": [
+        "express"
+      ],
+      "ILM": [
+        "express"
+      ],
+      "IND": [
+        "express"
+      ],
+      "MKE": [
+        "express"
+      ],
+      "PIT": [
+        "express"
+      ],
+      "RIC": [
+        "express"
+      ],
+      "SDF": [
+        "express"
+      ],
+      "TVC": [
+        "express"
+      ],
+      "TYS": [
+        "express"
+      ],
+      "XNA": [
+        "express"
+      ],
+      "YHZ": [
+        "express"
+      ],
+      "YOW": [
+        "express"
+      ],
+      "YQB": [
+        "express"
+      ],
+      "YUL": [
+        "express"
+      ],
+      "YYT": [
+        "express"
+      ],
+      "YYZ": [
+        "express"
+      ]
+    },
+    "AGP": {
+      "EWR": [
+        "mainline"
+      ]
+    },
+    "AMS": {
+      "EWR": [
+        "mainline"
+      ],
+      "ORD": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline"
+      ],
+      "SFO": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline"
+      ]
+    },
+    "ANC": {
+      "EWR": [
+        "mainline"
+      ],
+      "ORD": [
+        "mainline"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline"
+      ],
+      "SFO": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline"
+      ]
+    },
+    "ANU": {
+      "EWR": [
+        "mainline"
+      ]
+    },
+    "ATH": {
+      "EWR": [
+        "mainline"
+      ],
+      "ORD": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline"
+      ]
+    },
+    "ATL": {
+      "EWR": [
+        "mainline",
+        "express"
+      ],
+      "ORD": [
+        "mainline"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline",
+        "express"
+      ],
+      "SFO": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline",
+        "express"
+      ]
+    },
+    "AUA": {
+      "EWR": [
+        "mainline"
+      ],
+      "ORD": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline"
+      ]
+    },
+    "AUS": {
+      "EWR": [
+        "mainline",
+        "express"
+      ],
+      "ORD": [
+        "mainline"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline",
+        "express"
+      ],
+      "SFO": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline",
+        "express"
+      ],
+      "LAX": [
+        "mainline",
+        "express"
+      ]
+    },
+    "BCN": {
+      "EWR": [
+        "mainline"
+      ],
+      "ORD": [
+        "mainline"
+      ],
+      "SFO": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline"
+      ]
+    },
+    "BDA": {
+      "EWR": [
+        "mainline"
+      ],
+      "ORD": [
+        "mainline"
+      ]
+    },
+    "BER": {
+      "EWR": [
+        "mainline"
+      ]
+    },
+    "BGI": {
+      "EWR": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline"
+      ]
+    },
+    "BIO": {
+      "EWR": [
+        "mainline"
+      ]
+    },
+    "BNA": {
+      "EWR": [
+        "mainline",
+        "express"
+      ],
+      "ORD": [
+        "mainline",
+        "express"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline",
+        "express"
+      ],
+      "SFO": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline",
+        "express"
+      ]
+    },
+    "BOG": {
+      "EWR": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline"
+      ]
+    },
+    "BON": {
+      "EWR": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline"
+      ]
+    },
+    "BOS": {
+      "EWR": [
+        "mainline",
+        "express"
+      ],
+      "ORD": [
+        "mainline"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline"
+      ],
+      "SFO": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline",
+        "express"
+      ],
+      "LAX": [
+        "mainline"
+      ],
+      "JAC": [
+        "mainline"
+      ]
+    },
+    "BQN": {
+      "EWR": [
+        "mainline"
+      ]
+    },
+    "BRI": {
+      "EWR": [
+        "mainline"
+      ]
+    },
+    "BRU": {
+      "EWR": [
+        "mainline"
+      ],
+      "ORD": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline"
+      ]
+    },
+    "BTV": {
+      "EWR": [
+        "mainline",
+        "express"
+      ],
+      "ORD": [
+        "mainline",
+        "express"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline",
+        "express"
+      ],
+      "IAH": [
+        "express"
+      ]
+    },
+    "BUF": {
+      "EWR": [
+        "mainline",
+        "express"
+      ],
+      "ORD": [
+        "mainline",
+        "express"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAD": [
+        "express"
+      ]
+    },
+    "BZE": {
+      "EWR": [
+        "mainline"
+      ],
+      "ORD": [
+        "mainline"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline"
+      ],
+      "SFO": [
+        "mainline"
+      ]
+    },
+    "BZN": {
+      "EWR": [
+        "mainline"
+      ],
+      "ORD": [
+        "mainline",
+        "express"
+      ],
+      "DEN": [
+        "mainline",
+        "express"
+      ],
+      "IAH": [
+        "mainline"
+      ],
+      "SFO": [
+        "mainline",
+        "express"
+      ],
+      "IAD": [
+        "mainline"
+      ],
+      "LAX": [
+        "mainline",
+        "express"
+      ]
+    },
+    "CDG": {
+      "EWR": [
+        "mainline"
+      ],
+      "ORD": [
+        "mainline"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "SFO": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline"
+      ]
+    },
+    "CHS": {
+      "EWR": [
+        "mainline",
+        "express"
+      ],
+      "ORD": [
+        "mainline",
+        "express"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline",
+        "express"
+      ],
+      "SFO": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline",
+        "express"
+      ]
+    },
+    "CLE": {
+      "EWR": [
+        "mainline",
+        "express"
+      ],
+      "ORD": [
+        "mainline",
+        "express"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline",
+        "express"
+      ],
+      "SFO": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline",
+        "express"
+      ],
+      "LAX": [
+        "mainline"
+      ],
+      "CUN": [
+        "mainline"
+      ],
+      "FLL": [
+        "mainline"
+      ],
+      "LAS": [
+        "mainline"
+      ],
+      "MCO": [
+        "mainline"
+      ],
+      "RSW": [
+        "mainline"
+      ],
+      "TPA": [
+        "mainline"
+      ]
+    },
+    "CLT": {
+      "EWR": [
+        "mainline",
+        "express"
+      ],
+      "ORD": [
+        "mainline",
+        "express"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline",
+        "express"
+      ],
+      "IAD": [
+        "mainline",
+        "express"
+      ]
+    },
+    "CMH": {
+      "EWR": [
+        "mainline",
+        "express"
+      ],
+      "ORD": [
+        "mainline",
+        "express"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline",
+        "express"
+      ],
+      "SFO": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline",
+        "express"
+      ],
+      "LAX": [
+        "mainline"
+      ]
+    },
+    "CPT": {
+      "EWR": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline"
+      ]
+    },
+    "CTA": {
+      "EWR": [
+        "mainline"
+      ]
+    },
+    "CUN": {
+      "EWR": [
+        "mainline"
+      ],
+      "ORD": [
+        "mainline"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline"
+      ],
+      "SFO": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline"
+      ],
+      "LAX": [
+        "mainline"
+      ],
+      "CLE": [
+        "mainline"
+      ]
+    },
+    "CUR": {
+      "EWR": [
+        "mainline"
+      ]
+    },
+    "DBV": {
+      "EWR": [
+        "mainline"
+      ]
+    },
+    "DEL": {
+      "EWR": [
+        "mainline"
+      ]
+    },
+    "DEN": {
+      "EWR": [
+        "mainline"
+      ],
+      "ORD": [
+        "mainline",
+        "express"
+      ],
+      "ABQ": [
+        "mainline",
+        "express"
+      ],
+      "ALB": [
+        "mainline"
+      ],
+      "ANC": [
+        "mainline"
+      ],
+      "ATL": [
+        "mainline"
+      ],
+      "ATW": [
+        "mainline",
+        "express"
+      ],
+      "AUS": [
+        "mainline"
+      ],
+      "AVL": [
+        "mainline",
+        "express"
+      ],
+      "BDL": [
+        "mainline"
+      ],
+      "BFL": [
+        "mainline",
+        "express"
+      ],
+      "BGR": [
+        "mainline"
+      ],
+      "BHM": [
+        "mainline",
+        "express"
+      ],
+      "BIL": [
+        "mainline",
+        "express"
+      ],
+      "BNA": [
+        "mainline"
+      ],
+      "BOI": [
+        "mainline",
+        "express"
+      ],
+      "BOS": [
+        "mainline"
+      ],
+      "BTV": [
+        "mainline"
+      ],
+      "BUF": [
+        "mainline"
+      ],
+      "BUR": [
+        "mainline"
+      ],
+      "BWI": [
+        "mainline"
+      ],
+      "BZE": [
+        "mainline"
+      ],
+      "BZN": [
+        "mainline",
+        "express"
+      ],
+      "CDG": [
+        "mainline"
+      ],
+      "CHS": [
+        "mainline"
+      ],
+      "CID": [
+        "mainline",
+        "express"
+      ],
+      "CLE": [
+        "mainline"
+      ],
+      "CLT": [
+        "mainline"
+      ],
+      "CMH": [
+        "mainline"
+      ],
+      "COS": [
+        "mainline",
+        "express"
+      ],
+      "CUN": [
+        "mainline"
+      ],
+      "CVG": [
+        "mainline"
+      ],
+      "CZM": [
+        "mainline"
+      ],
+      "DAY": [
+        "mainline",
+        "express"
+      ],
+      "DCA": [
+        "mainline"
+      ],
+      "DFW": [
+        "mainline",
+        "express"
+      ],
+      "DRO": [
+        "mainline",
+        "express"
+      ],
+      "DSM": [
+        "mainline",
+        "express"
+      ],
+      "DTW": [
+        "mainline"
+      ],
+      "ECP": [
+        "mainline",
+        "express"
+      ],
+      "EGE": [
+        "mainline",
+        "express"
+      ],
+      "ELP": [
+        "mainline"
+      ],
+      "EUG": [
+        "mainline",
+        "express"
+      ],
+      "FAI": [
+        "mainline"
+      ],
+      "FAR": [
+        "mainline",
+        "express"
+      ],
+      "FAT": [
+        "mainline",
+        "express"
+      ],
+      "FCA": [
+        "mainline",
+        "express"
+      ],
+      "FCO": [
+        "mainline"
+      ],
+      "FLL": [
+        "mainline"
+      ],
+      "FRA": [
+        "mainline"
+      ],
+      "FSD": [
+        "mainline",
+        "express"
+      ],
+      "GEG": [
+        "mainline",
+        "express"
+      ],
+      "GJT": [
+        "mainline",
+        "express"
+      ],
+      "GRR": [
+        "mainline"
+      ],
+      "GSP": [
+        "mainline",
+        "express"
+      ],
+      "GTF": [
+        "mainline",
+        "express"
+      ],
+      "HDN": [
+        "mainline",
+        "express"
+      ],
+      "HNL": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline",
+        "express"
+      ],
+      "ICT": [
+        "mainline",
+        "express"
+      ],
+      "IDA": [
+        "mainline",
+        "express"
+      ],
+      "IND": [
+        "mainline"
+      ],
+      "JAC": [
+        "mainline",
+        "express"
+      ],
+      "JAX": [
+        "mainline"
+      ],
+      "KOA": [
+        "mainline"
+      ],
+      "LAS": [
+        "mainline"
+      ],
+      "LAX": [
+        "mainline"
+      ],
+      "LEX": [
+        "mainline",
+        "express"
+      ],
+      "LGA": [
+        "mainline"
+      ],
+      "LHR": [
+        "mainline"
+      ],
+      "LIH": [
+        "mainline"
+      ],
+      "LIR": [
+        "mainline"
+      ],
+      "LIT": [
+        "mainline",
+        "express"
+      ],
+      "MBJ": [
+        "mainline"
+      ],
+      "MCI": [
+        "mainline",
+        "express"
+      ],
+      "MCO": [
+        "mainline"
+      ],
+      "MDT": [
+        "mainline"
+      ],
+      "MEM": [
+        "mainline"
+      ],
+      "MEX": [
+        "mainline"
+      ],
+      "MFR": [
+        "mainline",
+        "express"
+      ],
+      "MIA": [
+        "mainline"
+      ],
+      "MKE": [
+        "mainline",
+        "express"
+      ],
+      "MRY": [
+        "mainline",
+        "express"
+      ],
+      "MSN": [
+        "mainline",
+        "express"
+      ],
+      "MSO": [
+        "mainline",
+        "express"
+      ],
+      "MSP": [
+        "mainline",
+        "express"
+      ],
+      "MSY": [
+        "mainline"
+      ],
+      "MTJ": [
+        "mainline",
+        "express"
+      ],
+      "MUC": [
+        "mainline"
+      ],
+      "MYR": [
+        "mainline",
+        "express"
+      ],
+      "NAS": [
+        "mainline"
+      ],
+      "NRT": [
+        "mainline"
+      ],
+      "OGG": [
+        "mainline"
+      ],
+      "OKC": [
+        "mainline",
+        "express"
+      ],
+      "OMA": [
+        "mainline",
+        "express"
+      ],
+      "ONT": [
+        "mainline"
+      ],
+      "ORF": [
+        "mainline"
+      ],
+      "DJT": [
+        "mainline"
+      ],
+      "PDX": [
+        "mainline"
+      ],
+      "PHL": [
+        "mainline"
+      ],
+      "PHX": [
+        "mainline"
+      ],
+      "PIT": [
+        "mainline"
+      ],
+      "PNS": [
+        "mainline"
+      ],
+      "PSC": [
+        "mainline",
+        "express"
+      ],
+      "PSP": [
+        "mainline",
+        "express"
+      ],
+      "PUJ": [
+        "mainline"
+      ],
+      "PVR": [
+        "mainline"
+      ],
+      "PWM": [
+        "mainline"
+      ],
+      "RAP": [
+        "mainline",
+        "express"
+      ],
+      "RDM": [
+        "mainline"
+      ],
+      "RDU": [
+        "mainline"
+      ],
+      "RIC": [
+        "mainline"
+      ],
+      "RNO": [
+        "mainline",
+        "express"
+      ],
+      "RSW": [
+        "mainline"
+      ],
+      "RTB": [
+        "mainline"
+      ],
+      "SAN": [
+        "mainline"
+      ],
+      "SAT": [
+        "mainline",
+        "express"
+      ],
+      "SAV": [
+        "mainline",
+        "express"
+      ],
+      "SBA": [
+        "mainline"
+      ],
+      "SBP": [
+        "mainline",
+        "express"
+      ],
+      "SDF": [
+        "mainline"
+      ],
+      "SEA": [
+        "mainline"
+      ],
+      "SFO": [
+        "mainline",
+        "express"
+      ],
+      "SJC": [
+        "mainline"
+      ],
+      "SJD": [
+        "mainline"
+      ],
+      "SJO": [
+        "mainline"
+      ],
+      "SJU": [
+        "mainline"
+      ],
+      "SLC": [
+        "mainline",
+        "express"
+      ],
+      "SMF": [
+        "mainline"
+      ],
+      "SNA": [
+        "mainline"
+      ],
+      "SRQ": [
+        "mainline"
+      ],
+      "STL": [
+        "mainline",
+        "express"
+      ],
+      "SYR": [
+        "mainline"
+      ],
+      "TPA": [
+        "mainline"
+      ],
+      "TUL": [
+        "mainline",
+        "express"
+      ],
+      "TUS": [
+        "mainline",
+        "express"
+      ],
+      "TVC": [
+        "mainline",
+        "express"
+      ],
+      "TYS": [
+        "mainline",
+        "express"
+      ],
+      "XNA": [
+        "mainline",
+        "express"
+      ],
+      "YEG": [
+        "mainline"
+      ],
+      "YQB": [
+        "mainline"
+      ],
+      "YVR": [
+        "mainline"
+      ],
+      "YYC": [
+        "mainline"
+      ],
+      "YYZ": [
+        "mainline"
+      ],
+      "ABI": [
+        "express"
+      ],
+      "ACV": [
+        "express"
+      ],
+      "AMA": [
+        "express"
+      ],
+      "ASE": [
+        "express"
+      ],
+      "ATY": [
+        "express"
+      ],
+      "BFF": [
+        "express"
+      ],
+      "BIH": [
+        "express"
+      ],
+      "BIS": [
+        "express"
+      ],
+      "BTM": [
+        "express"
+      ],
+      "CHA": [
+        "express"
+      ],
+      "CLD": [
+        "express"
+      ],
+      "COD": [
+        "express"
+      ],
+      "COU": [
+        "express"
+      ],
+      "CPR": [
+        "express"
+      ],
+      "CYS": [
+        "express"
+      ],
+      "DDC": [
+        "express"
+      ],
+      "DIK": [
+        "express"
+      ],
+      "DVL": [
+        "express"
+      ],
+      "EAR": [
+        "express"
+      ],
+      "FLG": [
+        "express"
+      ],
+      "FMN": [
+        "express"
+      ],
+      "FOD": [
+        "express"
+      ],
+      "GCC": [
+        "express"
+      ],
+      "GSO": [
+        "express"
+      ],
+      "GUC": [
+        "express"
+      ],
+      "HLN": [
+        "express"
+      ],
+      "HOB": [
+        "express"
+      ],
+      "HSV": [
+        "express"
+      ],
+      "HYS": [
+        "express"
+      ],
+      "ILM": [
+        "express"
+      ],
+      "JLN": [
+        "express"
+      ],
+      "JMS": [
+        "express"
+      ],
+      "LAR": [
+        "express"
+      ],
+      "LBB": [
+        "express"
+      ],
+      "LBF": [
+        "express"
+      ],
+      "LBL": [
+        "express"
+      ],
+      "LNK": [
+        "express"
+      ],
+      "MAF": [
+        "express"
+      ],
+      "MLI": [
+        "express"
+      ],
+      "MOT": [
+        "express"
+      ],
+      "OTH": [
+        "express"
+      ],
+      "PIA": [
+        "express"
+      ],
+      "PIR": [
+        "express"
+      ],
+      "PRC": [
+        "express"
+      ],
+      "RDD": [
+        "express"
+      ],
+      "RIW": [
+        "express"
+      ],
+      "RKS": [
+        "express"
+      ],
+      "ROW": [
+        "express"
+      ],
+      "SAF": [
+        "express"
+      ],
+      "SGF": [
+        "express"
+      ],
+      "SGU": [
+        "express"
+      ],
+      "SHR": [
+        "express"
+      ],
+      "SHV": [
+        "express"
+      ],
+      "SLN": [
+        "express"
+      ],
+      "SUN": [
+        "express"
+      ],
+      "SUX": [
+        "express"
+      ],
+      "WYS": [
+        "express"
+      ],
+      "XWA": [
+        "express"
+      ],
+      "YOW": [
+        "express"
+      ],
+      "YQR": [
+        "express"
+      ],
+      "YWG": [
+        "express"
+      ],
+      "CNY": [
+        "published update"
+      ]
+    },
+    "DFW": {
+      "EWR": [
+        "mainline",
+        "express"
+      ],
+      "ORD": [
+        "mainline",
+        "express"
+      ],
+      "DEN": [
+        "mainline",
+        "express"
+      ],
+      "IAH": [
+        "mainline",
+        "express"
+      ],
+      "SFO": [
+        "mainline",
+        "express"
+      ],
+      "IAD": [
+        "mainline",
+        "express"
+      ]
+    },
+    "DOM": {
+      "EWR": [
+        "mainline"
+      ]
+    },
+    "DTW": {
+      "EWR": [
+        "mainline",
+        "express"
+      ],
+      "ORD": [
+        "mainline",
+        "express"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline",
+        "express"
+      ],
+      "SFO": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline",
+        "express"
+      ]
+    },
+    "DUB": {
+      "EWR": [
+        "mainline"
+      ],
+      "ORD": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline"
+      ]
+    },
+    "DXB": {
+      "EWR": [
+        "mainline"
+      ]
+    },
+    "EDI": {
+      "EWR": [
+        "mainline"
+      ],
+      "ORD": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline"
+      ]
+    },
+    "EGE": {
+      "EWR": [
+        "mainline"
+      ],
+      "ORD": [
+        "mainline"
+      ],
+      "DEN": [
+        "mainline",
+        "express"
+      ],
+      "IAH": [
+        "mainline"
+      ],
+      "SFO": [
+        "express"
+      ],
+      "LAX": [
+        "express"
+      ]
+    },
+    "EYW": {
+      "EWR": [
+        "mainline",
+        "express"
+      ],
+      "ORD": [
+        "mainline",
+        "express"
+      ],
+      "IAH": [
+        "express"
+      ],
+      "IAD": [
+        "express"
+      ]
+    },
+    "FAO": {
+      "EWR": [
+        "mainline"
+      ]
+    },
+    "FCA": {
+      "EWR": [
+        "mainline"
+      ],
+      "ORD": [
+        "mainline",
+        "express"
+      ],
+      "DEN": [
+        "mainline",
+        "express"
+      ],
+      "IAH": [
+        "mainline"
+      ],
+      "SFO": [
+        "mainline",
+        "express"
+      ],
+      "LAX": [
+        "express"
+      ]
+    },
+    "FCO": {
+      "EWR": [
+        "mainline"
+      ],
+      "ORD": [
+        "mainline"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "SFO": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline"
+      ]
+    },
+    "FLL": {
+      "EWR": [
+        "mainline"
+      ],
+      "ORD": [
+        "mainline"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline"
+      ],
+      "SFO": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline"
+      ],
+      "CLE": [
+        "mainline"
+      ]
+    },
+    "FNC": {
+      "EWR": [
+        "mainline"
+      ]
+    },
+    "FRA": {
+      "EWR": [
+        "mainline"
+      ],
+      "ORD": [
+        "mainline"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline"
+      ],
+      "SFO": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline"
+      ]
+    },
+    "GCM": {
+      "EWR": [
+        "mainline"
+      ],
+      "ORD": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline"
+      ]
+    },
+    "GLA": {
+      "EWR": [
+        "mainline"
+      ]
+    },
+    "GOH": {
+      "EWR": [
+        "mainline"
+      ]
+    },
+    "GRU": {
+      "EWR": [
+        "mainline"
+      ],
+      "ORD": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline"
+      ]
+    },
+    "GUA": {
+      "EWR": [
+        "mainline"
+      ],
+      "ORD": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline"
+      ],
+      "LAX": [
+        "mainline"
+      ]
+    },
+    "GVA": {
+      "EWR": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline"
+      ]
+    },
+    "HDN": {
+      "EWR": [
+        "mainline"
+      ],
+      "ORD": [
+        "mainline"
+      ],
+      "DEN": [
+        "mainline",
+        "express"
+      ],
+      "IAH": [
+        "mainline",
+        "express"
+      ],
+      "IAD": [
+        "mainline"
+      ],
+      "SFO": [
+        "express"
+      ],
+      "LAX": [
+        "express"
+      ]
+    },
+    "HND": {
+      "EWR": [
+        "mainline"
+      ],
+      "ORD": [
+        "mainline"
+      ],
+      "SFO": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline"
+      ],
+      "LAX": [
+        "mainline"
+      ],
+      "GUM": [
+        "mainline"
+      ]
+    },
+    "HNL": {
+      "EWR": [
+        "mainline"
+      ],
+      "ORD": [
+        "mainline"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline"
+      ],
+      "SFO": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline"
+      ],
+      "LAX": [
+        "mainline"
+      ],
+      "GUM": [
+        "mainline"
+      ],
+      "MAJ": [
+        "mainline"
+      ]
+    },
+    "IAD": {
+      "EWR": [
+        "mainline",
+        "express"
+      ],
+      "ORD": [
+        "mainline"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline"
+      ],
+      "SFO": [
+        "mainline"
+      ],
+      "ABQ": [
+        "mainline"
+      ],
+      "ACC": [
+        "mainline"
+      ],
+      "AMS": [
+        "mainline"
+      ],
+      "ANC": [
+        "mainline"
+      ],
+      "ATH": [
+        "mainline"
+      ],
+      "ATL": [
+        "mainline",
+        "express"
+      ],
+      "AUA": [
+        "mainline"
+      ],
+      "AUS": [
+        "mainline",
+        "express"
+      ],
+      "BCN": [
+        "mainline"
+      ],
+      "BDL": [
+        "mainline",
+        "express"
+      ],
+      "BGI": [
+        "mainline"
+      ],
+      "BNA": [
+        "mainline",
+        "express"
+      ],
+      "BOS": [
+        "mainline",
+        "express"
+      ],
+      "BRU": [
+        "mainline"
+      ],
+      "BTV": [
+        "mainline",
+        "express"
+      ],
+      "BZN": [
+        "mainline"
+      ],
+      "CDG": [
+        "mainline"
+      ],
+      "CHS": [
+        "mainline",
+        "express"
+      ],
+      "CLE": [
+        "mainline",
+        "express"
+      ],
+      "CLT": [
+        "mainline",
+        "express"
+      ],
+      "CMH": [
+        "mainline",
+        "express"
+      ],
+      "COS": [
+        "mainline"
+      ],
+      "CPT": [
+        "mainline"
+      ],
+      "CUN": [
+        "mainline"
+      ],
+      "CVG": [
+        "mainline",
+        "express"
+      ],
+      "DCA": [
+        "mainline"
+      ],
+      "DFW": [
+        "mainline",
+        "express"
+      ],
+      "DSS": [
+        "mainline"
+      ],
+      "DTW": [
+        "mainline",
+        "express"
+      ],
+      "DUB": [
+        "mainline"
+      ],
+      "EDI": [
+        "mainline"
+      ],
+      "FCO": [
+        "mainline"
+      ],
+      "FLL": [
+        "mainline"
+      ],
+      "FRA": [
+        "mainline"
+      ],
+      "GCM": [
+        "mainline"
+      ],
+      "GRU": [
+        "mainline"
+      ],
+      "GUA": [
+        "mainline"
+      ],
+      "GVA": [
+        "mainline"
+      ],
+      "HDN": [
+        "mainline"
+      ],
+      "HND": [
+        "mainline"
+      ],
+      "HNL": [
+        "mainline"
+      ],
+      "IND": [
+        "mainline",
+        "express"
+      ],
+      "JAX": [
+        "mainline",
+        "express"
+      ],
+      "KEF": [
+        "mainline"
+      ],
+      "LAS": [
+        "mainline"
+      ],
+      "LAX": [
+        "mainline"
+      ],
+      "LHR": [
+        "mainline"
+      ],
+      "LIS": [
+        "mainline"
+      ],
+      "LOS": [
+        "mainline"
+      ],
+      "MAD": [
+        "mainline"
+      ],
+      "MBJ": [
+        "mainline"
+      ],
+      "MCI": [
+        "mainline",
+        "express"
+      ],
+      "MCO": [
+        "mainline"
+      ],
+      "MEX": [
+        "mainline"
+      ],
+      "MIA": [
+        "mainline"
+      ],
+      "MSP": [
+        "mainline",
+        "express"
+      ],
+      "MSY": [
+        "mainline",
+        "express"
+      ],
+      "MUC": [
+        "mainline"
+      ],
+      "MXP": [
+        "mainline"
+      ],
+      "NAS": [
+        "mainline",
+        "express"
+      ],
+      "NCE": [
+        "mainline"
+      ],
+      "ORF": [
+        "mainline",
+        "express"
+      ],
+      "DJT": [
+        "mainline",
+        "express"
+      ],
+      "PDX": [
+        "mainline"
+      ],
+      "PHX": [
+        "mainline"
+      ],
+      "PIT": [
+        "mainline",
+        "express"
+      ],
+      "PLS": [
+        "mainline"
+      ],
+      "PSP": [
+        "mainline"
+      ],
+      "PUJ": [
+        "mainline"
+      ],
+      "PWM": [
+        "mainline",
+        "express"
+      ],
+      "RDU": [
+        "mainline",
+        "express"
+      ],
+      "ROC": [
+        "mainline",
+        "express"
+      ],
+      "RSW": [
+        "mainline"
+      ],
+      "SAL": [
+        "mainline"
+      ],
+      "SAN": [
+        "mainline"
+      ],
+      "SAT": [
+        "mainline",
+        "express"
+      ],
+      "SAV": [
+        "mainline",
+        "express"
+      ],
+      "SBN": [
+        "mainline",
+        "express"
+      ],
+      "SEA": [
+        "mainline"
+      ],
+      "SJO": [
+        "mainline"
+      ],
+      "SJU": [
+        "mainline"
+      ],
+      "SLC": [
+        "mainline"
+      ],
+      "SMF": [
+        "mainline"
+      ],
+      "SNA": [
+        "mainline"
+      ],
+      "STT": [
+        "mainline"
+      ],
+      "SXM": [
+        "mainline"
+      ],
+      "SYR": [
+        "mainline",
+        "express"
+      ],
+      "TLS": [
+        "mainline"
+      ],
+      "TPA": [
+        "mainline"
+      ],
+      "VCE": [
+        "mainline"
+      ],
+      "YVR": [
+        "mainline"
+      ],
+      "YYC": [
+        "mainline"
+      ],
+      "ZRH": [
+        "mainline"
+      ],
+      "ALB": [
+        "express"
+      ],
+      "AVL": [
+        "express"
+      ],
+      "AVP": [
+        "express"
+      ],
+      "BFD": [
+        "express"
+      ],
+      "BUF": [
+        "express"
+      ],
+      "CAE": [
+        "express"
+      ],
+      "CHO": [
+        "express"
+      ],
+      "CKB": [
+        "express"
+      ],
+      "DAY": [
+        "express"
+      ],
+      "EWN": [
+        "express"
+      ],
+      "EYW": [
+        "express"
+      ],
+      "FAY": [
+        "express"
+      ],
+      "GSO": [
+        "express"
+      ],
+      "GSP": [
+        "express"
+      ],
+      "HSV": [
+        "express"
+      ],
+      "ILM": [
+        "express"
+      ],
+      "ITH": [
+        "express"
+      ],
+      "JST": [
+        "express"
+      ],
+      "LGA": [
+        "express"
+      ],
+      "LNS": [
+        "express"
+      ],
+      "LYH": [
+        "express"
+      ],
+      "MDT": [
+        "express"
+      ],
+      "MGW": [
+        "express"
+      ],
+      "MHT": [
+        "express"
+      ],
+      "MOB": [
+        "express"
+      ],
+      "MYR": [
+        "express"
+      ],
+      "PHL": [
+        "express"
+      ],
+      "PVD": [
+        "express"
+      ],
+      "RIC": [
+        "express"
+      ],
+      "ROA": [
+        "express"
+      ],
+      "SCE": [
+        "express"
+      ],
+      "SDF": [
+        "express"
+      ],
+      "STL": [
+        "express"
+      ],
+      "TVC": [
+        "express"
+      ],
+      "TYS": [
+        "express"
+      ],
+      "YHZ": [
+        "express"
+      ],
+      "YOW": [
+        "express"
+      ],
+      "YQB": [
+        "express"
+      ],
+      "YUL": [
+        "express"
+      ],
+      "YYZ": [
+        "express"
+      ]
+    },
+    "IAH": {
+      "EWR": [
+        "mainline"
+      ],
+      "ORD": [
+        "mainline"
+      ],
+      "DEN": [
+        "mainline",
+        "express"
+      ],
+      "ABQ": [
+        "mainline",
+        "express"
+      ],
+      "AMS": [
+        "mainline"
+      ],
+      "ANC": [
+        "mainline"
+      ],
+      "ATL": [
+        "mainline",
+        "express"
+      ],
+      "AUA": [
+        "mainline"
+      ],
+      "AUS": [
+        "mainline",
+        "express"
+      ],
+      "BDL": [
+        "mainline"
+      ],
+      "BJX": [
+        "mainline",
+        "express"
+      ],
+      "BNA": [
+        "mainline",
+        "express"
+      ],
+      "BOG": [
+        "mainline"
+      ],
+      "BON": [
+        "mainline"
+      ],
+      "BOS": [
+        "mainline"
+      ],
+      "BWI": [
+        "mainline",
+        "express"
+      ],
+      "BZE": [
+        "mainline"
+      ],
+      "BZN": [
+        "mainline"
+      ],
+      "CCS": [
+        "mainline"
+      ],
+      "CHS": [
+        "mainline",
+        "express"
+      ],
+      "CLE": [
+        "mainline",
+        "express"
+      ],
+      "CLT": [
+        "mainline",
+        "express"
+      ],
+      "CMH": [
+        "mainline",
+        "express"
+      ],
+      "CUN": [
+        "mainline"
+      ],
+      "CVG": [
+        "mainline",
+        "express"
+      ],
+      "CZM": [
+        "mainline"
+      ],
+      "DCA": [
+        "mainline",
+        "express"
+      ],
+      "DFW": [
+        "mainline",
+        "express"
+      ],
+      "DRO": [
+        "mainline",
+        "express"
+      ],
+      "DSM": [
+        "mainline",
+        "express"
+      ],
+      "DTW": [
+        "mainline",
+        "express"
+      ],
+      "EGE": [
+        "mainline"
+      ],
+      "EZE": [
+        "mainline"
+      ],
+      "FCA": [
+        "mainline"
+      ],
+      "FLL": [
+        "mainline"
+      ],
+      "FRA": [
+        "mainline"
+      ],
+      "GCM": [
+        "mainline"
+      ],
+      "GDL": [
+        "mainline",
+        "express"
+      ],
+      "GEO": [
+        "mainline"
+      ],
+      "GIG": [
+        "mainline"
+      ],
+      "GRU": [
+        "mainline"
+      ],
+      "GUA": [
+        "mainline"
+      ],
+      "HDN": [
+        "mainline",
+        "express"
+      ],
+      "HNL": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline"
+      ],
+      "ICT": [
+        "mainline",
+        "express"
+      ],
+      "IND": [
+        "mainline",
+        "express"
+      ],
+      "JAC": [
+        "mainline"
+      ],
+      "JAX": [
+        "mainline",
+        "express"
+      ],
+      "LAS": [
+        "mainline"
+      ],
+      "LAX": [
+        "mainline"
+      ],
+      "LGA": [
+        "mainline",
+        "express"
+      ],
+      "LHR": [
+        "mainline"
+      ],
+      "LIM": [
+        "mainline"
+      ],
+      "LIR": [
+        "mainline"
+      ],
+      "MAF": [
+        "mainline",
+        "express"
+      ],
+      "MBJ": [
+        "mainline"
+      ],
+      "MCI": [
+        "mainline",
+        "express"
+      ],
+      "MCO": [
+        "mainline"
+      ],
+      "MDE": [
+        "mainline"
+      ],
+      "MEM": [
+        "mainline",
+        "express"
+      ],
+      "MEX": [
+        "mainline"
+      ],
+      "MFE": [
+        "mainline",
+        "express"
+      ],
+      "MGA": [
+        "mainline"
+      ],
+      "MIA": [
+        "mainline"
+      ],
+      "MID": [
+        "mainline"
+      ],
+      "MSP": [
+        "mainline",
+        "express"
+      ],
+      "MSY": [
+        "mainline",
+        "express"
+      ],
+      "MTY": [
+        "mainline",
+        "express"
+      ],
+      "MUC": [
+        "mainline"
+      ],
+      "NAS": [
+        "mainline"
+      ],
+      "NRT": [
+        "mainline"
+      ],
+      "OKC": [
+        "mainline",
+        "express"
+      ],
+      "OMA": [
+        "mainline",
+        "express"
+      ],
+      "ONT": [
+        "mainline"
+      ],
+      "ORF": [
+        "mainline",
+        "express"
+      ],
+      "DJT": [
+        "mainline",
+        "express"
+      ],
+      "PDX": [
+        "mainline"
+      ],
+      "PHL": [
+        "mainline",
+        "express"
+      ],
+      "PHX": [
+        "mainline"
+      ],
+      "PIT": [
+        "mainline",
+        "express"
+      ],
+      "PLS": [
+        "mainline"
+      ],
+      "PNS": [
+        "mainline",
+        "express"
+      ],
+      "POS": [
+        "mainline"
+      ],
+      "PSP": [
+        "mainline",
+        "express"
+      ],
+      "PTY": [
+        "mainline"
+      ],
+      "PUJ": [
+        "mainline"
+      ],
+      "PVR": [
+        "mainline"
+      ],
+      "PWM": [
+        "mainline",
+        "express"
+      ],
+      "QRO": [
+        "mainline",
+        "express"
+      ],
+      "RDU": [
+        "mainline",
+        "express"
+      ],
+      "RIC": [
+        "mainline",
+        "express"
+      ],
+      "RNO": [
+        "mainline"
+      ],
+      "RSW": [
+        "mainline"
+      ],
+      "RTB": [
+        "mainline"
+      ],
+      "SAL": [
+        "mainline"
+      ],
+      "SAN": [
+        "mainline"
+      ],
+      "SAP": [
+        "mainline"
+      ],
+      "SAT": [
+        "mainline",
+        "express"
+      ],
+      "SCL": [
+        "mainline"
+      ],
+      "SEA": [
+        "mainline"
+      ],
+      "SFO": [
+        "mainline"
+      ],
+      "SJC": [
+        "mainline"
+      ],
+      "SJD": [
+        "mainline"
+      ],
+      "SJO": [
+        "mainline"
+      ],
+      "SJU": [
+        "mainline"
+      ],
+      "SLC": [
+        "mainline",
+        "express"
+      ],
+      "SLP": [
+        "mainline",
+        "express"
+      ],
+      "SMF": [
+        "mainline"
+      ],
+      "SNA": [
+        "mainline"
+      ],
+      "STL": [
+        "mainline",
+        "express"
+      ],
+      "STT": [
+        "mainline"
+      ],
+      "SYD": [
+        "mainline"
+      ],
+      "TPA": [
+        "mainline"
+      ],
+      "TQO": [
+        "mainline"
+      ],
+      "TUL": [
+        "mainline",
+        "express"
+      ],
+      "TUS": [
+        "mainline",
+        "express"
+      ],
+      "UIO": [
+        "mainline"
+      ],
+      "VER": [
+        "mainline"
+      ],
+      "XNA": [
+        "mainline",
+        "express"
+      ],
+      "XPL": [
+        "mainline"
+      ],
+      "YEG": [
+        "mainline"
+      ],
+      "YVR": [
+        "mainline"
+      ],
+      "YYC": [
+        "mainline"
+      ],
+      "YYZ": [
+        "mainline"
+      ],
+      "ABI": [
+        "express"
+      ],
+      "ACA": [
+        "express"
+      ],
+      "AEX": [
+        "express"
+      ],
+      "AGU": [
+        "express"
+      ],
+      "AMA": [
+        "express"
+      ],
+      "ASE": [
+        "express"
+      ],
+      "BHM": [
+        "express"
+      ],
+      "BRO": [
+        "express"
+      ],
+      "BTR": [
+        "express"
+      ],
+      "BTV": [
+        "express"
+      ],
+      "CHA": [
+        "express"
+      ],
+      "COS": [
+        "express"
+      ],
+      "CRP": [
+        "express"
+      ],
+      "CUU": [
+        "express"
+      ],
+      "ECP": [
+        "express"
+      ],
+      "ELP": [
+        "express"
+      ],
+      "EYW": [
+        "express"
+      ],
+      "GEG": [
+        "express"
+      ],
+      "GJT": [
+        "express"
+      ],
+      "GPT": [
+        "express"
+      ],
+      "GRR": [
+        "express"
+      ],
+      "GSP": [
+        "express"
+      ],
+      "GUC": [
+        "express"
+      ],
+      "HEZ": [
+        "express"
+      ],
+      "HOB": [
+        "express"
+      ],
+      "HRL": [
+        "express"
+      ],
+      "HSV": [
+        "express"
+      ],
+      "JAN": [
+        "express"
+      ],
+      "JLN": [
+        "express"
+      ],
+      "LBB": [
+        "express"
+      ],
+      "LCH": [
+        "express"
+      ],
+      "LFT": [
+        "express"
+      ],
+      "LIT": [
+        "express"
+      ],
+      "LRD": [
+        "express"
+      ],
+      "MEI": [
+        "express"
+      ],
+      "MGM": [
+        "express"
+      ],
+      "MKE": [
+        "express"
+      ],
+      "MLM": [
+        "express"
+      ],
+      "MOB": [
+        "express"
+      ],
+      "MOT": [
+        "express"
+      ],
+      "MTJ": [
+        "express"
+      ],
+      "MZT": [
+        "express"
+      ],
+      "OAX": [
+        "express"
+      ],
+      "PAH": [
+        "express"
+      ],
+      "PBC": [
+        "express"
+      ],
+      "PIB": [
+        "express"
+      ],
+      "PXM": [
+        "express"
+      ],
+      "RAP": [
+        "express"
+      ],
+      "SAV": [
+        "express"
+      ],
+      "SDF": [
+        "express"
+      ],
+      "SGF": [
+        "express"
+      ],
+      "SHV": [
+        "express"
+      ],
+      "SLN": [
+        "express"
+      ],
+      "SRQ": [
+        "express"
+      ],
+      "TAM": [
+        "express"
+      ],
+      "TPQ": [
+        "express"
+      ],
+      "TVC": [
+        "express"
+      ],
+      "TYS": [
+        "express"
+      ],
+      "VCT": [
+        "express"
+      ],
+      "ZIH": [
+        "express"
+      ],
+      "ZLO": [
+        "express"
+      ],
+      "CTG": [
+        "published update"
+      ],
+      "TGZ": [
+        "published update"
+      ],
+      "SDQ": [
+        "published update"
+      ]
+    },
+    "IBZ": {
+      "EWR": [
+        "mainline"
+      ]
+    },
+    "ICN": {
+      "EWR": [
+        "mainline"
+      ],
+      "SFO": [
+        "mainline"
+      ]
+    },
+    "JAC": {
+      "EWR": [
+        "mainline"
+      ],
+      "ORD": [
+        "mainline"
+      ],
+      "DEN": [
+        "mainline",
+        "express"
+      ],
+      "IAH": [
+        "mainline"
+      ],
+      "SFO": [
+        "mainline",
+        "express"
+      ],
+      "LAX": [
+        "mainline",
+        "express"
+      ],
+      "BOS": [
+        "mainline"
+      ]
+    },
+    "JAX": {
+      "EWR": [
+        "mainline",
+        "express"
+      ],
+      "ORD": [
+        "mainline",
+        "express"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline",
+        "express"
+      ],
+      "SFO": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline",
+        "express"
+      ]
+    },
+    "JNB": {
+      "EWR": [
+        "mainline"
+      ]
+    },
+    "KEF": {
+      "EWR": [
+        "mainline"
+      ],
+      "ORD": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline"
+      ]
+    },
+    "LAS": {
+      "EWR": [
+        "mainline"
+      ],
+      "ORD": [
+        "mainline"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline"
+      ],
+      "SFO": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline"
+      ],
+      "LAX": [
+        "mainline",
+        "express"
+      ],
+      "CLE": [
+        "mainline"
+      ]
+    },
+    "LAX": {
+      "EWR": [
+        "mainline"
+      ],
+      "ORD": [
+        "mainline"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline"
+      ],
+      "SFO": [
+        "mainline",
+        "express"
+      ],
+      "IAD": [
+        "mainline"
+      ],
+      "ACV": [
+        "mainline",
+        "express"
+      ],
+      "AUS": [
+        "mainline",
+        "express"
+      ],
+      "BOS": [
+        "mainline"
+      ],
+      "BWI": [
+        "mainline"
+      ],
+      "BZN": [
+        "mainline",
+        "express"
+      ],
+      "CLE": [
+        "mainline"
+      ],
+      "CMH": [
+        "mainline"
+      ],
+      "CUN": [
+        "mainline"
+      ],
+      "FAT": [
+        "mainline",
+        "express"
+      ],
+      "GUA": [
+        "mainline"
+      ],
+      "HKG": [
+        "mainline"
+      ],
+      "HND": [
+        "mainline"
+      ],
+      "HNL": [
+        "mainline"
+      ],
+      "JAC": [
+        "mainline",
+        "express"
+      ],
+      "KIX": [
+        "mainline"
+      ],
+      "KOA": [
+        "mainline"
+      ],
+      "LAS": [
+        "mainline",
+        "express"
+      ],
+      "LHR": [
+        "mainline"
+      ],
+      "LIH": [
+        "mainline"
+      ],
+      "LIR": [
+        "mainline"
+      ],
+      "MCO": [
+        "mainline"
+      ],
+      "MEL": [
+        "mainline"
+      ],
+      "MRY": [
+        "mainline",
+        "express"
+      ],
+      "NRT": [
+        "mainline"
+      ],
+      "OGG": [
+        "mainline"
+      ],
+      "PEK": [
+        "mainline"
+      ],
+      "PHX": [
+        "mainline",
+        "express"
+      ],
+      "PIT": [
+        "mainline"
+      ],
+      "PVG": [
+        "mainline"
+      ],
+      "PVR": [
+        "mainline"
+      ],
+      "PWM": [
+        "mainline"
+      ],
+      "RDM": [
+        "mainline",
+        "express"
+      ],
+      "RNO": [
+        "mainline",
+        "express"
+      ],
+      "RSW": [
+        "mainline"
+      ],
+      "SAL": [
+        "mainline"
+      ],
+      "SAN": [
+        "mainline",
+        "express"
+      ],
+      "SEA": [
+        "mainline",
+        "express"
+      ],
+      "SJD": [
+        "mainline"
+      ],
+      "SJO": [
+        "mainline"
+      ],
+      "SMF": [
+        "mainline",
+        "express"
+      ],
+      "SYD": [
+        "mainline"
+      ],
+      "TPA": [
+        "mainline"
+      ],
+      "TVC": [
+        "mainline"
+      ],
+      "YVR": [
+        "mainline"
+      ],
+      "YYZ": [
+        "mainline"
+      ],
+      "ASE": [
+        "express"
+      ],
+      "BFL": [
+        "express"
+      ],
+      "BOI": [
+        "express"
+      ],
+      "EGE": [
+        "express"
+      ],
+      "FCA": [
+        "express"
+      ],
+      "HDN": [
+        "express"
+      ],
+      "MCI": [
+        "express"
+      ],
+      "MSO": [
+        "express"
+      ],
+      "MTJ": [
+        "express"
+      ],
+      "PRC": [
+        "express"
+      ],
+      "PSP": [
+        "express"
+      ],
+      "RDD": [
+        "express"
+      ],
+      "SBA": [
+        "express"
+      ],
+      "SBP": [
+        "express"
+      ],
+      "SGU": [
+        "express"
+      ],
+      "SLC": [
+        "express"
+      ],
+      "SUN": [
+        "express"
+      ]
+    },
+    "LHR": {
+      "EWR": [
+        "mainline"
+      ],
+      "ORD": [
+        "mainline"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline"
+      ],
+      "SFO": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline"
+      ],
+      "LAX": [
+        "mainline"
+      ]
+    },
+    "LIM": {
+      "EWR": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline"
+      ]
+    },
+    "LIR": {
+      "EWR": [
+        "mainline"
+      ],
+      "ORD": [
+        "mainline"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline"
+      ],
+      "SFO": [
+        "mainline"
+      ],
+      "LAX": [
+        "mainline"
+      ]
+    },
+    "LIS": {
+      "EWR": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline"
+      ]
+    },
+    "LJU": {
+      "EWR": [
+        "mainline"
+      ]
+    },
+    "LUX": {
+      "EWR": [
+        "mainline"
+      ]
+    },
+    "MAD": {
+      "EWR": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline"
+      ]
+    },
+    "MBJ": {
+      "EWR": [
+        "mainline"
+      ],
+      "ORD": [
+        "mainline"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline"
+      ]
+    },
+    "MCI": {
+      "EWR": [
+        "mainline",
+        "express"
+      ],
+      "ORD": [
+        "mainline",
+        "express"
+      ],
+      "DEN": [
+        "mainline",
+        "express"
+      ],
+      "IAH": [
+        "mainline",
+        "express"
+      ],
+      "SFO": [
+        "mainline",
+        "express"
+      ],
+      "IAD": [
+        "mainline",
+        "express"
+      ],
+      "LAX": [
+        "express"
+      ],
+      "LNK": [
+        "express"
+      ]
+    },
+    "MCO": {
+      "EWR": [
+        "mainline"
+      ],
+      "ORD": [
+        "mainline"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline"
+      ],
+      "SFO": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline"
+      ],
+      "LAX": [
+        "mainline"
+      ],
+      "CLE": [
+        "mainline"
+      ]
+    },
+    "MEM": {
+      "EWR": [
+        "mainline",
+        "express"
+      ],
+      "ORD": [
+        "mainline",
+        "express"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline",
+        "express"
+      ]
+    },
+    "MEX": {
+      "EWR": [
+        "mainline"
+      ],
+      "ORD": [
+        "mainline"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline"
+      ],
+      "SFO": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline"
+      ]
+    },
+    "MIA": {
+      "EWR": [
+        "mainline"
+      ],
+      "ORD": [
+        "mainline"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline"
+      ],
+      "SFO": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline"
+      ]
+    },
+    "MRS": {
+      "EWR": [
+        "mainline"
+      ]
+    },
+    "MSN": {
+      "EWR": [
+        "mainline",
+        "express"
+      ],
+      "ORD": [
+        "mainline",
+        "express"
+      ],
+      "DEN": [
+        "mainline",
+        "express"
+      ]
+    },
+    "MSP": {
+      "EWR": [
+        "mainline",
+        "express"
+      ],
+      "ORD": [
+        "mainline",
+        "express"
+      ],
+      "DEN": [
+        "mainline",
+        "express"
+      ],
+      "IAH": [
+        "mainline",
+        "express"
+      ],
+      "SFO": [
+        "mainline",
+        "express"
+      ],
+      "IAD": [
+        "mainline",
+        "express"
+      ]
+    },
+    "MSY": {
+      "EWR": [
+        "mainline",
+        "express"
+      ],
+      "ORD": [
+        "mainline",
+        "express"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline",
+        "express"
+      ],
+      "SFO": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline",
+        "express"
+      ]
+    },
+    "MTJ": {
+      "EWR": [
+        "mainline"
+      ],
+      "DEN": [
+        "mainline",
+        "express"
+      ],
+      "ORD": [
+        "express"
+      ],
+      "IAH": [
+        "express"
+      ],
+      "SFO": [
+        "express"
+      ],
+      "LAX": [
+        "express"
+      ]
+    },
+    "MUC": {
+      "EWR": [
+        "mainline"
+      ],
+      "ORD": [
+        "mainline"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline"
+      ],
+      "SFO": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline"
+      ]
+    },
+    "MXP": {
+      "EWR": [
+        "mainline"
+      ],
+      "ORD": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline"
+      ]
+    },
+    "MYR": {
+      "EWR": [
+        "mainline",
+        "express"
+      ],
+      "ORD": [
+        "mainline",
+        "express"
+      ],
+      "DEN": [
+        "mainline",
+        "express"
+      ],
+      "IAD": [
+        "express"
+      ]
+    },
+    "NAP": {
+      "EWR": [
+        "mainline"
+      ]
+    },
+    "NAS": {
+      "EWR": [
+        "mainline"
+      ],
+      "ORD": [
+        "mainline"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline",
+        "express"
+      ]
+    },
+    "NCE": {
+      "EWR": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline"
+      ]
+    },
+    "NRT": {
+      "EWR": [
+        "mainline"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline"
+      ],
+      "SFO": [
+        "mainline"
+      ],
+      "LAX": [
+        "mainline"
+      ],
+      "GUM": [
+        "mainline"
+      ],
+      "CEB": [
+        "mainline"
+      ],
+      "KHH": [
+        "mainline"
+      ],
+      "ROR": [
+        "mainline"
+      ],
+      "SPN": [
+        "mainline"
+      ],
+      "UBN": [
+        "mainline"
+      ],
+      "ORD": [
+        "mainline",
+        "published update"
+      ]
+    },
+    "OLB": {
+      "EWR": [
+        "mainline"
+      ]
+    },
+    "OMA": {
+      "EWR": [
+        "mainline",
+        "express"
+      ],
+      "ORD": [
+        "mainline",
+        "express"
+      ],
+      "DEN": [
+        "mainline",
+        "express"
+      ],
+      "IAH": [
+        "mainline",
+        "express"
+      ],
+      "SFO": [
+        "mainline",
+        "express"
+      ]
+    },
+    "OPO": {
+      "EWR": [
+        "mainline"
+      ]
+    },
+    "ORD": {
+      "EWR": [
+        "mainline"
+      ],
+      "ABQ": [
+        "mainline",
+        "express"
+      ],
+      "ALB": [
+        "mainline",
+        "express"
+      ],
+      "AMS": [
+        "mainline"
+      ],
+      "ANC": [
+        "mainline"
+      ],
+      "ATH": [
+        "mainline"
+      ],
+      "ATL": [
+        "mainline"
+      ],
+      "AUA": [
+        "mainline"
+      ],
+      "AUS": [
+        "mainline"
+      ],
+      "BCN": [
+        "mainline"
+      ],
+      "BDA": [
+        "mainline"
+      ],
+      "BDL": [
+        "mainline",
+        "express"
+      ],
+      "BGR": [
+        "mainline",
+        "express"
+      ],
+      "BNA": [
+        "mainline",
+        "express"
+      ],
+      "BOI": [
+        "mainline",
+        "express"
+      ],
+      "BOS": [
+        "mainline"
+      ],
+      "BRU": [
+        "mainline"
+      ],
+      "BTV": [
+        "mainline",
+        "express"
+      ],
+      "BUF": [
+        "mainline",
+        "express"
+      ],
+      "BWI": [
+        "mainline",
+        "express"
+      ],
+      "BZE": [
+        "mainline"
+      ],
+      "BZN": [
+        "mainline",
+        "express"
+      ],
+      "CDG": [
+        "mainline"
+      ],
+      "CHS": [
+        "mainline",
+        "express"
+      ],
+      "CID": [
+        "mainline",
+        "express"
+      ],
+      "CLE": [
+        "mainline",
+        "express"
+      ],
+      "CLT": [
+        "mainline",
+        "express"
+      ],
+      "CMH": [
+        "mainline",
+        "express"
+      ],
+      "COS": [
+        "mainline",
+        "express"
+      ],
+      "CUN": [
+        "mainline"
+      ],
+      "CVG": [
+        "mainline",
+        "express"
+      ],
+      "CZM": [
+        "mainline"
+      ],
+      "DAY": [
+        "mainline",
+        "express"
+      ],
+      "DCA": [
+        "mainline",
+        "express"
+      ],
+      "DEN": [
+        "mainline",
+        "express"
+      ],
+      "DFW": [
+        "mainline",
+        "express"
+      ],
+      "DSM": [
+        "mainline",
+        "express"
+      ],
+      "DTW": [
+        "mainline",
+        "express"
+      ],
+      "DUB": [
+        "mainline"
+      ],
+      "ECP": [
+        "mainline",
+        "express"
+      ],
+      "EDI": [
+        "mainline"
+      ],
+      "EGE": [
+        "mainline"
+      ],
+      "EUG": [
+        "mainline"
+      ],
+      "EYW": [
+        "mainline",
+        "express"
+      ],
+      "FAI": [
+        "mainline"
+      ],
+      "FAT": [
+        "mainline"
+      ],
+      "FCA": [
+        "mainline",
+        "express"
+      ],
+      "FCO": [
+        "mainline"
+      ],
+      "FLL": [
+        "mainline"
+      ],
+      "FRA": [
+        "mainline"
+      ],
+      "FSD": [
+        "mainline",
+        "express"
+      ],
+      "GCM": [
+        "mainline"
+      ],
+      "GRR": [
+        "mainline",
+        "express"
+      ],
+      "GRU": [
+        "mainline"
+      ],
+      "GSP": [
+        "mainline",
+        "express"
+      ],
+      "GUA": [
+        "mainline"
+      ],
+      "HDN": [
+        "mainline"
+      ],
+      "HND": [
+        "mainline"
+      ],
+      "HNL": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline"
+      ],
+      "ICT": [
+        "mainline",
+        "express"
+      ],
+      "IND": [
+        "mainline",
+        "express"
+      ],
+      "JAC": [
+        "mainline"
+      ],
+      "JAX": [
+        "mainline",
+        "express"
+      ],
+      "KEF": [
+        "mainline"
+      ],
+      "KOA": [
+        "mainline"
+      ],
+      "LAS": [
+        "mainline"
+      ],
+      "LAX": [
+        "mainline"
+      ],
+      "LGA": [
+        "mainline",
+        "express"
+      ],
+      "LHR": [
+        "mainline"
+      ],
+      "LIR": [
+        "mainline"
+      ],
+      "MBJ": [
+        "mainline"
+      ],
+      "MCI": [
+        "mainline",
+        "express"
+      ],
+      "MCO": [
+        "mainline"
+      ],
+      "MDT": [
+        "mainline",
+        "express"
+      ],
+      "MEM": [
+        "mainline",
+        "express"
+      ],
+      "MEX": [
+        "mainline"
+      ],
+      "MIA": [
+        "mainline"
+      ],
+      "MRY": [
+        "mainline"
+      ],
+      "MSN": [
+        "mainline",
+        "express"
+      ],
+      "MSO": [
+        "mainline",
+        "express"
+      ],
+      "MSP": [
+        "mainline",
+        "express"
+      ],
+      "MSY": [
+        "mainline",
+        "express"
+      ],
+      "MTY": [
+        "mainline"
+      ],
+      "MUC": [
+        "mainline"
+      ],
+      "MXP": [
+        "mainline"
+      ],
+      "MYR": [
+        "mainline",
+        "express"
+      ],
+      "NAS": [
+        "mainline"
+      ],
+      "OGG": [
+        "mainline"
+      ],
+      "OKC": [
+        "mainline",
+        "express"
+      ],
+      "OMA": [
+        "mainline",
+        "express"
+      ],
+      "ONT": [
+        "mainline"
+      ],
+      "ORF": [
+        "mainline",
+        "express"
+      ],
+      "DJT": [
+        "mainline"
+      ],
+      "PDX": [
+        "mainline"
+      ],
+      "PHL": [
+        "mainline"
+      ],
+      "PHX": [
+        "mainline"
+      ],
+      "PIT": [
+        "mainline",
+        "express"
+      ],
+      "PLS": [
+        "mainline"
+      ],
+      "PNS": [
+        "mainline",
+        "express"
+      ],
+      "PSP": [
+        "mainline"
+      ],
+      "PUJ": [
+        "mainline"
+      ],
+      "PVD": [
+        "mainline",
+        "express"
+      ],
+      "PVR": [
+        "mainline"
+      ],
+      "PWM": [
+        "mainline",
+        "express"
+      ],
+      "RAP": [
+        "mainline",
+        "express"
+      ],
+      "RDU": [
+        "mainline",
+        "express"
+      ],
+      "RIC": [
+        "mainline",
+        "express"
+      ],
+      "RNO": [
+        "mainline"
+      ],
+      "ROC": [
+        "mainline",
+        "express"
+      ],
+      "RSW": [
+        "mainline"
+      ],
+      "SAN": [
+        "mainline"
+      ],
+      "SAT": [
+        "mainline",
+        "express"
+      ],
+      "SAV": [
+        "mainline",
+        "express"
+      ],
+      "SBA": [
+        "mainline"
+      ],
+      "SBN": [
+        "mainline",
+        "express"
+      ],
+      "SEA": [
+        "mainline"
+      ],
+      "SFO": [
+        "mainline"
+      ],
+      "SJC": [
+        "mainline"
+      ],
+      "SJD": [
+        "mainline"
+      ],
+      "SJO": [
+        "mainline"
+      ],
+      "SJU": [
+        "mainline"
+      ],
+      "SLC": [
+        "mainline",
+        "express"
+      ],
+      "SMF": [
+        "mainline"
+      ],
+      "SNA": [
+        "mainline"
+      ],
+      "SNN": [
+        "mainline"
+      ],
+      "SRQ": [
+        "mainline",
+        "express"
+      ],
+      "STL": [
+        "mainline",
+        "express"
+      ],
+      "STT": [
+        "mainline"
+      ],
+      "SXM": [
+        "mainline"
+      ],
+      "SYR": [
+        "mainline",
+        "express"
+      ],
+      "TPA": [
+        "mainline"
+      ],
+      "TUL": [
+        "mainline",
+        "express"
+      ],
+      "TUS": [
+        "mainline",
+        "express"
+      ],
+      "TVC": [
+        "mainline",
+        "express"
+      ],
+      "TYS": [
+        "mainline",
+        "express"
+      ],
+      "UVF": [
+        "mainline"
+      ],
+      "YEG": [
+        "mainline"
+      ],
+      "YOW": [
+        "mainline",
+        "express"
+      ],
+      "YUL": [
+        "mainline"
+      ],
+      "YVR": [
+        "mainline"
+      ],
+      "YYC": [
+        "mainline"
+      ],
+      "YYZ": [
+        "mainline"
+      ],
+      "ZIH": [
+        "mainline"
+      ],
+      "ZRH": [
+        "mainline"
+      ],
+      "NRT": [
+        "mainline",
+        "published update"
+      ],
+      "ABE": [
+        "express"
+      ],
+      "ACK": [
+        "express"
+      ],
+      "ASE": [
+        "express"
+      ],
+      "ATW": [
+        "express"
+      ],
+      "AVL": [
+        "express"
+      ],
+      "AVP": [
+        "express"
+      ],
+      "BHM": [
+        "express"
+      ],
+      "BIL": [
+        "express"
+      ],
+      "CAE": [
+        "express"
+      ],
+      "CAK": [
+        "express"
+      ],
+      "CHA": [
+        "express"
+      ],
+      "CHO": [
+        "express"
+      ],
+      "CIU": [
+        "express"
+      ],
+      "CKB": [
+        "express"
+      ],
+      "CMX": [
+        "express"
+      ],
+      "COD": [
+        "express"
+      ],
+      "COU": [
+        "express"
+      ],
+      "CRW": [
+        "express"
+      ],
+      "DEC": [
+        "express"
+      ],
+      "DLH": [
+        "express"
+      ],
+      "EAR": [
+        "express"
+      ],
+      "EAU": [
+        "express"
+      ],
+      "ELP": [
+        "express"
+      ],
+      "FAR": [
+        "express"
+      ],
+      "FNT": [
+        "express"
+      ],
+      "FOD": [
+        "express"
+      ],
+      "FWA": [
+        "express"
+      ],
+      "GEG": [
+        "express"
+      ],
+      "GRB": [
+        "express"
+      ],
+      "GSO": [
+        "express"
+      ],
+      "GTF": [
+        "express"
+      ],
+      "GUC": [
+        "express"
+      ],
+      "HHH": [
+        "express"
+      ],
+      "HSV": [
+        "express"
+      ],
+      "ILM": [
+        "express"
+      ],
+      "JLN": [
+        "express"
+      ],
+      "JST": [
+        "express"
+      ],
+      "LAF": [
+        "express"
+      ],
+      "LEX": [
+        "express"
+      ],
+      "LIT": [
+        "express"
+      ],
+      "LNK": [
+        "express"
+      ],
+      "LNS": [
+        "express"
+      ],
+      "LYH": [
+        "express"
+      ],
+      "MBS": [
+        "express"
+      ],
+      "MCW": [
+        "express"
+      ],
+      "MGW": [
+        "express"
+      ],
+      "MKE": [
+        "express"
+      ],
+      "MLI": [
+        "express"
+      ],
+      "MTJ": [
+        "express"
+      ],
+      "PAH": [
+        "express"
+      ],
+      "PIA": [
+        "express"
+      ],
+      "PLN": [
+        "express"
+      ],
+      "RHI": [
+        "express"
+      ],
+      "ROA": [
+        "express"
+      ],
+      "SCE": [
+        "express"
+      ],
+      "SDF": [
+        "express"
+      ],
+      "SGF": [
+        "express"
+      ],
+      "SGU": [
+        "express"
+      ],
+      "SLN": [
+        "express"
+      ],
+      "SUN": [
+        "express"
+      ],
+      "SUX": [
+        "express"
+      ],
+      "XNA": [
+        "express"
+      ]
+    },
+    "ORF": {
+      "EWR": [
+        "mainline",
+        "express"
+      ],
+      "ORD": [
+        "mainline",
+        "express"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline",
+        "express"
+      ],
+      "SFO": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline",
+        "express"
+      ]
+    },
+    "DJT": {
+      "EWR": [
+        "mainline"
+      ],
+      "ORD": [
+        "mainline"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline",
+        "express"
+      ],
+      "IAD": [
+        "mainline",
+        "express"
+      ]
+    },
+    "PDL": {
+      "EWR": [
+        "mainline"
+      ]
+    },
+    "PDX": {
+      "EWR": [
+        "mainline"
+      ],
+      "ORD": [
+        "mainline"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline"
+      ],
+      "SFO": [
+        "mainline",
+        "express"
+      ],
+      "IAD": [
+        "mainline"
+      ]
+    },
+    "PHX": {
+      "EWR": [
+        "mainline"
+      ],
+      "ORD": [
+        "mainline"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline"
+      ],
+      "SFO": [
+        "mainline",
+        "express"
+      ],
+      "IAD": [
+        "mainline"
+      ],
+      "LAX": [
+        "mainline",
+        "express"
+      ]
+    },
+    "PLS": {
+      "EWR": [
+        "mainline"
+      ],
+      "ORD": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline"
+      ]
+    },
+    "PMI": {
+      "EWR": [
+        "mainline"
+      ]
+    },
+    "PMO": {
+      "EWR": [
+        "mainline"
+      ]
+    },
+    "POP": {
+      "EWR": [
+        "mainline"
+      ]
+    },
+    "POS": {
+      "EWR": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline"
+      ]
+    },
+    "PTY": {
+      "EWR": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline"
+      ],
+      "SFO": [
+        "mainline"
+      ]
+    },
+    "PUJ": {
+      "EWR": [
+        "mainline"
+      ],
+      "ORD": [
+        "mainline"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline"
+      ]
+    },
+    "PVR": {
+      "EWR": [
+        "mainline"
+      ],
+      "ORD": [
+        "mainline"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline"
+      ],
+      "SFO": [
+        "mainline"
+      ],
+      "LAX": [
+        "mainline"
+      ]
+    },
+    "PWM": {
+      "EWR": [
+        "mainline",
+        "express"
+      ],
+      "ORD": [
+        "mainline",
+        "express"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline",
+        "express"
+      ],
+      "SFO": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline",
+        "express"
+      ],
+      "LAX": [
+        "mainline"
+      ]
+    },
+    "RAK": {
+      "EWR": [
+        "mainline"
+      ]
+    },
+    "RDU": {
+      "EWR": [
+        "mainline",
+        "express"
+      ],
+      "ORD": [
+        "mainline",
+        "express"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline",
+        "express"
+      ],
+      "SFO": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline",
+        "express"
+      ]
+    },
+    "ROC": {
+      "EWR": [
+        "mainline",
+        "express"
+      ],
+      "ORD": [
+        "mainline",
+        "express"
+      ],
+      "IAD": [
+        "mainline",
+        "express"
+      ]
+    },
+    "RSW": {
+      "EWR": [
+        "mainline"
+      ],
+      "ORD": [
+        "mainline"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline"
+      ],
+      "SFO": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline"
+      ],
+      "LAX": [
+        "mainline"
+      ],
+      "CLE": [
+        "mainline"
+      ]
+    },
+    "SAL": {
+      "EWR": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline"
+      ],
+      "LAX": [
+        "mainline"
+      ]
+    },
+    "SAN": {
+      "EWR": [
+        "mainline"
+      ],
+      "ORD": [
+        "mainline"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline"
+      ],
+      "SFO": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline"
+      ],
+      "LAX": [
+        "mainline",
+        "express"
+      ]
+    },
+    "SAP": {
+      "EWR": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline"
+      ]
+    },
+    "SAT": {
+      "EWR": [
+        "mainline"
+      ],
+      "ORD": [
+        "mainline",
+        "express"
+      ],
+      "DEN": [
+        "mainline",
+        "express"
+      ],
+      "IAH": [
+        "mainline",
+        "express"
+      ],
+      "SFO": [
+        "mainline",
+        "express"
+      ],
+      "IAD": [
+        "mainline",
+        "express"
+      ]
+    },
+    "SAV": {
+      "EWR": [
+        "mainline",
+        "express"
+      ],
+      "ORD": [
+        "mainline",
+        "express"
+      ],
+      "DEN": [
+        "mainline",
+        "express"
+      ],
+      "IAD": [
+        "mainline",
+        "express"
+      ],
+      "IAH": [
+        "express"
+      ]
+    },
+    "SBN": {
+      "EWR": [
+        "mainline"
+      ],
+      "ORD": [
+        "mainline",
+        "express"
+      ],
+      "IAD": [
+        "mainline",
+        "express"
+      ]
+    },
+    "SCQ": {
+      "EWR": [
+        "mainline"
+      ]
+    },
+    "SDQ": {
+      "EWR": [
+        "mainline"
+      ],
+      "IAH": [
+        "published update"
+      ]
+    },
+    "SEA": {
+      "EWR": [
+        "mainline"
+      ],
+      "ORD": [
+        "mainline"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline"
+      ],
+      "SFO": [
+        "mainline",
+        "express"
+      ],
+      "IAD": [
+        "mainline"
+      ],
+      "LAX": [
+        "mainline",
+        "express"
+      ]
+    },
+    "SFO": {
+      "EWR": [
+        "mainline"
+      ],
+      "ORD": [
+        "mainline"
+      ],
+      "DEN": [
+        "mainline",
+        "express"
+      ],
+      "IAH": [
+        "mainline"
+      ],
+      "ABQ": [
+        "mainline",
+        "express"
+      ],
+      "ACV": [
+        "mainline",
+        "express"
+      ],
+      "AKL": [
+        "mainline"
+      ],
+      "AMS": [
+        "mainline"
+      ],
+      "ANC": [
+        "mainline"
+      ],
+      "ATL": [
+        "mainline"
+      ],
+      "AUS": [
+        "mainline"
+      ],
+      "BCN": [
+        "mainline"
+      ],
+      "BDL": [
+        "mainline"
+      ],
+      "BNA": [
+        "mainline"
+      ],
+      "BNE": [
+        "mainline"
+      ],
+      "BOI": [
+        "mainline",
+        "express"
+      ],
+      "BOS": [
+        "mainline"
+      ],
+      "BUR": [
+        "mainline",
+        "express"
+      ],
+      "BWI": [
+        "mainline"
+      ],
+      "BZE": [
+        "mainline"
+      ],
+      "BZN": [
+        "mainline",
+        "express"
+      ],
+      "CDG": [
+        "mainline"
+      ],
+      "CHC": [
+        "mainline"
+      ],
+      "CHS": [
+        "mainline"
+      ],
+      "CLE": [
+        "mainline"
+      ],
+      "CMH": [
+        "mainline"
+      ],
+      "CUN": [
+        "mainline"
+      ],
+      "DCA": [
+        "mainline"
+      ],
+      "DFW": [
+        "mainline",
+        "express"
+      ],
+      "DTW": [
+        "mainline"
+      ],
+      "EUG": [
+        "mainline",
+        "express"
+      ],
+      "FCA": [
+        "mainline",
+        "express"
+      ],
+      "FCO": [
+        "mainline"
+      ],
+      "FLL": [
+        "mainline"
+      ],
+      "FRA": [
+        "mainline"
+      ],
+      "HKG": [
+        "mainline"
+      ],
+      "HND": [
+        "mainline"
+      ],
+      "HNL": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline"
+      ],
+      "ICN": [
+        "mainline"
+      ],
+      "IND": [
+        "mainline"
+      ],
+      "JAC": [
+        "mainline",
+        "express"
+      ],
+      "JAX": [
+        "mainline"
+      ],
+      "KIX": [
+        "mainline"
+      ],
+      "KOA": [
+        "mainline"
+      ],
+      "LAS": [
+        "mainline"
+      ],
+      "LAX": [
+        "mainline",
+        "express"
+      ],
+      "LHR": [
+        "mainline"
+      ],
+      "LIH": [
+        "mainline"
+      ],
+      "LIR": [
+        "mainline"
+      ],
+      "MCI": [
+        "mainline",
+        "express"
+      ],
+      "MCO": [
+        "mainline"
+      ],
+      "MEL": [
+        "mainline"
+      ],
+      "MEX": [
+        "mainline"
+      ],
+      "MFR": [
+        "mainline",
+        "express"
+      ],
+      "MIA": [
+        "mainline"
+      ],
+      "MNL": [
+        "mainline"
+      ],
+      "MSP": [
+        "mainline",
+        "express"
+      ],
+      "MSY": [
+        "mainline"
+      ],
+      "MUC": [
+        "mainline"
+      ],
+      "NRT": [
+        "mainline"
+      ],
+      "OGG": [
+        "mainline"
+      ],
+      "OKA": [
+        "mainline"
+      ],
+      "OMA": [
+        "mainline",
+        "express"
+      ],
+      "ONT": [
+        "mainline",
+        "express"
+      ],
+      "ORF": [
+        "mainline"
+      ],
+      "PDX": [
+        "mainline",
+        "express"
+      ],
+      "PEK": [
+        "mainline"
+      ],
+      "PHL": [
+        "mainline"
+      ],
+      "PHX": [
+        "mainline",
+        "express"
+      ],
+      "PIT": [
+        "mainline"
+      ],
+      "PPT": [
+        "mainline"
+      ],
+      "PSP": [
+        "mainline",
+        "express"
+      ],
+      "PTY": [
+        "mainline"
+      ],
+      "PVG": [
+        "mainline"
+      ],
+      "PVR": [
+        "mainline"
+      ],
+      "PWM": [
+        "mainline"
+      ],
+      "RDM": [
+        "mainline",
+        "express"
+      ],
+      "RDU": [
+        "mainline"
+      ],
+      "RIC": [
+        "mainline"
+      ],
+      "RNO": [
+        "mainline",
+        "express"
+      ],
+      "RSW": [
+        "mainline"
+      ],
+      "SAN": [
+        "mainline"
+      ],
+      "SAT": [
+        "mainline",
+        "express"
+      ],
+      "SBA": [
+        "mainline",
+        "express"
+      ],
+      "SBP": [
+        "mainline",
+        "express"
+      ],
+      "SEA": [
+        "mainline",
+        "express"
+      ],
+      "SIN": [
+        "mainline"
+      ],
+      "SJD": [
+        "mainline"
+      ],
+      "SJO": [
+        "mainline"
+      ],
+      "SLC": [
+        "mainline",
+        "express"
+      ],
+      "SMF": [
+        "mainline",
+        "express"
+      ],
+      "SNA": [
+        "mainline",
+        "express"
+      ],
+      "STL": [
+        "mainline",
+        "express"
+      ],
+      "SYD": [
+        "mainline"
+      ],
+      "TLV": [
+        "mainline"
+      ],
+      "TPA": [
+        "mainline"
+      ],
+      "TPE": [
+        "mainline"
+      ],
+      "TUS": [
+        "mainline",
+        "express"
+      ],
+      "TVC": [
+        "mainline"
+      ],
+      "YUL": [
+        "mainline"
+      ],
+      "YVR": [
+        "mainline"
+      ],
+      "YYC": [
+        "mainline"
+      ],
+      "YYZ": [
+        "mainline"
+      ],
+      "ZRH": [
+        "mainline"
+      ],
+      "ASE": [
+        "express"
+      ],
+      "BFL": [
+        "express"
+      ],
+      "BIH": [
+        "express"
+      ],
+      "CLD": [
+        "express"
+      ],
+      "EGE": [
+        "express"
+      ],
+      "FAT": [
+        "express"
+      ],
+      "GEG": [
+        "express"
+      ],
+      "HDN": [
+        "express"
+      ],
+      "IDA": [
+        "express"
+      ],
+      "MRY": [
+        "express"
+      ],
+      "MSO": [
+        "express"
+      ],
+      "MTJ": [
+        "express"
+      ],
+      "OKC": [
+        "express"
+      ],
+      "OTH": [
+        "express"
+      ],
+      "PSC": [
+        "express"
+      ],
+      "RDD": [
+        "express"
+      ],
+      "SUN": [
+        "express"
+      ],
+      "CTS": [
+        "published update"
+      ],
+      "ADL": [
+        "published update"
+      ]
+    },
+    "SJD": {
+      "EWR": [
+        "mainline"
+      ],
+      "ORD": [
+        "mainline"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline"
+      ],
+      "SFO": [
+        "mainline"
+      ],
+      "LAX": [
+        "mainline"
+      ]
+    },
+    "SJO": {
+      "EWR": [
+        "mainline"
+      ],
+      "ORD": [
+        "mainline"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline"
+      ],
+      "SFO": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline"
+      ],
+      "LAX": [
+        "mainline"
+      ]
+    },
+    "SJU": {
+      "EWR": [
+        "mainline"
+      ],
+      "ORD": [
+        "mainline"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline"
+      ]
+    },
+    "SKB": {
+      "EWR": [
+        "mainline"
+      ]
+    },
+    "SLC": {
+      "EWR": [
+        "mainline"
+      ],
+      "ORD": [
+        "mainline",
+        "express"
+      ],
+      "DEN": [
+        "mainline",
+        "express"
+      ],
+      "IAH": [
+        "mainline",
+        "express"
+      ],
+      "SFO": [
+        "mainline",
+        "express"
+      ],
+      "IAD": [
+        "mainline"
+      ],
+      "LAX": [
+        "express"
+      ]
+    },
+    "SMF": {
+      "EWR": [
+        "mainline"
+      ],
+      "ORD": [
+        "mainline"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline"
+      ],
+      "SFO": [
+        "mainline",
+        "express"
+      ],
+      "IAD": [
+        "mainline"
+      ],
+      "LAX": [
+        "mainline",
+        "express"
+      ]
+    },
+    "SNA": {
+      "EWR": [
+        "mainline"
+      ],
+      "ORD": [
+        "mainline"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline"
+      ],
+      "SFO": [
+        "mainline",
+        "express"
+      ],
+      "IAD": [
+        "mainline"
+      ]
+    },
+    "SNN": {
+      "EWR": [
+        "mainline"
+      ],
+      "ORD": [
+        "mainline"
+      ]
+    },
+    "SPU": {
+      "EWR": [
+        "mainline"
+      ]
+    },
+    "SRQ": {
+      "EWR": [
+        "mainline",
+        "express"
+      ],
+      "ORD": [
+        "mainline",
+        "express"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAH": [
+        "express"
+      ]
+    },
+    "STI": {
+      "EWR": [
+        "mainline"
+      ]
+    },
+    "STL": {
+      "EWR": [
+        "mainline",
+        "express"
+      ],
+      "ORD": [
+        "mainline",
+        "express"
+      ],
+      "DEN": [
+        "mainline",
+        "express"
+      ],
+      "IAH": [
+        "mainline",
+        "express"
+      ],
+      "SFO": [
+        "mainline",
+        "express"
+      ],
+      "IAD": [
+        "express"
+      ]
+    },
+    "STT": {
+      "EWR": [
+        "mainline"
+      ],
+      "ORD": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline"
+      ]
+    },
+    "SXM": {
+      "EWR": [
+        "mainline"
+      ],
+      "ORD": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline"
+      ]
+    },
+    "SYR": {
+      "EWR": [
+        "mainline",
+        "express"
+      ],
+      "ORD": [
+        "mainline",
+        "express"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline",
+        "express"
+      ]
+    },
+    "TER": {
+      "EWR": [
+        "mainline"
+      ]
+    },
+    "TLV": {
+      "EWR": [
+        "mainline"
+      ],
+      "SFO": [
+        "mainline"
+      ]
+    },
+    "TPA": {
+      "EWR": [
+        "mainline"
+      ],
+      "ORD": [
+        "mainline"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline"
+      ],
+      "SFO": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline"
+      ],
+      "LAX": [
+        "mainline"
+      ],
+      "CLE": [
+        "mainline"
+      ]
+    },
+    "TQO": {
+      "EWR": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline"
+      ]
+    },
+    "UVF": {
+      "EWR": [
+        "mainline"
+      ],
+      "ORD": [
+        "mainline"
+      ]
+    },
+    "VCE": {
+      "EWR": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline"
+      ]
+    },
+    "VLC": {
+      "EWR": [
+        "mainline"
+      ]
+    },
+    "YVR": {
+      "EWR": [
+        "mainline"
+      ],
+      "ORD": [
+        "mainline"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline"
+      ],
+      "SFO": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline"
+      ],
+      "LAX": [
+        "mainline"
+      ]
+    },
+    "ZRH": {
+      "EWR": [
+        "mainline"
+      ],
+      "ORD": [
+        "mainline"
+      ],
+      "SFO": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline"
+      ]
+    },
+    "ABQ": {
+      "ORD": [
+        "mainline",
+        "express"
+      ],
+      "DEN": [
+        "mainline",
+        "express"
+      ],
+      "IAH": [
+        "mainline",
+        "express"
+      ],
+      "SFO": [
+        "mainline",
+        "express"
+      ],
+      "IAD": [
+        "mainline"
+      ]
+    },
+    "ALB": {
+      "ORD": [
+        "mainline",
+        "express"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAD": [
+        "express"
+      ]
+    },
+    "BDL": {
+      "ORD": [
+        "mainline",
+        "express"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline"
+      ],
+      "SFO": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline",
+        "express"
+      ]
+    },
+    "BGR": {
+      "ORD": [
+        "mainline",
+        "express"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "EWR": [
+        "express"
+      ]
+    },
+    "BOI": {
+      "ORD": [
+        "mainline",
+        "express"
+      ],
+      "DEN": [
+        "mainline",
+        "express"
+      ],
+      "SFO": [
+        "mainline",
+        "express"
+      ],
+      "LAX": [
+        "express"
+      ]
+    },
+    "BWI": {
+      "ORD": [
+        "mainline",
+        "express"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline",
+        "express"
+      ],
+      "SFO": [
+        "mainline"
+      ],
+      "LAX": [
+        "mainline"
+      ]
+    },
+    "CID": {
+      "ORD": [
+        "mainline",
+        "express"
+      ],
+      "DEN": [
+        "mainline",
+        "express"
+      ]
+    },
+    "COS": {
+      "ORD": [
+        "mainline",
+        "express"
+      ],
+      "DEN": [
+        "mainline",
+        "express"
+      ],
+      "IAD": [
+        "mainline"
+      ],
+      "IAH": [
+        "express"
+      ]
+    },
+    "CVG": {
+      "ORD": [
+        "mainline",
+        "express"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline",
+        "express"
+      ],
+      "IAD": [
+        "mainline",
+        "express"
+      ],
+      "EWR": [
+        "express"
+      ]
+    },
+    "CZM": {
+      "ORD": [
+        "mainline"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline"
+      ]
+    },
+    "DAY": {
+      "ORD": [
+        "mainline",
+        "express"
+      ],
+      "DEN": [
+        "mainline",
+        "express"
+      ],
+      "IAD": [
+        "express"
+      ]
+    },
+    "DCA": {
+      "ORD": [
+        "mainline",
+        "express"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline",
+        "express"
+      ],
+      "SFO": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline"
+      ],
+      "EWR": [
+        "express"
+      ]
+    },
+    "DSM": {
+      "ORD": [
+        "mainline",
+        "express"
+      ],
+      "DEN": [
+        "mainline",
+        "express"
+      ],
+      "IAH": [
+        "mainline",
+        "express"
+      ]
+    },
+    "ECP": {
+      "ORD": [
+        "mainline",
+        "express"
+      ],
+      "DEN": [
+        "mainline",
+        "express"
+      ],
+      "IAH": [
+        "express"
+      ]
+    },
+    "EUG": {
+      "ORD": [
+        "mainline"
+      ],
+      "DEN": [
+        "mainline",
+        "express"
+      ],
+      "SFO": [
+        "mainline",
+        "express"
+      ]
+    },
+    "FAI": {
+      "ORD": [
+        "mainline"
+      ],
+      "DEN": [
+        "mainline"
+      ]
+    },
+    "FAT": {
+      "ORD": [
+        "mainline"
+      ],
+      "DEN": [
+        "mainline",
+        "express"
+      ],
+      "LAX": [
+        "mainline",
+        "express"
+      ],
+      "SFO": [
+        "express"
+      ]
+    },
+    "FSD": {
+      "ORD": [
+        "mainline",
+        "express"
+      ],
+      "DEN": [
+        "mainline",
+        "express"
+      ]
+    },
+    "GRR": {
+      "ORD": [
+        "mainline",
+        "express"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAH": [
+        "express"
+      ],
+      "EWR": [
+        "express"
+      ]
+    },
+    "GSP": {
+      "ORD": [
+        "mainline",
+        "express"
+      ],
+      "DEN": [
+        "mainline",
+        "express"
+      ],
+      "IAH": [
+        "express"
+      ],
+      "IAD": [
+        "express"
+      ],
+      "EWR": [
+        "express"
+      ]
+    },
+    "ICT": {
+      "ORD": [
+        "mainline",
+        "express"
+      ],
+      "DEN": [
+        "mainline",
+        "express"
+      ],
+      "IAH": [
+        "mainline",
+        "express"
+      ]
+    },
+    "IND": {
+      "ORD": [
+        "mainline",
+        "express"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline",
+        "express"
+      ],
+      "SFO": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline",
+        "express"
+      ],
+      "EWR": [
+        "express"
+      ]
+    },
+    "KOA": {
+      "ORD": [
+        "mainline"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "SFO": [
+        "mainline"
+      ],
+      "LAX": [
+        "mainline"
+      ]
+    },
+    "LGA": {
+      "ORD": [
+        "mainline",
+        "express"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline",
+        "express"
+      ],
+      "PIT": [
+        "mainline"
+      ],
+      "IAD": [
+        "express"
+      ]
+    },
+    "MDT": {
+      "ORD": [
+        "mainline",
+        "express"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAD": [
+        "express"
+      ]
+    },
+    "MRY": {
+      "ORD": [
+        "mainline"
+      ],
+      "DEN": [
+        "mainline",
+        "express"
+      ],
+      "LAX": [
+        "mainline",
+        "express"
+      ],
+      "SFO": [
+        "express"
+      ]
+    },
+    "MSO": {
+      "ORD": [
+        "mainline",
+        "express"
+      ],
+      "DEN": [
+        "mainline",
+        "express"
+      ],
+      "SFO": [
+        "express"
+      ],
+      "LAX": [
+        "express"
+      ]
+    },
+    "MTY": {
+      "ORD": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline",
+        "express"
+      ]
+    },
+    "OGG": {
+      "ORD": [
+        "mainline"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "SFO": [
+        "mainline"
+      ],
+      "LAX": [
+        "mainline"
+      ]
+    },
+    "OKC": {
+      "ORD": [
+        "mainline",
+        "express"
+      ],
+      "DEN": [
+        "mainline",
+        "express"
+      ],
+      "IAH": [
+        "mainline",
+        "express"
+      ],
+      "SFO": [
+        "express"
+      ]
+    },
+    "ONT": {
+      "ORD": [
+        "mainline"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline"
+      ],
+      "SFO": [
+        "mainline",
+        "express"
+      ]
+    },
+    "PHL": {
+      "ORD": [
+        "mainline"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline",
+        "express"
+      ],
+      "SFO": [
+        "mainline"
+      ],
+      "IAD": [
+        "express"
+      ]
+    },
+    "PIT": {
+      "ORD": [
+        "mainline",
+        "express"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline",
+        "express"
+      ],
+      "SFO": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline",
+        "express"
+      ],
+      "LAX": [
+        "mainline"
+      ],
+      "LGA": [
+        "mainline"
+      ],
+      "EWR": [
+        "express"
+      ]
+    },
+    "PNS": {
+      "ORD": [
+        "mainline",
+        "express"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline",
+        "express"
+      ]
+    },
+    "PSP": {
+      "ORD": [
+        "mainline"
+      ],
+      "DEN": [
+        "mainline",
+        "express"
+      ],
+      "IAH": [
+        "mainline",
+        "express"
+      ],
+      "SFO": [
+        "mainline",
+        "express"
+      ],
+      "IAD": [
+        "mainline"
+      ],
+      "LAX": [
+        "express"
+      ]
+    },
+    "PVD": {
+      "ORD": [
+        "mainline",
+        "express"
+      ],
+      "IAD": [
+        "express"
+      ]
+    },
+    "RAP": {
+      "ORD": [
+        "mainline",
+        "express"
+      ],
+      "DEN": [
+        "mainline",
+        "express"
+      ],
+      "IAH": [
+        "express"
+      ]
+    },
+    "RIC": {
+      "ORD": [
+        "mainline",
+        "express"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline",
+        "express"
+      ],
+      "SFO": [
+        "mainline"
+      ],
+      "IAD": [
+        "express"
+      ],
+      "EWR": [
+        "express"
+      ]
+    },
+    "RNO": {
+      "ORD": [
+        "mainline"
+      ],
+      "DEN": [
+        "mainline",
+        "express"
+      ],
+      "IAH": [
+        "mainline"
+      ],
+      "SFO": [
+        "mainline",
+        "express"
+      ],
+      "LAX": [
+        "mainline",
+        "express"
+      ]
+    },
+    "SBA": {
+      "ORD": [
+        "mainline"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "SFO": [
+        "mainline",
+        "express"
+      ],
+      "LAX": [
+        "express"
+      ]
+    },
+    "SJC": {
+      "ORD": [
+        "mainline"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline"
+      ]
+    },
+    "TUL": {
+      "ORD": [
+        "mainline",
+        "express"
+      ],
+      "DEN": [
+        "mainline",
+        "express"
+      ],
+      "IAH": [
+        "mainline",
+        "express"
+      ]
+    },
+    "TUS": {
+      "ORD": [
+        "mainline",
+        "express"
+      ],
+      "DEN": [
+        "mainline",
+        "express"
+      ],
+      "IAH": [
+        "mainline",
+        "express"
+      ],
+      "SFO": [
+        "mainline",
+        "express"
+      ]
+    },
+    "TVC": {
+      "ORD": [
+        "mainline",
+        "express"
+      ],
+      "DEN": [
+        "mainline",
+        "express"
+      ],
+      "SFO": [
+        "mainline"
+      ],
+      "LAX": [
+        "mainline"
+      ],
+      "IAH": [
+        "express"
+      ],
+      "IAD": [
+        "express"
+      ],
+      "EWR": [
+        "express"
+      ]
+    },
+    "TYS": {
+      "ORD": [
+        "mainline",
+        "express"
+      ],
+      "DEN": [
+        "mainline",
+        "express"
+      ],
+      "IAH": [
+        "express"
+      ],
+      "IAD": [
+        "express"
+      ],
+      "EWR": [
+        "express"
+      ]
+    },
+    "YEG": {
+      "ORD": [
+        "mainline"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline"
+      ]
+    },
+    "YOW": {
+      "ORD": [
+        "mainline",
+        "express"
+      ],
+      "DEN": [
+        "express"
+      ],
+      "IAD": [
+        "express"
+      ],
+      "EWR": [
+        "express"
+      ]
+    },
+    "YUL": {
+      "ORD": [
+        "mainline"
+      ],
+      "SFO": [
+        "mainline"
+      ],
+      "IAD": [
+        "express"
+      ],
+      "EWR": [
+        "express"
+      ]
+    },
+    "YYC": {
+      "ORD": [
+        "mainline"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline"
+      ],
+      "SFO": [
+        "mainline"
+      ],
+      "IAD": [
+        "mainline"
+      ]
+    },
+    "YYZ": {
+      "ORD": [
+        "mainline"
+      ],
+      "DEN": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline"
+      ],
+      "SFO": [
+        "mainline"
+      ],
+      "LAX": [
+        "mainline"
+      ],
+      "IAD": [
+        "express"
+      ],
+      "EWR": [
+        "express"
+      ]
+    },
+    "ZIH": {
+      "ORD": [
+        "mainline"
+      ],
+      "IAH": [
+        "express"
+      ]
+    },
+    "ATW": {
+      "DEN": [
+        "mainline",
+        "express"
+      ],
+      "ORD": [
+        "express"
+      ]
+    },
+    "AVL": {
+      "DEN": [
+        "mainline",
+        "express"
+      ],
+      "ORD": [
+        "express"
+      ],
+      "IAD": [
+        "express"
+      ],
+      "EWR": [
+        "express"
+      ]
+    },
+    "BFL": {
+      "DEN": [
+        "mainline",
+        "express"
+      ],
+      "SFO": [
+        "express"
+      ],
+      "LAX": [
+        "express"
+      ]
+    },
+    "BHM": {
+      "DEN": [
+        "mainline",
+        "express"
+      ],
+      "ORD": [
+        "express"
+      ],
+      "IAH": [
+        "express"
+      ]
+    },
+    "BIL": {
+      "DEN": [
+        "mainline",
+        "express"
+      ],
+      "ORD": [
+        "express"
+      ]
+    },
+    "BUR": {
+      "DEN": [
+        "mainline"
+      ],
+      "SFO": [
+        "mainline",
+        "express"
+      ]
+    },
+    "DRO": {
+      "DEN": [
+        "mainline",
+        "express"
+      ],
+      "IAH": [
+        "mainline",
+        "express"
+      ]
+    },
+    "ELP": {
+      "DEN": [
+        "mainline"
+      ],
+      "ORD": [
+        "express"
+      ],
+      "IAH": [
+        "express"
+      ]
+    },
+    "FAR": {
+      "DEN": [
+        "mainline",
+        "express"
+      ],
+      "ORD": [
+        "express"
+      ]
+    },
+    "GEG": {
+      "DEN": [
+        "mainline",
+        "express"
+      ],
+      "ORD": [
+        "express"
+      ],
+      "IAH": [
+        "express"
+      ],
+      "SFO": [
+        "express"
+      ]
+    },
+    "GJT": {
+      "DEN": [
+        "mainline",
+        "express"
+      ],
+      "IAH": [
+        "express"
+      ]
+    },
+    "GTF": {
+      "DEN": [
+        "mainline",
+        "express"
+      ],
+      "ORD": [
+        "express"
+      ]
+    },
+    "IDA": {
+      "DEN": [
+        "mainline",
+        "express"
+      ],
+      "SFO": [
+        "express"
+      ]
+    },
+    "LEX": {
+      "DEN": [
+        "mainline",
+        "express"
+      ],
+      "ORD": [
+        "express"
+      ]
+    },
+    "LIH": {
+      "DEN": [
+        "mainline"
+      ],
+      "SFO": [
+        "mainline"
+      ],
+      "LAX": [
+        "mainline"
+      ]
+    },
+    "LIT": {
+      "DEN": [
+        "mainline",
+        "express"
+      ],
+      "ORD": [
+        "express"
+      ],
+      "IAH": [
+        "express"
+      ]
+    },
+    "MFR": {
+      "DEN": [
+        "mainline",
+        "express"
+      ],
+      "SFO": [
+        "mainline",
+        "express"
+      ]
+    },
+    "MKE": {
+      "DEN": [
+        "mainline",
+        "express"
+      ],
+      "ORD": [
+        "express"
+      ],
+      "IAH": [
+        "express"
+      ],
+      "EWR": [
+        "express"
+      ]
+    },
+    "PSC": {
+      "DEN": [
+        "mainline",
+        "express"
+      ],
+      "SFO": [
+        "express"
+      ]
+    },
+    "RDM": {
+      "DEN": [
+        "mainline"
+      ],
+      "SFO": [
+        "mainline",
+        "express"
+      ],
+      "LAX": [
+        "mainline",
+        "express"
+      ]
+    },
+    "RTB": {
+      "DEN": [
+        "mainline"
+      ],
+      "IAH": [
+        "mainline"
+      ]
+    },
+    "SBP": {
+      "DEN": [
+        "mainline",
+        "express"
+      ],
+      "SFO": [
+        "mainline",
+        "express"
+      ],
+      "LAX": [
+        "express"
+      ]
+    },
+    "SDF": {
+      "DEN": [
+        "mainline"
+      ],
+      "ORD": [
+        "express"
+      ],
+      "IAH": [
+        "express"
+      ],
+      "IAD": [
+        "express"
+      ],
+      "EWR": [
+        "express"
+      ]
+    },
+    "XNA": {
+      "DEN": [
+        "mainline",
+        "express"
+      ],
+      "IAH": [
+        "mainline",
+        "express"
+      ],
+      "ORD": [
+        "express"
+      ],
+      "EWR": [
+        "express"
+      ]
+    },
+    "YQB": {
+      "DEN": [
+        "mainline"
+      ],
+      "IAD": [
+        "express"
+      ],
+      "EWR": [
+        "express"
+      ]
+    },
+    "BJX": {
+      "IAH": [
+        "mainline",
+        "express"
+      ]
+    },
+    "CCS": {
+      "IAH": [
+        "mainline"
+      ]
+    },
+    "EZE": {
+      "IAH": [
+        "mainline"
+      ]
+    },
+    "GDL": {
+      "IAH": [
+        "mainline",
+        "express"
+      ]
+    },
+    "GEO": {
+      "IAH": [
+        "mainline"
+      ]
+    },
+    "GIG": {
+      "IAH": [
+        "mainline"
+      ]
+    },
+    "MAF": {
+      "IAH": [
+        "mainline",
+        "express"
+      ],
+      "DEN": [
+        "express"
+      ]
+    },
+    "MDE": {
+      "IAH": [
+        "mainline"
+      ]
+    },
+    "MFE": {
+      "IAH": [
+        "mainline",
+        "express"
+      ]
+    },
+    "MGA": {
+      "IAH": [
+        "mainline"
+      ]
+    },
+    "MID": {
+      "IAH": [
+        "mainline"
+      ]
+    },
+    "QRO": {
+      "IAH": [
+        "mainline",
+        "express"
+      ]
+    },
+    "SCL": {
+      "IAH": [
+        "mainline"
+      ]
+    },
+    "SLP": {
+      "IAH": [
+        "mainline",
+        "express"
+      ]
+    },
+    "SYD": {
+      "IAH": [
+        "mainline"
+      ],
+      "SFO": [
+        "mainline"
+      ],
+      "LAX": [
+        "mainline"
+      ]
+    },
+    "UIO": {
+      "IAH": [
+        "mainline"
+      ]
+    },
+    "VER": {
+      "IAH": [
+        "mainline"
+      ]
+    },
+    "XPL": {
+      "IAH": [
+        "mainline"
+      ]
+    },
+    "ACV": {
+      "SFO": [
+        "mainline",
+        "express"
+      ],
+      "LAX": [
+        "mainline",
+        "express"
+      ],
+      "DEN": [
+        "express"
+      ]
+    },
+    "AKL": {
+      "SFO": [
+        "mainline"
+      ]
+    },
+    "BNE": {
+      "SFO": [
+        "mainline"
+      ]
+    },
+    "CHC": {
+      "SFO": [
+        "mainline"
+      ]
+    },
+    "HKG": {
+      "SFO": [
+        "mainline"
+      ],
+      "LAX": [
+        "mainline"
+      ],
+      "BKK": [
+        "mainline"
+      ],
+      "SGN": [
+        "mainline"
+      ]
+    },
+    "KIX": {
+      "SFO": [
+        "mainline"
+      ],
+      "LAX": [
+        "mainline"
+      ],
+      "GUM": [
+        "mainline"
+      ]
+    },
+    "MEL": {
+      "SFO": [
+        "mainline"
+      ],
+      "LAX": [
+        "mainline"
+      ]
+    },
+    "MNL": {
+      "SFO": [
+        "mainline"
+      ],
+      "GUM": [
+        "mainline"
+      ]
+    },
+    "OKA": {
+      "SFO": [
+        "mainline"
+      ]
+    },
+    "PEK": {
+      "SFO": [
+        "mainline"
+      ],
+      "LAX": [
+        "mainline"
+      ]
+    },
+    "PPT": {
+      "SFO": [
+        "mainline"
+      ]
+    },
+    "PVG": {
+      "SFO": [
+        "mainline"
+      ],
+      "LAX": [
+        "mainline"
+      ]
+    },
+    "SIN": {
+      "SFO": [
+        "mainline"
+      ]
+    },
+    "TPE": {
+      "SFO": [
+        "mainline"
+      ],
+      "GUM": [
+        "mainline"
+      ]
+    },
+    "ACC": {
+      "IAD": [
+        "mainline"
+      ]
+    },
+    "DSS": {
+      "IAD": [
+        "mainline"
+      ]
+    },
+    "LOS": {
+      "IAD": [
+        "mainline"
+      ]
+    },
+    "TLS": {
+      "IAD": [
+        "mainline"
+      ]
+    },
+    "GUM": {
+      "HND": [
+        "mainline"
+      ],
+      "HNL": [
+        "mainline"
+      ],
+      "KIX": [
+        "mainline"
+      ],
+      "MNL": [
+        "mainline"
+      ],
+      "NGO": [
+        "mainline"
+      ],
+      "NRT": [
+        "mainline"
+      ],
+      "PNI": [
+        "mainline"
+      ],
+      "ROR": [
+        "mainline"
+      ],
+      "SPN": [
+        "mainline"
+      ],
+      "TKK": [
+        "mainline"
+      ],
+      "TPE": [
+        "mainline"
+      ],
+      "YAP": [
+        "mainline"
+      ]
+    },
+    "NGO": {
+      "GUM": [
+        "mainline"
+      ]
+    },
+    "PNI": {
+      "GUM": [
+        "mainline"
+      ],
+      "TKK": [
+        "mainline"
+      ],
+      "MAJ": [
+        "mainline"
+      ],
+      "KSA": [
+        "mainline"
+      ]
+    },
+    "ROR": {
+      "GUM": [
+        "mainline"
+      ],
+      "NRT": [
+        "mainline"
+      ]
+    },
+    "SPN": {
+      "GUM": [
+        "mainline"
+      ],
+      "NRT": [
+        "mainline"
+      ]
+    },
+    "TKK": {
+      "GUM": [
+        "mainline"
+      ],
+      "PNI": [
+        "mainline"
+      ]
+    },
+    "YAP": {
+      "GUM": [
+        "mainline"
+      ]
+    },
+    "CEB": {
+      "NRT": [
+        "mainline"
+      ]
+    },
+    "KHH": {
+      "NRT": [
+        "mainline"
+      ]
+    },
+    "UBN": {
+      "NRT": [
+        "mainline"
+      ]
+    },
+    "MAJ": {
+      "HNL": [
+        "mainline"
+      ],
+      "KWA": [
+        "mainline"
+      ],
+      "PNI": [
+        "mainline"
+      ]
+    },
+    "BKK": {
+      "HKG": [
+        "mainline"
+      ]
+    },
+    "SGN": {
+      "HKG": [
+        "mainline"
+      ]
+    },
+    "KWA": {
+      "MAJ": [
+        "mainline"
+      ],
+      "KSA": [
+        "mainline"
+      ]
+    },
+    "KSA": {
+      "KWA": [
+        "mainline"
+      ],
+      "PNI": [
+        "mainline"
+      ]
+    },
+    "ABE": {
+      "ORD": [
+        "express"
+      ]
+    },
+    "ACK": {
+      "ORD": [
+        "express"
+      ],
+      "EWR": [
+        "express"
+      ]
+    },
+    "ASE": {
+      "ORD": [
+        "express"
+      ],
+      "DEN": [
+        "express"
+      ],
+      "IAH": [
+        "express"
+      ],
+      "SFO": [
+        "express"
+      ],
+      "LAX": [
+        "express"
+      ]
+    },
+    "AVP": {
+      "ORD": [
+        "express"
+      ],
+      "IAD": [
+        "express"
+      ]
+    },
+    "CAE": {
+      "ORD": [
+        "express"
+      ],
+      "IAD": [
+        "express"
+      ],
+      "EWR": [
+        "express"
+      ]
+    },
+    "CAK": {
+      "ORD": [
+        "express"
+      ]
+    },
+    "CHA": {
+      "ORD": [
+        "express"
+      ],
+      "DEN": [
+        "express"
+      ],
+      "IAH": [
+        "express"
+      ],
+      "EWR": [
+        "express"
+      ]
+    },
+    "CHO": {
+      "ORD": [
+        "express"
+      ],
+      "IAD": [
+        "express"
+      ],
+      "EWR": [
+        "express"
+      ]
+    },
+    "CIU": {
+      "ORD": [
+        "express"
+      ]
+    },
+    "CKB": {
+      "ORD": [
+        "express"
+      ],
+      "IAD": [
+        "express"
+      ]
+    },
+    "CMX": {
+      "ORD": [
+        "express"
+      ]
+    },
+    "COD": {
+      "ORD": [
+        "express"
+      ],
+      "DEN": [
+        "express"
+      ]
+    },
+    "COU": {
+      "ORD": [
+        "express"
+      ],
+      "DEN": [
+        "express"
+      ]
+    },
+    "CRW": {
+      "ORD": [
+        "express"
+      ]
+    },
+    "DEC": {
+      "ORD": [
+        "express"
+      ]
+    },
+    "DLH": {
+      "ORD": [
+        "express"
+      ]
+    },
+    "EAR": {
+      "ORD": [
+        "express"
+      ],
+      "DEN": [
+        "express"
+      ]
+    },
+    "EAU": {
+      "ORD": [
+        "express"
+      ]
+    },
+    "FNT": {
+      "ORD": [
+        "express"
+      ]
+    },
+    "FOD": {
+      "ORD": [
+        "express"
+      ],
+      "DEN": [
+        "express"
+      ]
+    },
+    "FWA": {
+      "ORD": [
+        "express"
+      ]
+    },
+    "GRB": {
+      "ORD": [
+        "express"
+      ]
+    },
+    "GSO": {
+      "ORD": [
+        "express"
+      ],
+      "DEN": [
+        "express"
+      ],
+      "IAD": [
+        "express"
+      ],
+      "EWR": [
+        "express"
+      ]
+    },
+    "GUC": {
+      "ORD": [
+        "express"
+      ],
+      "DEN": [
+        "express"
+      ],
+      "IAH": [
+        "express"
+      ]
+    },
+    "HHH": {
+      "ORD": [
+        "express"
+      ],
+      "EWR": [
+        "express"
+      ]
+    },
+    "HSV": {
+      "ORD": [
+        "express"
+      ],
+      "DEN": [
+        "express"
+      ],
+      "IAH": [
+        "express"
+      ],
+      "IAD": [
+        "express"
+      ]
+    },
+    "ILM": {
+      "ORD": [
+        "express"
+      ],
+      "DEN": [
+        "express"
+      ],
+      "IAD": [
+        "express"
+      ],
+      "EWR": [
+        "express"
+      ]
+    },
+    "JLN": {
+      "ORD": [
+        "express"
+      ],
+      "DEN": [
+        "express"
+      ],
+      "IAH": [
+        "express"
+      ]
+    },
+    "JST": {
+      "ORD": [
+        "express"
+      ],
+      "IAD": [
+        "express"
+      ]
+    },
+    "LAF": {
+      "ORD": [
+        "express"
+      ]
+    },
+    "LNK": {
+      "ORD": [
+        "express"
+      ],
+      "DEN": [
+        "express"
+      ],
+      "MCI": [
+        "express"
+      ]
+    },
+    "LNS": {
+      "ORD": [
+        "express"
+      ],
+      "IAD": [
+        "express"
+      ]
+    },
+    "LYH": {
+      "ORD": [
+        "express"
+      ],
+      "IAD": [
+        "express"
+      ]
+    },
+    "MBS": {
+      "ORD": [
+        "express"
+      ]
+    },
+    "MCW": {
+      "ORD": [
+        "express"
+      ]
+    },
+    "MGW": {
+      "ORD": [
+        "express"
+      ],
+      "IAD": [
+        "express"
+      ]
+    },
+    "MLI": {
+      "ORD": [
+        "express"
+      ],
+      "DEN": [
+        "express"
+      ]
+    },
+    "PAH": {
+      "ORD": [
+        "express"
+      ],
+      "IAH": [
+        "express"
+      ]
+    },
+    "PIA": {
+      "ORD": [
+        "express"
+      ],
+      "DEN": [
+        "express"
+      ]
+    },
+    "PLN": {
+      "ORD": [
+        "express"
+      ]
+    },
+    "RHI": {
+      "ORD": [
+        "express"
+      ]
+    },
+    "ROA": {
+      "ORD": [
+        "express"
+      ],
+      "IAD": [
+        "express"
+      ]
+    },
+    "SCE": {
+      "ORD": [
+        "express"
+      ],
+      "IAD": [
+        "express"
+      ]
+    },
+    "SGF": {
+      "ORD": [
+        "express"
+      ],
+      "DEN": [
+        "express"
+      ],
+      "IAH": [
+        "express"
+      ]
+    },
+    "SGU": {
+      "ORD": [
+        "express"
+      ],
+      "DEN": [
+        "express"
+      ],
+      "LAX": [
+        "express"
+      ]
+    },
+    "SLN": {
+      "ORD": [
+        "express"
+      ],
+      "DEN": [
+        "express"
+      ],
+      "IAH": [
+        "express"
+      ]
+    },
+    "SUN": {
+      "ORD": [
+        "express"
+      ],
+      "DEN": [
+        "express"
+      ],
+      "SFO": [
+        "express"
+      ],
+      "LAX": [
+        "express"
+      ]
+    },
+    "SUX": {
+      "ORD": [
+        "express"
+      ],
+      "DEN": [
+        "express"
+      ]
+    },
+    "ABI": {
+      "DEN": [
+        "express"
+      ],
+      "IAH": [
+        "express"
+      ]
+    },
+    "AMA": {
+      "DEN": [
+        "express"
+      ],
+      "IAH": [
+        "express"
+      ]
+    },
+    "ATY": {
+      "DEN": [
+        "express"
+      ]
+    },
+    "BFF": {
+      "DEN": [
+        "express"
+      ]
+    },
+    "BIH": {
+      "DEN": [
+        "express"
+      ],
+      "SFO": [
+        "express"
+      ]
+    },
+    "BIS": {
+      "DEN": [
+        "express"
+      ]
+    },
+    "BTM": {
+      "DEN": [
+        "express"
+      ]
+    },
+    "CLD": {
+      "DEN": [
+        "express"
+      ],
+      "SFO": [
+        "express"
+      ]
+    },
+    "CPR": {
+      "DEN": [
+        "express"
+      ]
+    },
+    "CYS": {
+      "DEN": [
+        "express"
+      ]
+    },
+    "DDC": {
+      "DEN": [
+        "express"
+      ]
+    },
+    "DIK": {
+      "DEN": [
+        "express"
+      ]
+    },
+    "DVL": {
+      "DEN": [
+        "express"
+      ]
+    },
+    "FLG": {
+      "DEN": [
+        "express"
+      ]
+    },
+    "FMN": {
+      "DEN": [
+        "express"
+      ]
+    },
+    "GCC": {
+      "DEN": [
+        "express"
+      ]
+    },
+    "HLN": {
+      "DEN": [
+        "express"
+      ]
+    },
+    "HOB": {
+      "DEN": [
+        "express"
+      ],
+      "IAH": [
+        "express"
+      ]
+    },
+    "HYS": {
+      "DEN": [
+        "express"
+      ]
+    },
+    "JMS": {
+      "DEN": [
+        "express"
+      ]
+    },
+    "LAR": {
+      "DEN": [
+        "express"
+      ]
+    },
+    "LBB": {
+      "DEN": [
+        "express"
+      ],
+      "IAH": [
+        "express"
+      ]
+    },
+    "LBF": {
+      "DEN": [
+        "express"
+      ]
+    },
+    "LBL": {
+      "DEN": [
+        "express"
+      ]
+    },
+    "MOT": {
+      "DEN": [
+        "express"
+      ],
+      "IAH": [
+        "express"
+      ]
+    },
+    "OTH": {
+      "DEN": [
+        "express"
+      ],
+      "SFO": [
+        "express"
+      ]
+    },
+    "PIR": {
+      "DEN": [
+        "express"
+      ]
+    },
+    "PRC": {
+      "DEN": [
+        "express"
+      ],
+      "LAX": [
+        "express"
+      ]
+    },
+    "RDD": {
+      "DEN": [
+        "express"
+      ],
+      "SFO": [
+        "express"
+      ],
+      "LAX": [
+        "express"
+      ]
+    },
+    "RIW": {
+      "DEN": [
+        "express"
+      ]
+    },
+    "RKS": {
+      "DEN": [
+        "express"
+      ]
+    },
+    "ROW": {
+      "DEN": [
+        "express"
+      ]
+    },
+    "SAF": {
+      "DEN": [
+        "express"
+      ]
+    },
+    "SHR": {
+      "DEN": [
+        "express"
+      ]
+    },
+    "SHV": {
+      "DEN": [
+        "express"
+      ],
+      "IAH": [
+        "express"
+      ]
+    },
+    "WYS": {
+      "DEN": [
+        "express"
+      ]
+    },
+    "XWA": {
+      "DEN": [
+        "express"
+      ]
+    },
+    "YQR": {
+      "DEN": [
+        "express"
+      ]
+    },
+    "YWG": {
+      "DEN": [
+        "express"
+      ]
+    },
+    "ACA": {
+      "IAH": [
+        "express"
+      ]
+    },
+    "AEX": {
+      "IAH": [
+        "express"
+      ]
+    },
+    "AGU": {
+      "IAH": [
+        "express"
+      ]
+    },
+    "BRO": {
+      "IAH": [
+        "express"
+      ]
+    },
+    "BTR": {
+      "IAH": [
+        "express"
+      ]
+    },
+    "CRP": {
+      "IAH": [
+        "express"
+      ]
+    },
+    "CUU": {
+      "IAH": [
+        "express"
+      ]
+    },
+    "GPT": {
+      "IAH": [
+        "express"
+      ]
+    },
+    "HEZ": {
+      "IAH": [
+        "express"
+      ]
+    },
+    "HRL": {
+      "IAH": [
+        "express"
+      ]
+    },
+    "JAN": {
+      "IAH": [
+        "express"
+      ]
+    },
+    "LCH": {
+      "IAH": [
+        "express"
+      ]
+    },
+    "LFT": {
+      "IAH": [
+        "express"
+      ]
+    },
+    "LRD": {
+      "IAH": [
+        "express"
+      ]
+    },
+    "MEI": {
+      "IAH": [
+        "express"
+      ]
+    },
+    "MGM": {
+      "IAH": [
+        "express"
+      ]
+    },
+    "MLM": {
+      "IAH": [
+        "express"
+      ]
+    },
+    "MOB": {
+      "IAH": [
+        "express"
+      ],
+      "IAD": [
+        "express"
+      ]
+    },
+    "MZT": {
+      "IAH": [
+        "express"
+      ]
+    },
+    "OAX": {
+      "IAH": [
+        "express"
+      ]
+    },
+    "PBC": {
+      "IAH": [
+        "express"
+      ]
+    },
+    "PIB": {
+      "IAH": [
+        "express"
+      ]
+    },
+    "PXM": {
+      "IAH": [
+        "express"
+      ]
+    },
+    "TAM": {
+      "IAH": [
+        "express"
+      ]
+    },
+    "TPQ": {
+      "IAH": [
+        "express"
+      ]
+    },
+    "VCT": {
+      "IAH": [
+        "express"
+      ]
+    },
+    "ZLO": {
+      "IAH": [
+        "express"
+      ]
+    },
+    "BFD": {
+      "IAD": [
+        "express"
+      ]
+    },
+    "EWN": {
+      "IAD": [
+        "express"
+      ]
+    },
+    "FAY": {
+      "IAD": [
+        "express"
+      ]
+    },
+    "ITH": {
+      "IAD": [
+        "express"
+      ]
+    },
+    "MHT": {
+      "IAD": [
+        "express"
+      ]
+    },
+    "YHZ": {
+      "IAD": [
+        "express"
+      ],
+      "EWR": [
+        "express"
+      ]
+    },
+    "YYT": {
+      "EWR": [
+        "express"
+      ]
+    },
+    "CTG": {
+      "IAH": [
+        "published update"
+      ]
+    },
+    "TGZ": {
+      "IAH": [
+        "published update"
+      ]
+    },
+    "CTS": {
+      "SFO": [
+        "published update"
+      ]
+    },
+    "ADL": {
+      "SFO": [
+        "published update"
+      ]
+    },
+    "CNY": {
+      "DEN": [
+        "published update"
+      ]
+    }
+  }
+}
